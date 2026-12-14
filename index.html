@@ -1,0 +1,1996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shirtwave</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Any picture. A shirt that looks right. Shirtwave test build 1.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shirtwave">
+<meta property="og:description" content="Any picture. A shirt that looks right. Help test build 1.">
+<meta property="og:image" content="https://theupdoge.github.io/shirtwave-app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120a2a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+PHRpdGxlPlNoaXJ0d2F2ZTwvdGl0bGU+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJsZ20tYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxYzBlM2UiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwOTA0MTYiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibGdtLXNreSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMTEyIiB4Mj0iMCIgeTI9IjMzMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMmExMDUyIi8+PHN0b3Agb2Zmc2V0PSIuNTUiIHN0b3AtY29sb3I9IiM3YjFmNzgiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZjVhOGEiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibGdtLXN1biIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMjA0IiB4Mj0iMCIgeTI9IjMzMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZlNDVjIi8+PHN0b3Agb2Zmc2V0PSIuNTUiIHN0b3AtY29sb3I9IiNmZjhhM2QiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZjJlODgiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibGdtLXNlYSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMzMwIiB4Mj0iMCIgeTI9IjQyMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM2ExMjY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTUwYTMzIi8+PC9saW5lYXJHcmFkaWVudD48Y2xpcFBhdGggaWQ9ImxnbS10ZWUiPjxwYXRoIGQ9Ik0yMDAgMTEyQzIxNCAxNDQgMjk4IDE0NCAzMTIgMTEyTDM3MCAxMzBMNDQ2IDE5Nkw0MTAgMjYyTDM2NiAyMzhMMzY4IDQyMEwxNDQgNDIwTDE0NiAyMzhMMTAyIDI2Mkw2NiAxOTZMMTQyIDEzMFoiLz48L2NsaXBQYXRoPjxtYXNrIGlkPSJsZ20tY3V0IiBtYXNrVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4PSIwIiB5PSIwIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIGZpbGw9IiNmZmYiLz48cmVjdCB5PSIyODMiIHdpZHRoPSI1MTIiIGhlaWdodD0iNSIgZmlsbD0iIzAwMCIvPjxyZWN0IHk9IjI5NyIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI3IiBmaWxsPSIjMDAwIi8+PHJlY3QgeT0iMzEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjkiIGZpbGw9IiMwMDAiLz48L21hc2s+PGZpbHRlciBpZD0ibGdtLWdsb3ciIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjgiLz48L2ZpbHRlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTYiIGZpbGw9InVybCgjbGdtLWJnKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgLTYpIj48ZyBjbGlwLXBhdGg9InVybCgjbGdtLXRlZSkiPjxyZWN0IHg9IjQwIiB5PSIxMDAiIHdpZHRoPSI0MzIiIGhlaWdodD0iMjMyIiBmaWxsPSJ1cmwoI2xnbS1za3kpIi8+PGc+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjgwIiByPSI3NiIgZmlsbD0idXJsKCNsZ20tc3VuKSIgbWFzaz0idXJsKCNsZ20tY3V0KSIvPjwvZz48cmVjdCB4PSI0MCIgeT0iMzMwIiB3aWR0aD0iNDMyIiBoZWlnaHQ9IjExMCIgZmlsbD0idXJsKCNsZ20tc2VhKSIvPjxyZWN0IHg9IjQwIiB5PSIzMjkiIHdpZHRoPSI0MzIiIGhlaWdodD0iMi41IiBmaWxsPSIjZmZjMmRlIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjYiPjxwYXRoIGQ9Ik0yNCAzNTRxMTIgLTE0IDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMCIgc3Ryb2tlPSIjM2VjNmZmIi8+PHBhdGggZD0iTTAgMzc4cTEyIC0xNCAyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDAiIHN0cm9rZT0iI2ZmNGZhMyIvPjxwYXRoIGQ9Ik0yNCA0MDJxMTIgLTE0IDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMHQyNCAwdDI0IDB0MjQgMCIgc3Ryb2tlPSIjM2VjNmZmIiBvcGFjaXR5PSIuNzUiLz48L2c+PC9nPjxwYXRoIGQ9Ik0yMDAgMTEyQzIxNCAxNDQgMjk4IDE0NCAzMTIgMTEyTDM3MCAxMzBMNDQ2IDE5Nkw0MTAgMjYyTDM2NiAyMzhMMzY4IDQyMEwxNDQgNDIwTDE0NiAyMzhMMTAyIDI2Mkw2NiAxOTZMMTQyIDEzMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNlYzZmZiIgc3Ryb2tlLXdpZHRoPSIyMCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iLjYiIGZpbHRlcj0idXJsKCNsZ20tZ2xvdykiLz48cGF0aCBkPSJNMjAwIDExMkMyMTQgMTQ0IDI5OCAxNDQgMzEyIDExMkwzNzAgMTMwTDQ0NiAxOTZMNDEwIDI2MkwzNjYgMjM4TDM2OCA0MjBMMTQ0IDQyMEwxNDYgMjM4TDEwMiAyNjJMNjYgMTk2TDE0MiAxMzBaIiBmaWxsPSJub25lIiBzdHJva2U9IiM4NmU5ZmYiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PC9zdmc+">
+<meta name="claude:search" content="Shirtwave, a t-shirt print prototype with layers: stack several pictures, text and shapes, set each layer's opacity or cut it out so the shirt shows through, and bend text into an arch, dip, circle or wave. The shirt preview stays pinned and zooms in while you edit, with a resize handle, center snapping, quick edit buttons and a clear-all option. It cleans up logos, adds photo edge styles, switches between front and back, checks print resolution, applies suggested print fixes in one tap, saves a transparent print file with see-through areas turned into solid dots, and packages a test order for a print shop such as Printful, Printify or Gelato. Like a meme generator and a layered design tool joined to a print-on-demand shop. It opens with an animated retro splash screen, offers a first-run guided tour, and has a searchable help and guide page. Testers get a checklist of things to try that ticks itself off, and a feedback form that sends their notes as a text message.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Bebas+Neue&family=Instrument+Sans:wght@400;600&family=Monoton&family=Oswald:wght@700&family=Pacifico&family=Permanent+Marker&family=Press+Start+2P&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#141110,#f3ede8);--mute:light-dark(#5f5853,#b5aba3);--panel:light-dark(#f4f1ed,#1d1613);--line:light-dark(#ddd6ce,#3a2f28);--stage:light-dark(#ddd6cd,#3a302a);--acc:#ff4a1c;--good:light-dark(#1d7a3e,#63d18f);--warn:light-dark(#995a00,#ffb54a);--bad:light-dark(#c0261b,#ff7b68)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;overflow:hidden}
+h1,h2{font-family:"Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0}
+button,select,input,output{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.small{font-size:14px;color:var(--mute);margin:4px 0}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.splash{position:fixed;inset:0;z-index:40;display:grid;place-items:center;overflow:hidden;cursor:pointer;color:#f6f1ff;background:radial-gradient(ellipse at 50% 36%,#3b1568 0%,#1a0b38 46%,#090416 100%);transition:opacity .35s ease;--word-ink:url(#lgw-chrome);--word-gap:#190b36}
+.splash.out{opacity:0;pointer-events:none}
+.sp-in{position:relative;z-index:1;display:grid;justify-items:center;gap:14px;padding:24px;text-align:center}
+.sp-mark{width:min(44vw,26vh,200px);aspect-ratio:1;height:auto;animation:spPop .6s cubic-bezier(.2,.9,.3,1.25) both}
+.sp-word{width:min(70vw,48vh,330px);aspect-ratio:486.7/178.9;height:auto;animation:spUp .6s .45s ease-out both}
+.sp-tag{margin:0;font:600 17px/1.3 "Instrument Sans",system-ui,sans-serif;letter-spacing:.02em;color:#ffd6ef;animation:spUp .6s .75s ease-out both}
+.sp-grid{position:absolute;left:0;bottom:0;width:100%;height:30vh;opacity:.5}
+.sp-skip{position:absolute;left:0;right:0;bottom:14px;margin:0;text-align:center;font:600 13px "Instrument Sans",system-ui,sans-serif;color:rgba(255,255,255,.55)}
+.sp-mark .sw-outline,.sp-mark .sw-glow{stroke-dasharray:100;animation:spDraw .9s .15s ease-out both}
+.sp-mark .sw-sun{animation:spRise 1s .35s cubic-bezier(.2,.8,.2,1) both}
+.sp-mark .sw-waves{animation:spWave 2.4s linear infinite}
+@keyframes spPop{from{opacity:0;transform:scale(.8)}}
+@keyframes spUp{from{opacity:0;transform:translateY(14px)}}
+@keyframes spDraw{from{stroke-dashoffset:100}}
+@keyframes spRise{from{transform:translateY(120px)}}
+@keyframes spWave{to{transform:translateX(-48px)}}
+
+.brand{display:flex;align-items:center;gap:8px;margin:0 auto 0 0;--word-ink:var(--ink);--word-gap:var(--bg)}
+.b-mark{width:38px;height:38px;flex:none}
+.b-word{height:34px;width:auto;aspect-ratio:486.7/178.9;flex:none}
+
+.sheet{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
+.sh-top{flex:none;display:flex;align-items:center;gap:10px;padding:6px max(12px,3vw);border-bottom:1px solid var(--line)}
+.sh-top h2{font-size:28px}
+.sh-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.sh-wrap{max-width:720px;margin:0 auto;padding:14px max(16px,4vw) 56px;display:grid;gap:22px}
+#helpQ{min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 12px;font-size:16px;width:100%}
+.toc{display:flex;flex-wrap:wrap;gap:6px}
+.tc{min-height:40px;padding:6px 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--panel);font-weight:600;font-size:14px;cursor:pointer}
+.hs{scroll-margin-top:8px}
+.hs h3{font-family:"Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;font-size:25px;line-height:1.1;margin:0 0 8px}
+.hs p{margin:0 0 8px}
+.hs ul,.hs ol{margin:0;padding-left:22px;display:grid;gap:7px}
+.hs dl{margin:0}
+.hs dt{font-weight:700;margin-top:10px}
+.hs dt:first-child{margin-top:0}
+.hs dd{margin:2px 0 0}
+.kb{border-collapse:collapse;width:100%;font-size:15px}
+.kb th,.kb td{padding:9px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.kb th{font-weight:600;padding-right:12px;width:40%}
+kbd{font:600 13px/1 ui-monospace,Menlo,Consolas,monospace;padding:3px 6px;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;background:var(--panel);white-space:nowrap}
+
+.tour{position:fixed;inset:0;z-index:30}
+.t-spot{position:fixed;border-radius:14px;box-shadow:0 0 0 200vmax rgba(9,5,22,.74);outline:2px solid rgba(255,255,255,.9);transition:left .25s,top .25s,width .25s,height .25s;pointer-events:none}
+.tour.mid .t-spot{outline:none}
+.t-card{position:fixed;width:min(340px,calc(100vw - 24px));background:var(--bg);color:var(--ink);border-radius:18px;padding:16px;box-shadow:0 14px 44px rgba(0,0,0,.45);display:grid;gap:8px;transition:left .25s,top .25s}
+.t-card h2{font-size:26px}
+.t-card p{margin:0}
+.t-step{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.t-logo{width:64px;height:64px}
+.t-row{display:flex;gap:8px;align-items:center;margin-top:6px}
+.t-row .grow{flex:1}
+.sp-grid line{vector-effect:non-scaling-stroke}
+.claude-only{display:none!important}
+.has-claude .claude-only{display:revert!important}
+.top{--claude-height:44px;--claude-radius:10px;--claude-font-family:"Instrument Sans",system-ui,sans-serif}
+.hbtn{min-height:44px;display:flex;align-items:center;gap:6px;padding:0 12px;border-radius:10px;border:0;background:var(--acc);color:#fff;font-weight:700;cursor:pointer;flex:none}
+.top.tight .b-word{display:none}
+.top.tighter #fbBtn span{display:none}
+.top.tighter #fbBtn{padding:0 11px}
+.tasks,.hs .tasks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tk{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;background:var(--panel);border-radius:12px;padding:10px 12px;cursor:pointer}
+.tk input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--good)}
+.tk b{display:block;font-weight:600}
+.tk small{display:block;color:var(--mute);font-size:14px;line-height:1.35}
+.prog{font:700 15px "Instrument Sans",system-ui,sans-serif;color:var(--good);margin-left:6px;vertical-align:3px}
+.qs2{display:grid;gap:14px}
+.fq{display:grid;gap:6px}
+.stars{display:flex;gap:2px}
+.stars button{width:48px;height:48px;border:0;background:none;font-size:34px;line-height:1;color:var(--line);cursor:pointer;padding:0}
+.stars button.on{color:#ffb400}
+#fb textarea{min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 10px;font:inherit;font-size:16px;width:100%;resize:vertical;color:inherit}
+#fb input[type=text]{min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 10px;font-size:16px;width:100%}
+#fbText{font:14px/1.45 ui-monospace,Menlo,Consolas,monospace!important;background:var(--panel)!important}
+</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs><linearGradient id="lgm-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c0e3e"/><stop offset="1" stop-color="#090416"/></linearGradient><linearGradient id="lgm-sky" gradientUnits="userSpaceOnUse" x1="0" y1="112" x2="0" y2="330"><stop offset="0" stop-color="#2a1052"/><stop offset=".55" stop-color="#7b1f78"/><stop offset="1" stop-color="#ff5a8a"/></linearGradient><linearGradient id="lgm-sun" gradientUnits="userSpaceOnUse" x1="0" y1="204" x2="0" y2="330"><stop offset="0" stop-color="#ffe45c"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ff2e88"/></linearGradient><linearGradient id="lgm-sea" gradientUnits="userSpaceOnUse" x1="0" y1="330" x2="0" y2="420"><stop offset="0" stop-color="#3a1266"/><stop offset="1" stop-color="#150a33"/></linearGradient><clipPath id="lgm-tee"><path d="M200 112C214 144 298 144 312 112L370 130L446 196L410 262L366 238L368 420L144 420L146 238L102 262L66 196L142 130Z"/></clipPath><mask id="lgm-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><rect y="283" width="512" height="5" fill="#000"/><rect y="297" width="512" height="7" fill="#000"/><rect y="312" width="512" height="9" fill="#000"/></mask><filter id="lgm-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="8"/></filter><linearGradient id="lgw-wg" gradientUnits="userSpaceOnUse" x1="0" y1="-70" x2="0" y2="4"><stop offset="0" stop-color="#ffe45c"/><stop offset=".5" stop-color="#ff7a3d"/><stop offset="1" stop-color="#ff2e88"/></linearGradient><linearGradient id="lgw-chrome" gradientUnits="userSpaceOnUse" x1="0" y1="-100" x2="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".44" stop-color="#a9c8ff"/><stop offset=".5" stop-color="#2b1d6e"/><stop offset=".55" stop-color="#ff86d6"/><stop offset="1" stop-color="#fff2fb"/></linearGradient></defs><symbol id="lg-mark" viewBox="0 0 512 512"><rect width="512" height="512" rx="116" fill="url(#lgm-bg)"/><g transform="translate(0 -6)"><g clip-path="url(#lgm-tee)"><rect x="40" y="100" width="432" height="232" fill="url(#lgm-sky)"/><g><circle cx="256" cy="280" r="76" fill="url(#lgm-sun)" mask="url(#lgm-cut)"/></g><rect x="40" y="330" width="432" height="110" fill="url(#lgm-sea)"/><rect x="40" y="329" width="432" height="2.5" fill="#ffc2de"/><g fill="none" stroke-linecap="round" stroke-width="6"><path d="M24 354q12 -14 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" stroke="#3ec6ff"/><path d="M0 378q12 -14 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" stroke="#ff4fa3"/><path d="M24 402q12 -14 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" stroke="#3ec6ff" opacity=".75"/></g></g><path d="M200 112C214 144 298 144 312 112L370 130L446 196L410 262L366 238L368 420L144 420L146 238L102 262L66 196L142 130Z" fill="none" stroke="#3ec6ff" stroke-width="20" stroke-linejoin="round" opacity=".6" filter="url(#lgm-glow)"/><path d="M200 112C214 144 298 144 312 112L370 130L446 196L410 262L366 238L368 420L144 420L146 238L102 262L66 196L142 130Z" fill="none" stroke="#86e9ff" stroke-width="12" stroke-linejoin="round"/></g></symbol><symbol id="lg-word" viewBox="-8 -113.2 486.7 178.9"><g transform="skewX(-11)"><path d="M34.4 1.2Q17.6 1.2 10.4 -6.7Q3.2 -14.7 4.4 -29Q4.6 -31.1 6.3 -31.1H22.4Q23.1 -31.1 23.5 -30.8Q24.1 -30.4 24 -29Q23.7 -22.7 26.4 -19.3Q29.2 -15.9 35 -15.9Q40.6 -15.9 43.3 -18.3Q46 -20.8 46 -25.8Q46 -28.5 45.2 -30.8Q44.4 -33 42.7 -34.7Q40.9 -36.5 37.9 -38.2L21.5 -48.1Q12.5 -53.4 8.7 -59.8Q4.9 -66.1 5 -75.6Q5.2 -87.9 12.4 -94.6Q19.7 -101.2 34 -101.2Q49.9 -101.2 57.7 -93.7Q65.5 -86.1 64.3 -72.1Q64 -69.5 62.4 -69.5H46.1Q45.5 -69.5 45 -69.8Q44.4 -70.4 44.6 -72.1Q45 -77.3 42.5 -80.7Q40 -84.1 34.7 -84.1Q29.9 -84.1 27.5 -82Q25 -79.8 24.9 -75.4Q24.9 -71.1 26.9 -68.4Q29 -65.6 33.3 -63.2L49.5 -53.6Q55.6 -49.9 59.2 -46Q62.7 -42.1 64.4 -37.3Q66 -32.5 65.8 -25.8Q65.8 -12.7 58.3 -5.7Q50.8 1.2 34.4 1.2ZM84 0Q82.2 0 82.2 -1.8V-98.2Q82.2 -100 84 -100H100.3Q102.2 -100 102.2 -98.2V-59.5H130V-98.2Q130 -100 131.6 -100H148.1Q149.8 -100 149.8 -98.2V-1.8Q149.8 0 148.1 0H131.6Q130 0 130 -1.8V-42H102.2V-1.8Q102.2 0 100.3 0ZM170.9 0Q169.2 0 169.2 -1.8V-98.2Q169.2 -100 170.9 -100H187.5Q189.2 -100 189.2 -98.2V-1.8Q189.2 0 187.5 0ZM210.2 0Q208.5 0 208.5 -1.8V-98.2Q208.5 -100 210.2 -100H237Q254.4 -100 262.5 -92.6Q270.5 -85.2 270.5 -69.9Q270.5 -59.2 266.8 -52.4Q263.1 -45.5 255.8 -42.4V-42.3L274.9 -2.3Q275.5 -1.1 275.1 -0.5Q274.7 0 273.7 0H255.4Q254 0 253.4 -1.2L236.7 -38.9H228.5V-1.8Q228.5 0 226.8 0ZM228.5 -55.4H236.9Q244.1 -55.4 247.3 -58.7Q250.6 -62 250.6 -69.2Q250.6 -76.3 247.4 -79.4Q244.2 -82.4 237.2 -82.4H228.5ZM307.8 0Q306.1 0 306.1 -1.8V-82.3H286.2Q284.5 -82.3 284.5 -84.1V-98.2Q284.5 -100 286.2 -100H345.8Q347.5 -100 347.5 -98.2V-84.1Q347.5 -82.3 345.8 -82.3H325.9V-1.8Q325.9 0 324.4 0Z" style="fill:var(--word-ink,#141110)"/></g><g transform="translate(171.6 54) rotate(-8)"><path d="M111.9 -42.4Q113.9 -42.4 115.1 -41Q116.2 -39.7 116.2 -37.3Q116.2 -33 114.5 -30.5Q112.8 -28.1 109.5 -27Q103.1 -24.9 95.9 -24.9Q89.7 -24.9 84.3 -26.6Q80.3 -20 75.4 -13.1Q69.8 -5.1 65.9 -2.2Q61.9 0.7 56.9 0.7Q51.3 0.7 48.5 -3.6Q45.6 -7.9 44.9 -17.8L44.2 -28Q39.9 -16.3 36.5 -10.2Q33.1 -4 29.7 -1.7Q26.3 0.7 21.7 0.7Q16 0.7 12.7 -3.8Q9.5 -8.2 8.6 -17.8Q7 -37.3 7 -51.9V-56.8Q7.1 -61.4 9.5 -63.2Q11.8 -65 16.6 -65Q20.2 -65 21.9 -63.4Q23.7 -61.8 23.7 -58Q23.7 -42 25.6 -16.4Q35.1 -36.3 43 -57.9Q44.5 -62.1 46.7 -63.5Q48.8 -65 51.9 -65Q55.7 -65 57.1 -63.4Q58.6 -61.9 58.6 -58Q58.6 -42 60.5 -16.4Q68.9 -28.8 73 -36.2Q71 -40.2 71 -45.8Q71 -50.5 73 -55Q75.1 -59.4 78.7 -62.2Q82.4 -65 87 -65Q91 -65 93.5 -62.1Q96 -59.3 96 -53.8Q96 -47.6 92.7 -39.5Q97.9 -39.8 106.7 -41.6L110.5 -42.3Q110.9 -42.4 111.9 -42.4ZM102.3 -22Q102.3 -33.1 107.4 -43.1Q112.6 -53 121.1 -59.1Q129.7 -65.1 139.3 -65.1Q142.3 -65.1 143.4 -63.9Q144.4 -62.7 145.1 -59.7Q148 -60.2 151.2 -60.2Q158.1 -60.2 158.1 -55.4Q158.1 -52.5 156 -41.5Q152.8 -25.5 152.8 -19.2Q152.8 -17.1 153.8 -15.9Q154.9 -14.6 156.5 -14.6Q159.2 -14.6 162.9 -18Q166.7 -21.4 173.1 -29.1Q174.7 -31 176.8 -31Q178.6 -31 179.7 -29.4Q180.7 -27.7 180.7 -24.8Q180.7 -19.2 178.1 -16.1Q172.4 -9 166 -4.2Q159.6 0.7 153.6 0.7Q149 0.7 145.2 -2.4Q141.4 -5.6 139.4 -11Q132.2 0.7 121.2 0.7Q112.6 0.7 107.4 -5.6Q102.3 -11.8 102.3 -22ZM136.1 -26.6 141.2 -52.2Q135.4 -52 130.4 -47.8Q125.5 -43.5 122.6 -36.6Q119.7 -29.6 119.7 -21.8Q119.7 -17.5 121.4 -15.4Q123.1 -13.4 126.2 -13.4Q129.3 -13.4 132 -17Q134.8 -20.6 136.1 -26.6ZM239.7 -42.4Q241.8 -42.4 242.9 -41Q244 -39.7 244 -37.3Q244 -33 242.4 -30.5Q240.7 -28.1 237.4 -27Q231 -24.9 223.7 -24.9Q217.6 -24.9 212.2 -26.6Q208.1 -20 203.3 -13.1Q197.7 -5.1 193.7 -2.2Q189.6 0.7 184.5 0.7Q178.8 0.7 175.5 -3.8Q172.2 -8.2 171.4 -17.8Q169.7 -37.3 169.7 -51.9V-56.8Q169.9 -61.4 172.2 -63.2Q174.6 -65 179.3 -65Q183 -65 184.7 -63.4Q186.4 -61.8 186.4 -58Q186.4 -42 188.4 -16.4Q196.7 -28.8 200.9 -36.2Q198.8 -40.2 198.8 -45.8Q198.8 -50.5 200.9 -55Q203 -59.4 206.6 -62.2Q210.2 -65 214.8 -65Q218.9 -65 221.4 -62.1Q223.9 -59.3 223.9 -53.8Q223.9 -47.6 220.5 -39.5Q225.8 -39.8 234.6 -41.6L238.3 -42.3Q238.7 -42.4 239.7 -42.4ZM297.9 -24.8Q297.9 -19.2 295.2 -16.1Q290.1 -9.9 280.7 -4.6Q271.3 0.7 260.6 0.7Q246 0.7 237.9 -7.2Q229.8 -15.2 229.8 -28.9Q229.8 -38.5 233.9 -46.8Q237.9 -55.1 245.1 -60Q252.2 -64.8 261.3 -64.8Q269.4 -64.8 274.2 -60Q279.1 -55.2 279.1 -47Q279.1 -37.4 272.2 -30.5Q265.3 -23.7 248.9 -19.6Q252.4 -13.2 262.1 -13.2Q268.4 -13.2 276.4 -17.6Q284.4 -22 290.2 -29.1Q291.9 -31 294 -31Q295.8 -31 296.8 -29.4Q297.9 -27.7 297.9 -24.8ZM246.7 -30.7V-30.5Q254.9 -32.4 259.6 -36.3Q264.3 -40.2 264.3 -45.4Q264.3 -48 262.9 -49.6Q261.4 -51.2 258.9 -51.2Q253.8 -51.2 250.2 -45.2Q246.7 -39.2 246.7 -30.7Z" fill="url(#lgw-wg)" style="stroke:var(--word-gap,#ffffff)" stroke-width="12" stroke-linejoin="round" paint-order="stroke"/></g></symbol></svg>
+<div id="splash" class="splash" aria-hidden="true"><div class="sp-in"><svg class="sp-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><linearGradient id="spm-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c0e3e"/><stop offset="1" stop-color="#090416"/></linearGradient><linearGradient id="spm-sky" gradientUnits="userSpaceOnUse" x1="0" y1="112" x2="0" y2="330"><stop offset="0" stop-color="#2a1052"/><stop offset=".55" stop-color="#7b1f78"/><stop offset="1" stop-color="#ff5a8a"/></linearGradient><linearGradient id="spm-sun" gradientUnits="userSpaceOnUse" x1="0" y1="204" x2="0" y2="330"><stop offset="0" stop-color="#ffe45c"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ff2e88"/></linearGradient><linearGradient id="spm-sea" gradientUnits="userSpaceOnUse" x1="0" y1="330" x2="0" y2="420"><stop offset="0" stop-color="#3a1266"/><stop offset="1" stop-color="#150a33"/></linearGradient><clipPath id="spm-tee"><path d="M200 112C214 144 298 144 312 112L370 130L446 196L410 262L366 238L368 420L144 420L146 238L102 262L66 196L142 130Z"/></clipPath><mask id="spm-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><rect y="283" width="512" height="5" fill="#000"/><rect y="297" width="512" height="7" fill="#000"/><rect y="312" width="512" height="9" fill="#000"/></mask><filter id="spm-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="8"/></filter></defs><rect width="512" height="512" rx="116" fill="url(#spm-bg)"/><g transform="translate(0 -6)"><g clip-path="url(#spm-tee)"><rect x="40" y="100" width="432" height="232" fill="url(#spm-sky)"/><g class="sw-sun"><circle cx="256" cy="280" r="76" fill="url(#spm-sun)" mask="url(#spm-cut)"/></g><rect x="40" y="330" width="432" height="110" fill="url(#spm-sea)"/><rect x="40" y="329" width="432" height="2.5" fill="#ffc2de"/><g class="sw-waves" fill="none" stroke-linecap="round" stroke-width="6"><path d="M24 354q12 -14 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" stroke="#3ec6ff"/><path d="M0 378q12 -14 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" stroke="#ff4fa3"/><path d="M24 402q12 -14 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" stroke="#3ec6ff" opacity=".75"/></g></g><path class="sw-glow" pathLength="100" d="M200 112C214 144 298 144 312 112L370 130L446 196L410 262L366 238L368 420L144 420L146 238L102 262L66 196L142 130Z" fill="none" stroke="#3ec6ff" stroke-width="20" stroke-linejoin="round" opacity=".6" filter="url(#spm-glow)"/><path class="sw-outline" pathLength="100" d="M200 112C214 144 298 144 312 112L370 130L446 196L410 262L366 238L368 420L144 420L146 238L102 262L66 196L142 130Z" fill="none" stroke="#86e9ff" stroke-width="12" stroke-linejoin="round"/></g></svg><svg class="sp-word" viewBox="0 0 486.7 178.9" aria-hidden="true" focusable="false"><use href="#lg-word"/></svg><p class="sp-tag">Any picture. A shirt that looks right.</p></div><svg class="sp-grid" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><g stroke="#ff3ec8" stroke-width="1.5"><line x1="400" y1="0" x2="-900" y2="200"/><line x1="400" y1="0" x2="-770" y2="200"/><line x1="400" y1="0" x2="-640" y2="200"/><line x1="400" y1="0" x2="-510" y2="200"/><line x1="400" y1="0" x2="-380" y2="200"/><line x1="400" y1="0" x2="-250" y2="200"/><line x1="400" y1="0" x2="-120" y2="200"/><line x1="400" y1="0" x2="10" y2="200"/><line x1="400" y1="0" x2="140" y2="200"/><line x1="400" y1="0" x2="270" y2="200"/><line x1="400" y1="0" x2="400" y2="200"/><line x1="400" y1="0" x2="530" y2="200"/><line x1="400" y1="0" x2="660" y2="200"/><line x1="400" y1="0" x2="790" y2="200"/><line x1="400" y1="0" x2="920" y2="200"/><line x1="400" y1="0" x2="1050" y2="200"/><line x1="400" y1="0" x2="1180" y2="200"/><line x1="400" y1="0" x2="1310" y2="200"/><line x1="400" y1="0" x2="1440" y2="200"/><line x1="400" y1="0" x2="1570" y2="200"/><line x1="400" y1="0" x2="1700" y2="200"/><line x1="0" y1="3.1" x2="800" y2="3.1"/><line x1="0" y1="12.5" x2="800" y2="12.5"/><line x1="0" y1="28.1" x2="800" y2="28.1"/><line x1="0" y1="50.0" x2="800" y2="50.0"/><line x1="0" y1="78.1" x2="800" y2="78.1"/><line x1="0" y1="112.5" x2="800" y2="112.5"/><line x1="0" y1="153.1" x2="800" y2="153.1"/><line x1="0" y1="200.0" x2="800" y2="200.0"/></g><rect width="800" height="3" fill="#ff8ad8"/></svg><p class="sp-skip">Tap to skip</p></div>
+<script>setTimeout(function(){var s=document.getElementById('splash');if(s)s.remove();},7000);</script>
+
+<style>
+.top{flex:none;display:flex;align-items:center;gap:10px;padding:6px max(12px,3vw);border-bottom:1px solid var(--line);background:var(--bg)}
+</style>
+<claude-header class="top">
+  <h1 class="brand"><svg class="b-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#lg-mark"/></svg><svg class="b-word" viewBox="0 0 486.7 178.9" aria-hidden="true" focusable="false"><use href="#lg-word"/></svg><span class="sr">Shirtwave</span></h1>
+  <button type="button" class="hbtn" id="fbBtn" aria-label="Feedback: things to try and send your notes"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span>Feedback</span></button>
+  <button type="button" class="ib" id="helpBtn" aria-label="Help and guide"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.4 9.3a2.7 2.7 0 0 1 5.2 1c0 1.9-2.6 2.3-2.6 4"/><path d="M12 17.6h.01"/></svg></button>
+</claude-header>
+
+<style>
+.app{flex:1;min-height:0;display:flex;flex-direction:column}
+.stage{flex:none;background:var(--stage);padding:8px max(12px,3vw) 8px;display:flex;flex-direction:column;align-items:center;gap:6px;border-bottom:1px solid var(--line)}
+#cv{display:block;touch-action:none;cursor:grab;width:300px;height:287px}
+#cv.drag{cursor:grabbing}
+#bars{display:grid;gap:6px;width:100%;max-width:560px}
+.tb{display:flex;gap:6px;align-items:center;justify-content:center}
+.ib{width:44px;height:44px;display:grid;place-items:center;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;padding:0;flex:none}
+.ib:disabled{opacity:.35;cursor:default}
+.zb{min-height:44px;display:flex;align-items:center;gap:6px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;font-weight:600}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.seg button{flex:1;min-height:44px;border:0;background:none;cursor:pointer;font-weight:600;padding:6px 8px}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--bg)}
+.seg.mini button{min-width:62px}
+.rowb{min-height:44px;display:flex;align-items:center;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.chip{font-size:14px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.good{color:var(--good)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+.selbar{display:flex;align-items:center;gap:6px;width:100%}
+.sinfo{flex:1;min-width:0;display:grid;line-height:1.2}
+.sinfo b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+.sinfo span{font-size:13px;font-weight:600}
+.ctl{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 max(16px,4vw) 72px}
+@media (min-width:900px){.app{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.stage{height:100%;justify-content:center;border-bottom:0;border-right:1px solid var(--line);padding:16px}}
+</style>
+<main class="app">
+<section class="stage" id="stage" aria-label="Shirt preview">
+  <canvas id="cv" role="img" aria-label="T-shirt mockup showing your design"></canvas>
+  <div id="bars">
+    <div class="tb">
+      <div class="seg mini" role="radiogroup" aria-label="Side of the shirt"><button type="button" role="radio" data-place="front">Front</button><button type="button" role="radio" data-place="back">Back</button></div>
+      <button type="button" class="zb" id="zoom"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg><span id="zl">Auto</span></button>
+      <button id="undo" class="ib" type="button" aria-label="Undo" disabled><svg class="i" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+      <button id="redo" class="ib" type="button" aria-label="Redo" disabled><svg class="i" viewBox="0 0 24 24"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+    </div>
+    <div class="rowb">
+      <div class="chips" id="chips" aria-live="polite"><span id="chType" class="chip"></span><span id="chDpi" class="chip"></span><span id="chSize" class="chip"></span><button type="button" id="chFix" class="chip fixchip" hidden></button></div>
+      <div class="selbar" id="selbar" hidden>
+        <div class="sinfo"><b id="selName"></b><span id="selMet"></span></div>
+        <button class="ib" type="button" data-q="edit" aria-label="Edit this layer"><svg class="i" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m14 6 4 4"/></svg></button>
+        <button class="ib" type="button" data-q="dup" aria-label="Duplicate this layer"><svg class="i" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></button>
+        <button class="ib" type="button" data-q="del" aria-label="Delete this layer"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+        <button class="ib" type="button" data-q="none" aria-label="Deselect"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;gap:2px;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:1 0 auto;min-height:48px;padding:0 10px;border:0;background:none;border-bottom:3px solid transparent;font-weight:600;cursor:pointer;color:var(--mute)}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--acc)}
+.pane{padding-top:14px;display:grid;gap:12px}
+.pane h2{font-size:24px}
+.pane .h3{font-size:20px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{min-height:44px;padding:9px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.danger{color:var(--bad)}
+.btn:disabled{opacity:.45;cursor:default}
+.tog{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.tog input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--acc)}
+.rng{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;align-items:center}
+.rng output{font-variant-numeric:tabular-nums;color:var(--mute);font-size:15px}
+.rrow{grid-column:1/-1;display:flex;align-items:center;gap:6px}
+.rrow input{flex:1;accent-color:var(--acc);height:32px;min-width:0}
+.ib.sm{font-size:22px;font-weight:600;line-height:1}
+.card{background:var(--panel);border-radius:14px;padding:12px;display:grid;gap:6px}
+select,input[type=text]{min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 10px;font-size:16px;width:100%}
+input[type=color]{width:52px;height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:3px}
+.lbl{font-size:14px;color:var(--mute);margin:0}
+.qs{display:flex;flex-wrap:wrap;gap:6px}
+.q{width:44px;height:44px;border-radius:50%;border:4px solid var(--bg);box-shadow:0 0 0 1.5px var(--line);cursor:pointer;padding:0}
+details.more{background:var(--panel);border-radius:12px;padding:0 12px}
+details.more summary{min-height:48px;display:flex;align-items:center;font-weight:600;cursor:pointer}
+details.more[open]{padding-bottom:12px}
+</style>
+<section class="ctl" id="ctl" aria-label="Controls">
+<div class="tabs" role="tablist" aria-label="Steps">
+  <button type="button" role="tab" id="tab-layers" aria-controls="pane-layers" aria-selected="true">Layers</button>
+  <button type="button" role="tab" id="tab-edit" aria-controls="pane-edit" aria-selected="false">Edit</button>
+  <button type="button" role="tab" id="tab-shirt" aria-controls="pane-shirt" aria-selected="false">Shirt</button>
+  <button type="button" role="tab" id="tab-print" aria-controls="pane-print" aria-selected="false">Print<span class="tbadge" id="tbFix" aria-hidden="true" hidden></span></button>
+</div>
+
+<style>
+.addg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.big{min-height:64px;display:grid;justify-items:center;align-content:center;gap:2px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);font-weight:600;cursor:pointer;padding:6px}
+.big svg.i{width:26px;height:26px}
+.big.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.big[aria-expanded=true]{border-color:var(--acc)}
+.lhead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.li{display:grid;grid-template-columns:44px minmax(0,1fr) 44px 44px 44px;gap:6px;align-items:center;background:var(--panel);border-radius:12px;padding:6px}
+.li.on{outline:2px solid var(--acc)}
+.li.off .th,.li.off .lname{opacity:.45}
+.th{width:44px;height:44px;border-radius:8px;display:block}
+.lname{text-align:left;background:none;border:0;min-height:44px;cursor:pointer;padding:0 4px;font-weight:600}
+.lname span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lname small{display:block;font-weight:400;color:var(--mute);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+<div class="pane" id="pane-layers" role="tabpanel" aria-labelledby="tab-layers">
+  <div class="addg">
+    <button class="big pri" id="pick" type="button"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-8 8"/></svg>Picture</button>
+    <button class="big" id="addText" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M5 6V4h14v2"/><path d="M12 4v16"/><path d="M9 20h6"/></svg>Text</button>
+    <button class="big" id="shapeBtn" type="button" aria-expanded="false" aria-controls="shapes"><svg class="i" viewBox="0 0 24 24"><circle cx="8" cy="9" r="5"/><rect x="11" y="11" width="10" height="10" rx="1.5"/></svg>Shape</button>
+  </div>
+  <input type="file" id="file" accept="image/*" class="sr" tabindex="-1" aria-hidden="true">
+  <div class="row" id="shapes" hidden></div>
+  <div class="row"><span class="lbl">Samples, made up for this demo:</span><button class="btn" type="button" data-sample="sunset">Sunset</button><button class="btn" type="button" data-sample="badge">Badge</button></div>
+  <div class="lhead"><h2 id="lhead">Layers</h2><button class="btn danger" id="clearAll" type="button">Clear all</button></div>
+  <p class="small" id="layNote"></p>
+  <ul class="list" id="list"></ul>
+  <button class="btn danger" id="clearBoth" type="button" hidden>Clear both sides</button>
+  <p class="small">Tap a layer on the shirt to select it, drag to move it, drag the round handle to resize, double-tap to edit.</p>
+  <details class="more"><summary>Fit the design to a spot</summary><p class="small">Moves and scales every layer on this side together. The print area itself stays put: the printer sets it for each spot on the shirt.</p><div class="row" id="fits"></div></details>
+  <details class="more"><summary>Start over from a template</summary><p class="small">Replaces this side’s layers. Undo brings them back.</p><div class="row"><button class="btn" type="button" data-demo="badge">Retro badge</button><button class="btn" type="button" data-demo="meme">Meme</button></div></details>
+</div>
+
+<style>
+.ehead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px}
+.tile{border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:6px;cursor:pointer;display:grid;gap:4px;font-weight:600;font-size:14px}
+.tile canvas{width:100%;aspect-ratio:1;border-radius:8px;display:block}
+.tile[aria-checked=true]{border-color:var(--acc)}
+.l3{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:8px;align-items:end}
+.l3 label,.wedit label{display:grid;gap:2px;font-size:14px;color:var(--mute)}
+.words{display:flex;flex-wrap:wrap;gap:6px}
+.w{min-height:44px;padding:4px 10px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;font-size:18px;line-height:1.1}
+.w[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.wedit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
+.pickl{display:grid;gap:8px}
+#aiList{margin:0;padding-left:20px}
+</style>
+<div class="pane" id="pane-edit" role="tabpanel" aria-labelledby="tab-edit" hidden>
+  <div id="edit" class="pane" style="padding:0"></div>
+</div>
+
+<style>
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px}
+.sw button{min-height:64px;border:2px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer;display:grid;justify-items:center;gap:4px;padding:6px;font-size:14px;font-weight:600}
+.sw i{width:30px;height:30px;border-radius:50%;border:1px solid rgba(0,0,0,.3)}
+.sw button[aria-checked=true]{border-color:var(--acc)}
+</style>
+<div class="pane" id="pane-shirt" role="tabpanel" aria-labelledby="tab-shirt" hidden>
+  <div><h2>Shirt color</h2><p class="small">Logo ink adapts to the color you pick.</p></div>
+  <div class="sw" id="sw" role="radiogroup" aria-label="Shirt color"></div>
+  <div class="rng"><label for="wear">Vintage wear on the whole design</label><output id="wearV"></output><div class="rrow"><input type="range" id="wear" min="0" max="100" step="1"></div></div>
+  <label class="tog"><input type="checkbox" id="guide"> Show the 12 × 16 in print area</label>
+  <p class="small">The mockup is a size L tee, about 22 in across the chest.</p>
+</div>
+
+<style>
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checks li{background:var(--panel);border-radius:12px;padding:10px 12px;border-left:5px solid var(--line)}
+.checks li.good{border-left-color:var(--good)}.checks li.warn{border-left-color:var(--warn)}.checks li.bad{border-left-color:var(--bad)}
+.checks li{color:var(--ink)}
+.checks b{display:block}
+.checks li .btn{margin-top:8px}
+.fixbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.tbadge{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:6px;padding:0 6px;border-radius:10px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;line-height:1;vertical-align:2px}
+.chip.fixchip{background:var(--acc);border-color:var(--acc);color:#fff;cursor:pointer;min-height:34px;padding:4px 12px;font-weight:700}
+.shop{display:grid;gap:12px;margin-top:8px;padding-top:18px;border-top:1px solid var(--line)}
+.fld{display:grid;gap:4px}
+a.btn{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
+.pf{max-width:100%;border-radius:10px;background:repeating-conic-gradient(#cfcfcf 0 25%,#f2f2f2 0 50%) 0 0/20px 20px;display:block}
+#toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);padding:8px 8px 8px 16px;border-radius:22px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s;width:max-content;max-width:calc(100% - 24px);z-index:9}
+#toast.on{opacity:1;pointer-events:auto}
+#tAct{min-height:40px;border:0;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;padding:0 16px;cursor:pointer;flex:none}
+</style>
+<div class="pane" id="pane-print" role="tabpanel" aria-labelledby="tab-print" hidden>
+  <div><h2 id="pcTitle" tabindex="-1">Print check</h2><p class="small" id="sideNote"></p></div>
+  <div class="card fixbar" id="fixbar" hidden><div><b id="fixTitle"></b><p class="small" style="margin:0">Applied in one step, so a single Undo reverts them.</p></div><button class="btn pri" id="fixAll" type="button">Apply suggested fixes</button></div>
+  <p class="small good" id="fixNote" hidden></p>
+  <ul class="checks" id="checks"></ul>
+  <label class="tog"><input type="checkbox" id="dots"> Turn see-through areas into solid dots (recommended for dark shirts)</label>
+  <div class="seg" role="radiogroup" aria-label="Print file resolution"><button type="button" role="radio" data-dpi="150">150 DPI file</button><button type="button" role="radio" data-dpi="300">300 DPI file</button></div>
+  <label class="tog"><input type="checkbox" id="own"> I own these pictures or have permission to print them. No celebrities, brands or movie stills.</label>
+  <div class="row"><button class="btn pri" id="savePf" type="button" disabled>Make print file</button><button class="btn" id="saveMk" type="button">Make mockup image</button><a class="btn" id="pfLink" hidden>Download file</a></div>
+  <p class="small" id="pfHint">Tick the box above to make the print file.</p>
+  <p class="small" id="pfOut" aria-live="polite"></p>
+  <img id="pfImg" class="pf" alt="Preview of the file on a checkerboard, which shows the transparent background" hidden>
+  <section class="shop" aria-labelledby="shopTitle">
+    <div><h2 id="shopTitle">Send to a shop</h2><p class="small">The shop prints the shirt and mails it. Pick one to see how it links, then save a package for a real test order from a computer.</p></div>
+    <div class="seg" role="radiogroup" aria-label="Shop" id="shopSeg"><button type="button" role="radio" data-shop="printful">Printful</button><button type="button" role="radio" data-shop="printify">Printify</button><button type="button" role="radio" data-shop="gelato">Gelato</button></div>
+    <div class="card" id="shopCard"></div>
+    <div class="fld"><span class="lbl" id="sizeLbl">Shirt size for the test order</span><div class="seg" role="radiogroup" aria-labelledby="sizeLbl" id="sizeSeg"></div></div>
+    <label class="fld"><span class="lbl">Web folder where you’ll put the print files (optional)</span><input type="text" id="shopUrl" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://yoursite.neocities.org/shirts/"></label>
+    <div class="row"><button class="btn pri" id="savePkg" type="button" disabled>Make Printful package</button><a class="btn" id="pkgLink" hidden>Download the package</a></div>
+    <p class="small" id="pkgHint">Tick the ownership box above to make the package.</p>
+    <p class="small" id="pkgOut" aria-live="polite"></p>
+    <p class="small">The prototype doesn’t place orders itself, because a shop key must never sit in a web page. The real app keeps keys on its server or in a desktop app and sends these same orders.</p>
+  </section>
+</div>
+</section>
+</main>
+<div id="toast" role="status" aria-live="polite"><span id="tMsg"></span><button id="tAct" type="button" hidden>Undo</button></div>
+<div id="help" class="sheet" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden>
+  <div class="sh-top">
+    <button type="button" class="ib" id="helpClose" aria-label="Close help"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <h2 id="helpTitle">Help &amp; guide</h2>
+  </div>
+  <div class="sh-body" id="helpBody">
+    <div class="sh-wrap">
+      <label class="sr" for="helpQ">Search help</label>
+      <input type="search" id="helpQ" placeholder="Search help, like “blurry” or “dots”" autocomplete="off" spellcheck="false">
+      <nav class="toc" id="helpToc" aria-label="Help topics"></nav>
+
+      <section class="hs" id="h-start" data-t="Quick start">
+        <h3>Quick start</h3>
+        <ol>
+          <li><b>Add a picture</b> in Layers. Photos, memes, logos and AI pictures all work.</li>
+          <li><b>Add words or shapes</b> if you like. Tap the shirt to pick a layer, drag to move it, and pull the round corner handle to resize it.</li>
+          <li><b>Pick the shirt color</b> in the Shirt tab.</li>
+          <li><b>Open Print.</b> Tap “Apply suggested fixes” if the check found anything, tick the ownership box, and save the print file.</li>
+          <li><b>Send to a shop</b> at the bottom of Print: a package for a test order.</li>
+        </ol>
+      </section>
+
+      <section class="hs" id="h-shirt" data-t="The shirt">
+        <h3>The shirt preview</h3>
+        <ul>
+          <li><b>Select and move:</b> tap a layer on the shirt, then drag it. It snaps to the center line when it gets close.</li>
+          <li><b>Resize:</b> drag the round handle at the selected layer’s corner.</li>
+          <li><b>Edit:</b> double-tap a layer, or use the bar under the shirt: Edit, Duplicate, Delete and Deselect. The bar also shows the layer’s size and sharpness.</li>
+          <li><b>Zoom:</b> Auto shows the whole shirt while you browse and moves in close while you edit. The zoom button switches between Auto, Shirt, Area and Close.</li>
+          <li><b>Front and back</b> each have their own layers and their own print file.</li>
+          <li>The orange <b>“suggested fix”</b> badge means the print check found something. Tap it to see what.</li>
+        </ul>
+      </section>
+
+      <section class="hs" id="h-pics" data-t="Pictures">
+        <h3>Pictures</h3>
+        <ul>
+          <li><b>Logo or photo:</b> the app guesses which one you added. Change it in Edit, under Picture type.</li>
+          <li><b>Logo cleanup:</b> removes a plain background (tune “How much counts as background”), clears the inside of letters and rings, and flips dark ink to light on dark shirts. Colored parts stay as they are.</li>
+          <li><b>Photo edges:</b> As is, Rounded, Soft fade, Halftone or Circle. Soft edges look more like a real printed tee than a hard rectangle does.</li>
+          <li><b>Lift shadows:</b> brightens the darkest parts of a photo so they don’t vanish into a dark shirt.</li>
+          <li><b>Sharpness:</b> aim for 150 DPI or more at the printed size. “Shrink to sharp size” finds the widest size that stays sharp.</li>
+          <li class="claude-only"><b>Check for glitches:</b> Claude looks for warped hands, garbled letters and leftover boxes. It only runs when you tap it.</li>
+        </ul>
+      </section>
+
+      <section class="hs" id="h-text" data-t="Text">
+        <h3>Text</h3>
+        <ul>
+          <li><b>Styles:</b> Meme (white letters with a black outline), Label (a box behind the words), Plain, and Sunset (a retro gradient).</li>
+          <li><b>Fonts:</b> eight free fonts. Anton is the free match for the classic meme font.</li>
+          <li><b>One word at a time:</b> tap a word under “Words” to give it its own font, color or black box.</li>
+          <li><b>Layout shapes:</b> Straight, Arch, Dip, Circle and Wave. An arch and a dip with the same radius and spot share one circle, like a badge.</li>
+          <li>Long lines wrap on their own to stay inside the print area.</li>
+        </ul>
+      </section>
+
+      <section class="hs" id="h-layers" data-t="Layers">
+        <h3>Shapes and layers</h3>
+        <ul>
+          <li><b>Shapes:</b> circle, ring, box, star, banner and sunburst.</li>
+          <li><b>Layer list:</b> higher in the list prints on top. The eye hides a layer, and the arrows move it up or down.</li>
+          <li><b>Opacity and blending:</b> Multiply darkens and Screen lightens what’s below. Cut out erases what’s below, so the shirt shows through.</li>
+          <li><b>Fit the design to a spot:</b> full front, center chest, left chest, full back or upper back. It moves and scales every layer on that side together.</li>
+          <li><b>Clear all</b> empties a side, and “Clear both sides” empties both. Undo is right in the message.</li>
+        </ul>
+      </section>
+
+      <section class="hs" id="h-check" data-t="Print check">
+        <h3>Print check and fixes</h3>
+        <p>The Print tab checks the side you’re working on. Each problem has its own Fix button. “Apply suggested fixes” does them all in one step, and a single Undo takes them all back.</p>
+        <dl>
+          <dt>A bit soft, or too blurry</dt><dd>The picture has under 150 DPI at its size. Fix: shrink it to its sharp size. Captions and rings sitting on it shrink with it.</dd>
+          <dt>Dark areas blend in</dt><dd>Lots of near-black on a dark shirt. Fix: lift the shadows.</dd>
+          <dt>Hard rectangle</dt><dd>A photo would print as a stiff box. Fix: soft fade edges.</dd>
+          <dt>Hard to see</dt><dd>Text or a shape is too close to the shirt color. Fix: switch it to white or black.</dd>
+          <dt>See-through areas may print chalky</dt><dd>Fades or low opacity on a colored shirt with dots off. Fix: turn the dots on.</dd>
+          <dt>Hangs outside the print area</dt><dd>Part of the design would be cut off. Fix: pull it back inside.</dd>
+        </dl>
+      </section>
+
+      <section class="hs" id="h-dots" data-t="Why dots?">
+        <h3>Why the dots?</h3>
+        <p>Shirt printers (DTG) put white ink under every pixel that isn’t fully clear, so colors show up on a colored shirt. A soft fade or a 50% layer is half clear, so it can print as a chalky haze. With “see-through areas as dots” on, the print file turns those areas into tiny solid dots, about 25 per inch, like old comic-book printing. White shirts don’t get the white layer, so dots are optional there.</p>
+      </section>
+
+      <section class="hs" id="h-files" data-t="Print files">
+        <h3>Print files</h3>
+        <ul>
+          <li>The print file is a transparent PNG of the design at 150 or 300 DPI. Text is drawn at print size, so it stays crisp.</li>
+          <li>The mockup image is a picture of the shirt, for sharing.</li>
+          <li>Tick the ownership box first: print only pictures you own or have permission to use. No celebrities, brands or movie stills.</li>
+        </ul>
+      </section>
+
+      <section class="hs" id="h-shop" data-t="Shops">
+        <h3>Sending to a shop</h3>
+        <ul>
+          <li>At the bottom of Print, pick <b>Printful</b>, <b>Printify</b> or <b>Gelato</b>, a size, and the web folder where you’ll put the files.</li>
+          <li>The package is a zip: the whole print area as a PNG for each side, mockups, a draft order in that shop’s format, and a README with the steps.</li>
+          <li><b>Printful</b> is ready for a test: a draft costs nothing until you confirm it. <b>Printify</b> needs its order approval set to Manual first, or an order can go to print by itself. <b>Gelato</b> never prints or charges a draft.</li>
+          <li>Never put a shop key or token in a web page. That’s why the prototype doesn’t place orders itself.</li>
+        </ul>
+      </section>
+
+      <section class="hs" id="h-keys" data-t="Shortcuts">
+        <h3>Keyboard shortcuts</h3>
+        <table class="kb">
+          <tr><th scope="row">Undo, redo</th><td><kbd>Ctrl</kbd> <kbd>Z</kbd>, <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Z</kbd> (<kbd>⌘</kbd> on a Mac)</td></tr>
+          <tr><th scope="row">Nudge the selected layer</th><td>Arrow keys, 0.1 in. Hold <kbd>Shift</kbd> for 1 in</td></tr>
+          <tr><th scope="row">Duplicate</th><td><kbd>Ctrl</kbd> <kbd>D</kbd></td></tr>
+          <tr><th scope="row">Delete</th><td><kbd>Delete</kbd> or <kbd>Backspace</kbd></td></tr>
+          <tr><th scope="row">Deselect, close help</th><td><kbd>Esc</kbd></td></tr>
+          <tr><th scope="row">Tour</th><td>Arrow keys move between steps, <kbd>Esc</kbd> ends it</td></tr>
+        </table>
+      </section>
+
+      <section class="hs" id="h-words" data-t="Glossary">
+        <h3>Glossary</h3>
+        <dl>
+          <dt>DPI</dt><dd>Dots per inch: how many picture pixels land in each inch of shirt. 150 or more looks sharp.</dd>
+          <dt>DTG</dt><dd>Direct to garment: an inkjet printer for fabric, used by most print-on-demand shops.</dd>
+          <dt>Underbase</dt><dd>The white ink a DTG printer lays down first on colored shirts.</dd>
+          <dt>Halftone</dt><dd>Making shades out of solid dots of different sizes.</dd>
+          <dt>Print area</dt><dd>The biggest space the printer can cover: 12 × 16 in on the front here.</dd>
+          <dt>Placement</dt><dd>Where a print goes on the shirt: full front, left chest, upper back and so on.</dd>
+          <dt>Cut out (knockout)</dt><dd>Letting the shirt fabric show through the design on purpose.</dd>
+          <dt>Mockup</dt><dd>A picture of the shirt with the design on it, for previews.</dd>
+          <dt>Draft order</dt><dd>An order a shop holds without printing or charging until you confirm it.</dd>
+        </dl>
+      </section>
+
+      <section class="hs" id="h-faq" data-t="Troubleshooting">
+        <h3>Troubleshooting</h3>
+        <dl>
+          <dt>My picture looks blurry</dt><dd>It’s too small for its printed size. Shrink it (the print check can do it for you) or use a bigger file.</dd>
+          <dt>Parts of my logo vanished on a dark shirt</dt><dd>Turn on “Flip dark ink” in Edit. For photos, lift the shadows.</dd>
+          <dt>The background didn’t come off</dt><dd>Raise “How much counts as background”. Busy photo backgrounds need the cutout feature that comes later.</dd>
+          <dt>Saving doesn’t work</dt><dd>Some views can’t save files. The file then shows as a picture: press and hold it to save.</dd>
+          <dt>The fonts look plain</dt><dd>Fonts load from the web. Check the connection and reopen the app.</dd>
+        </dl>
+      </section>
+
+      <section class="hs" id="h-about" data-t="About">
+        <h3>About</h3>
+        <p><b>Shirtwave</b> prototype: any picture, a shirt that looks right. Built with Claude.</p>
+        <p class="small">Test build 1, December 13, 2026. Testing? The Feedback button at the top has things to try and sends your notes.</p>
+        <p class="small">Your pictures stay on this page.<span class="claude-only"> They’re only sent to Claude if you tap “Check for glitches”.</span> Fonts are free under the SIL Open Font License, and the sample pictures are drawn in code.</p>
+        <div class="row"><button class="btn pri" id="replayTour" type="button">Replay the tour</button></div>
+      </section>
+      <p class="small" id="helpNone" hidden>No help topics match that. Try a shorter word.</p>
+    </div>
+  </div>
+</div>
+<div id="fb" class="sheet" role="dialog" aria-modal="true" aria-labelledby="fbTitle" hidden>
+  <div class="sh-top">
+    <button type="button" class="ib" id="fbClose" aria-label="Close"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <h2 id="fbTitle">Test Shirtwave</h2>
+  </div>
+  <div class="sh-body" id="fbBody">
+    <div class="sh-wrap">
+      <div>
+        <p style="margin:0 0 6px">Thanks for testing! Try the list below (about 10 minutes), then send your notes to <span class="fbHost"></span>. The ticks fill in as you go.</p>
+        <p class="small" style="margin:0">Heads-up: nothing gets ordered or charged, and designs aren’t kept when you close the app yet. Your pictures stay on your device<span class="claude-only"> unless you tap “Check for glitches”, which sends that picture to Claude</span>. <span id="fbBuild"></span></p>
+      </div>
+
+      <section class="hs" aria-labelledby="fbTryT">
+        <h3 id="fbTryT">Things to try <span class="prog" id="fbProg"></span></h3>
+        <ul class="tasks" id="fbTasks"></ul>
+      </section>
+
+      <section class="hs" aria-labelledby="fbQsT">
+        <h3 id="fbQsT">Your notes</h3>
+        <div class="qs2">
+          <div class="fq"><span class="lbl" id="qRateL">Overall, how was it?</span><div class="stars" id="qRate" role="radiogroup" aria-labelledby="qRateL"></div></div>
+          <div class="fq"><span class="lbl" id="qBuyL">Would you order a shirt made with it?</span><div class="seg" id="qBuy" role="radiogroup" aria-labelledby="qBuyL"><button type="button" role="radio" data-buy="Yes">Yes</button><button type="button" role="radio" data-buy="Maybe">Maybe</button><button type="button" role="radio" data-buy="No">No</button></div></div>
+          <label class="fld"><span class="lbl">What did you make?</span><textarea id="qMade" data-q="made" rows="2"></textarea></label>
+          <label class="fld"><span class="lbl">What was confusing or slow?</span><textarea id="qHard" data-q="hard" rows="3"></textarea></label>
+          <label class="fld"><span class="lbl">Did anything break or look wrong? What were you doing?</span><textarea id="qBug" data-q="bug" rows="3"></textarea></label>
+          <label class="fld"><span class="lbl">One thing you’d add or change</span><textarea id="qIdea" data-q="idea" rows="2"></textarea></label>
+          <label class="fld"><span class="lbl">Your name, so <span class="fbHost"></span> knows who it’s from</span><input type="text" id="qName" data-q="name" autocomplete="name"></label>
+          <label class="tog"><input type="checkbox" id="qDiag"> Add tech details: phone or computer, browser, screen size, what you tried, and any error messages. No pictures or designs.</label>
+        </div>
+      </section>
+
+      <section class="hs" aria-labelledby="fbSendT">
+        <h3 id="fbSendT">Send it</h3>
+        <label class="lbl" for="fbText">This is exactly what gets sent:</label>
+        <textarea id="fbText" readonly rows="9"></textarea>
+        <div class="row" style="margin-top:8px"><button class="btn pri" id="fbShare" type="button">Send to <span class="fbHost"></span></button><button class="btn" id="fbCopy" type="button">Copy text</button></div>
+        <p class="small" id="fbOut" aria-live="polite"></p>
+        <p class="small">Send opens your share menu where it can, so you can pick Messages or any app. Otherwise it copies the text for you to paste into a message.<span class="claude-only"> If you see a comment button at the top of the app, you can also pin a note to any spot.</span></p>
+      </section>
+    </div>
+  </div>
+</div>
+<div id="tour" class="tour" hidden><div class="t-spot" id="tSpot"></div><div class="t-card" id="tCard" role="dialog" aria-modal="true" aria-labelledby="tTitle" aria-describedby="tText"><div class="t-logo" id="tLogo"><svg viewBox="0 0 512 512" width="64" height="64" aria-hidden="true" focusable="false"><use href="#lg-mark"/></svg></div><span class="t-step" id="tStep"></span><h2 id="tTitle"></h2><p id="tText"></p><div class="t-row"><button class="btn" id="tSkip" type="button">Skip tour</button><span class="grow"></span><button class="btn" id="tBack" type="button">Back</button><button class="btn pri" id="tNext" type="button">Next</button></div></div></div>
+
+<script>
+{
+if (window.claude) document.documentElement.classList.add('has-claude');
+const ERRS = [];
+window.addEventListener('error', e => { if (ERRS.length < 8) ERRS.push(String(e.message || 'error').slice(0, 140) + (e.lineno ? ' (line ' + e.lineno + ')' : '')); });
+window.addEventListener('unhandledrejection', e => { const r = e.reason; if (ERRS.length < 8) ERRS.push('Promise: ' + String((r && (r.message || r.code)) || r).slice(0, 140)); });
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const r1 = v => Math.round(v * 10) / 10;
+const r2 = v => Math.round(v * 100) / 100;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const mk = (w, h) => { const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c; };
+const rd = c => c.getContext('2d', { willReadFrequently: true });
+const rng = seed => () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const hexRgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const lum = (r, g, b) => (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+const lumHex = h => lum(...hexRgb(h));
+const shade = (h, a) => 'rgb(' + hexRgb(h).map(v => Math.round(a < 0 ? v * (1 + a) : v + (255 - v) * a)).join(',') + ')';
+const okHex = v => /^#[0-9a-f]{6}$/i.test(v || '') ? v : '#ffffff';
+const lin = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; };
+const relL = h => { const [r, g, b] = hexRgb(okHex(h)).map(lin); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+const contrast = (a, b) => { const x = relL(a), y = relL(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+const over = (a, b) => !!(a && b && a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h);
+const dist3 = (r, g, b, B) => Math.sqrt((r - B[0]) ** 2 + (g - B[1]) ** 2 + (b - B[2]) ** 2);
+const median = arr => [0, 1, 2].map(k => { const v = arr.map(p => p[k]).sort((a, b) => a - b); return v[v.length >> 1]; });
+const RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const VIEW = { x0: -17, y0: -1.5, w: 34, h: 32.5 }, ASP = VIEW.w / VIEW.h;
+const AW = 12, AH = 16;
+const AREAS = { front: { x: -6, y: 4 }, back: { x: -6, y: 2.6 } };
+const FITS = { front: [['Full front', 0.25, 0.4, 11.5, 15], ['Center chest', 2, 0.6, 8, 8], ['Left chest', 7.4, 1.2, 3.5, 3.5]], back: [['Full back', 0.25, 0.5, 11.5, 15], ['Upper back', 1.5, 0.3, 9, 3.5]] };
+const SHIRTS = [
+  { id: 'white', name: 'White', hex: '#f4f3ef' }, { id: 'black', name: 'Black', hex: '#1c1c1e' }, { id: 'heather', name: 'Heather', hex: '#9c9ca1', heather: true },
+  { id: 'navy', name: 'Navy', hex: '#1f2b47' }, { id: 'red', name: 'Red', hex: '#b3262e' }, { id: 'forest', name: 'Forest', hex: '#2d4a35' }, { id: 'sand', name: 'Sand', hex: '#d9c7a7' }
+];
+const QCOL = [['#ffffff', 'White'], ['#141110', 'Black'], ['#ff4a1c', 'Vermilion'], ['#ffd23f', 'Yellow'], ['#ff2e88', 'Pink'], ['#3ec6ff', 'Sky blue'], ['#5fd08a', 'Green'], ['#8a5cff', 'Violet']];
+const FONTS = ['Anton', 'Oswald', 'Bebas Neue', 'Bangers', 'Permanent Marker', 'Press Start 2P', 'Monoton', 'Pacifico'];
+const EDGES = [['hard', 'As is'], ['rounded', 'Rounded'], ['fade', 'Soft fade'], ['halftone', 'Halftone'], ['circle', 'Circle']];
+const TSTYLES = [['meme', 'Meme'], ['label', 'Label'], ['plain', 'Plain'], ['sunset', 'Sunset']];
+const TSHAPES = [['line', 'Straight'], ['up', 'Arch'], ['down', 'Dip'], ['circle', 'Circle'], ['wave', 'Wave']];
+const SHAPES = [['circle', 'Circle'], ['ring', 'Ring'], ['rect', 'Box'], ['star', 'Star'], ['banner', 'Banner'], ['rays', 'Sunburst']];
+const BLENDS = [['normal', 'Normal'], ['multiply', 'Multiply'], ['screen', 'Screen'], ['cut', 'Cut out']];
+const GCO = { normal: 'source-over', multiply: 'multiply', screen: 'screen', cut: 'destination-out' };
+const TABS = ['layers', 'edit', 'shirt', 'print'];
+const ZOOMS = [['auto', 'Auto', 'Auto: whole shirt while you browse, close-up while you edit'], ['shirt', 'Shirt', 'Whole shirt'], ['area', 'Area', 'Print area'], ['layer', 'Close', 'Close-up on the selected layer']];
+const ICON = {
+  eye: '<svg class="i" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  off: '<svg class="i" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.2M6.1 6.1A17 17 0 0 0 2 12s3.5 7 10 7a9.7 9.7 0 0 0 4.2-.9"/></svg>',
+  up: '<svg class="i" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg>',
+  down: '<svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>'
+};
+const fcss = (f, px) => (f === 'Oswald' ? '700 ' : '400 ') + px + 'px "' + f + '", Impact, "Arial Black", sans-serif';
+const lineF = f => f === 'Monoton' || f === 'Press Start 2P' ? 1.3 : f === 'Pacifico' ? 1.4 : 1.08;
+
+const defaults = () => ({ layers: { front: [], back: [] }, shirt: 'black', guide: true, wear: 0, dots: true, dpi: 300, nextId: 1 });
+let S = defaults();
+const imgs = new Map(), pc = new Map(), ec = new Map();
+let ecPx = 0, place = 'front', upSeq = 0, sel = null, drag = null, rs = null, wsel = null, tab = 'layers', raf = 0, lt = 0, tt = 0;
+let dl = null, ai = null, aiCtl = null, hist = [], hi = -1, zoom = 'auto', view = Object.assign({}, VIEW), frozen = null, handle = null, snapLine = false, lastTap = { id: null, t: 0 };
+const meas = mk(8, 8).getContext('2d');
+const stack = () => S.layers[place];
+const cur = () => stack().find(l => l.id === sel) || null;
+const shirt = () => SHIRTS.find(s => s.id === S.shirt) || SHIRTS[0];
+const isDark = () => lumHex(shirt().hex) < 0.45;
+const opOf = l => l.op == null ? 1 : l.op;
+const LSK = 'shirt-proto-ui';
+let ui = {}; try { ui = JSON.parse(localStorage.getItem(LSK) || '{}') || {}; } catch (e) { ui = {}; }
+const saveUI = () => { try { localStorage.setItem(LSK, JSON.stringify({ zoom, tab, shop, size: shopSize, url: shopUrl, tour: tourDone, act })); } catch (e) {} };
+
+/* ---------- sample pictures, drawn in code ---------- */
+function makeSunset() {
+  const W = 1500, H = 1100, c = mk(W, H), g = c.getContext('2d'), hz = H * 0.6;
+  let gr = g.createLinearGradient(0, 0, 0, hz);
+  gr.addColorStop(0, '#120a2e'); gr.addColorStop(0.55, '#5b1f66'); gr.addColorStop(1, '#ff7a45');
+  g.fillStyle = gr; g.fillRect(0, 0, W, hz);
+  const R = rng(42); g.fillStyle = '#fff';
+  for (let i = 0; i < 140; i++) { const x = R() * W, y = R() * hz * 0.6, r = R() * 1.8 + 0.4; g.globalAlpha = 0.35 + R() * 0.6; g.beginPath(); g.arc(x, y, r, 0, 6.2832); g.fill(); }
+  g.globalAlpha = 1;
+  const sr = H * 0.27, sx = W / 2, sy = hz - sr * 0.15;
+  g.save(); g.globalAlpha = 0.3; g.fillStyle = '#ff6a3d'; g.beginPath(); g.arc(sx, sy, sr * 1.25, 0, 6.2832); g.fill(); g.restore();
+  const sun = mk(W, H), s = sun.getContext('2d');
+  gr = s.createLinearGradient(0, sy - sr, 0, sy + sr);
+  gr.addColorStop(0, '#ffe45c'); gr.addColorStop(0.55, '#ff8a3d'); gr.addColorStop(1, '#ff2e88');
+  s.fillStyle = gr; s.beginPath(); s.arc(sx, sy, sr, 0, 6.2832); s.fill();
+  s.globalCompositeOperation = 'destination-out';
+  for (let i = 0; i < 7; i++) s.fillRect(0, sy - sr * 0.05 + i / 7 * sr * 0.95, W, 3 + i * 3.2);
+  g.drawImage(sun, 0, 0);
+  const ridge = (amp, col, seed) => { const r = rng(seed); g.fillStyle = col; g.beginPath(); g.moveTo(0, hz); for (let x = 0; x <= W + 60; x += 40 + r() * 70) g.lineTo(x, hz - r() * amp); g.lineTo(W, hz); g.closePath(); g.fill(); };
+  ridge(H * 0.16, '#3a1550', 7); ridge(H * 0.09, '#24103a', 11);
+  gr = g.createLinearGradient(0, hz, 0, H); gr.addColorStop(0, '#2a0f3f'); gr.addColorStop(1, '#0c0618');
+  g.fillStyle = gr; g.fillRect(0, hz, W, H - hz);
+  g.save(); g.beginPath(); g.rect(0, hz, W, H - hz); g.clip();
+  for (const [lw, a] of [[9, 0.18], [2.4, 0.9]]) {
+    g.strokeStyle = 'rgba(255,62,200,' + a + ')'; g.lineWidth = lw; g.beginPath();
+    for (let i = -14; i <= 14; i++) { g.moveTo(W / 2 + i * 18, hz); g.lineTo(W / 2 + i * 210, H); }
+    for (let k = 1; k < 14; k++) { const y = hz + (H - hz) * Math.pow(k / 13, 2.1); g.moveTo(0, y); g.lineTo(W, y); }
+    g.stroke();
+  }
+  g.restore();
+  g.fillStyle = 'rgba(255,170,120,0.8)'; g.fillRect(0, hz - 1.5, W, 3);
+  const id = g.getImageData(0, 0, W, H), d = id.data, R2 = rng(5);
+  for (let o = 0; o < d.length; o += 4) { const n = (R2() - 0.5) * 14; d[o] += n; d[o + 1] += n; d[o + 2] += n; }
+  g.putImageData(id, 0, 0);
+  return c;
+}
+function makeBadge() {
+  const N = 900, c = mk(N, N), g = c.getContext('2d'), cx = N / 2, cy = N / 2;
+  g.fillStyle = '#ffffff'; g.fillRect(0, 0, N, N);
+  g.strokeStyle = '#111'; g.lineWidth = 34; g.beginPath(); g.arc(cx, cy, 392, 0, 6.2832); g.stroke();
+  g.lineWidth = 8; g.beginPath(); g.arc(cx, cy, 344, 0, 6.2832); g.stroke();
+  g.fillStyle = '#111';
+  const ell = (x, y, rx, ry, rot) => { g.beginPath(); g.ellipse(x, y, rx, ry, rot, 0, 6.2832); g.fill(); };
+  ell(cx, cy + 40, 118, 98, 0); ell(cx - 150, cy - 60, 46, 60, -0.35); ell(cx - 58, cy - 128, 48, 64, -0.12); ell(cx + 58, cy - 128, 48, 64, 0.12); ell(cx + 150, cy - 60, 46, 60, 0.35);
+  const star = (x, y, r) => { g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * 0.45 : r; g.lineTo(x + Math.cos(a) * q, y + Math.sin(a) * q); } g.closePath(); g.fill(); };
+  g.fillStyle = '#d62828'; star(cx - 238, cy + 190, 30); star(cx + 238, cy + 190, 30);
+  g.fillStyle = '#111'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+  g.font = '400 92px Anton, Impact, "Arial Black", sans-serif'; g.fillText('GOOD DOG', cx, cy - 210);
+  g.font = '400 84px Anton, Impact, "Arial Black", sans-serif'; g.fillText('CLUB', cx, cy + 222);
+  return c;
+}
+
+/* ---------- picture analysis and cleanup ---------- */
+function detect(c) {
+  const n = 64, t = mk(n, n), g = rd(t); g.drawImage(c, 0, 0, n, n);
+  const d = g.getImageData(0, 0, n, n).data, bord = []; let clear = 0;
+  for (let i = 0; i < n; i++) for (const [x, y] of [[i, 0], [i, n - 1], [0, i], [n - 1, i]]) { const o = (y * n + x) * 4; if (d[o + 3] < 128) clear++; bord.push([d[o], d[o + 1], d[o + 2]]); }
+  if (clear > bord.length * 0.3) return { type: 'logo', cut: true };
+  const B = median(bord); let sd = 0;
+  for (const p of bord) sd += dist3(p[0], p[1], p[2], B);
+  sd /= bord.length;
+  let near = 0; const bk = new Map();
+  for (let o = 0; o < d.length; o += 4) { if (dist3(d[o], d[o + 1], d[o + 2], B) < 40) near++; const k = (d[o] >> 4) << 8 | (d[o + 1] >> 4) << 4 | d[o + 2] >> 4; bk.set(k, (bk.get(k) || 0) + 1); }
+  let cols = 0; for (const v of bk.values()) if (v > 16) cols++;
+  return { type: sd < 22 && near > n * n * 0.3 && cols < 40 ? 'logo' : 'photo', cut: false };
+}
+function keyBg(id, tol, holes) {
+  const d = id.data, W = id.width, H = id.height, N = W * H, bord = [], step = Math.max(1, Math.floor((W + H) / 400));
+  for (let x = 0; x < W; x += step) for (const y of [0, H - 1]) { const o = (y * W + x) * 4; bord.push([d[o], d[o + 1], d[o + 2]]); }
+  for (let y = 0; y < H; y += step) for (const x of [0, W - 1]) { const o = (y * W + x) * 4; bord.push([d[o], d[o + 1], d[o + 2]]); }
+  const B = median(bord), t1 = tol, t0 = tol * 0.45;
+  const apply = o => {
+    const dd = dist3(d[o], d[o + 1], d[o + 2], B);
+    if (dd >= t1) return;
+    const a = dd <= t0 ? 0 : (dd - t0) / (t1 - t0);
+    if (a <= 0) { d[o + 3] = 0; return; }
+    for (let k = 0; k < 3; k++) d[o + k] = (d[o + k] - (1 - a) * B[k]) / a;
+    d[o + 3] = Math.min(d[o + 3], Math.round(a * 255));
+  };
+  if (holes) { for (let o = 0; o < N * 4; o += 4) apply(o); return; }
+  const seen = new Uint8Array(N), q = new Int32Array(N); let qh = 0, qt = 0;
+  const push = i => { if (seen[i]) return; seen[i] = 1; const o = i * 4; if (dist3(d[o], d[o + 1], d[o + 2], B) < t1) q[qt++] = i; };
+  for (let x = 0; x < W; x++) { push(x); push((H - 1) * W + x); }
+  for (let y = 0; y < H; y++) { push(y * W); push(y * W + W - 1); }
+  while (qh < qt) {
+    const i = q[qh++], x = i % W, y = (i / W) | 0;
+    apply(i * 4);
+    if (x > 0) push(i - 1);
+    if (x < W - 1) push(i + 1);
+    if (y > 0) push(i - W);
+    if (y < H - 1) push(i + W);
+  }
+}
+function adaptInk(id, Ls) {
+  const d = id.data; let sum = 0, ws = 0;
+  for (let o = 0; o < d.length; o += 4) {
+    const a = d[o + 3] / 255; if (a < 0.1) continue;
+    const mx = Math.max(d[o], d[o + 1], d[o + 2]), mn = Math.min(d[o], d[o + 1], d[o + 2]);
+    if (mx - mn > 60) continue;
+    sum += lum(d[o], d[o + 1], d[o + 2]) * a; ws += a;
+  }
+  if (!ws || Math.abs(sum / ws - Ls) >= 0.35) return false;
+  for (let o = 0; o < d.length; o += 4) {
+    if (!d[o + 3]) continue;
+    const mx = Math.max(d[o], d[o + 1], d[o + 2]), mn = Math.min(d[o], d[o + 1], d[o + 2]), w = clamp((mx - mn - 40) / 60, 0, 1);
+    for (let k = 0; k < 3; k++) d[o + k] = (255 - d[o + k]) * (1 - w) + d[o + k] * w;
+  }
+  return true;
+}
+function cropAlpha(c) {
+  const W = c.width, H = c.height, d = rd(c).getImageData(0, 0, W, H).data;
+  let x0 = W, y0 = H, x1 = -1, y1 = -1;
+  for (let y = 0; y < H; y++) { const row = y * W * 4; for (let x = 0; x < W; x++) if (d[row + x * 4 + 3] > 8) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } }
+  if (x1 < 0 || (x0 === 0 && y0 === 0 && x1 === W - 1 && y1 === H - 1)) return c;
+  x0 = Math.max(0, x0 - 2); y0 = Math.max(0, y0 - 2); x1 = Math.min(W - 1, x1 + 2); y1 = Math.min(H - 1, y1 + 2);
+  const o = mk(x1 - x0 + 1, y1 - y0 + 1); o.getContext('2d').drawImage(c, -x0, -y0); return o;
+}
+function measureDark(c) {
+  const n = 48, t = mk(n, n), g = rd(t); g.drawImage(c, 0, 0, n, n);
+  const d = g.getImageData(0, 0, n, n).data; let a = 0, k = 0;
+  for (let o = 0; o < d.length; o += 4) { if (d[o + 3] < 128) continue; a++; if (lum(d[o], d[o + 1], d[o + 2]) < 0.12) k++; }
+  return a ? k / a : 0;
+}
+function getImg(id) {
+  let im = imgs.get(id);
+  if (!im && (id === 'sample:sunset' || id === 'sample:badge')) { const c = id === 'sample:badge' ? makeBadge() : makeSunset(); im = { c, det: detect(c) }; imgs.set(id, im); }
+  return im || null;
+}
+function putUpload(img) {
+  const w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, 2400 / Math.max(w, h)), c = mk(w * k, h * k), g = rd(c);
+  g.imageSmoothingQuality = 'high'; g.drawImage(img, 0, 0, c.width, c.height);
+  const id = 'u' + (++upSeq); imgs.set(id, { c, det: detect(c) });
+  const used = new Set(); for (const p of ['front', 'back']) for (const l of S.layers[p]) if (l.imgId) used.add(l.imgId);
+  const ups = [...imgs.keys()].filter(x => x[0] === 'u');
+  while (ups.length > 10) { const x = ups.shift(); if (!used.has(x) && x !== id) imgs.delete(x); }
+  return id;
+}
+function getProc(Ly) {
+  const im = getImg(Ly.imgId); if (!im) return null;
+  const key = [Ly.imgId, Ly.type, Ly.bg, Ly.tol, Ly.holes, Ly.adapt, Ly.adapt && Ly.type === 'logo' ? S.shirt : '', Ly.type === 'photo' ? Ly.lift || 0 : ''].join('|');
+  const e = pc.get(Ly.id); if (e && e.key === key) return e;
+  let proc = im.c, flipped = false;
+  if (Ly.type === 'logo') {
+    const c = mk(im.c.width, im.c.height), g = rd(c); g.drawImage(im.c, 0, 0);
+    const id = g.getImageData(0, 0, c.width, c.height);
+    if (Ly.bg && !im.det.cut) keyBg(id, Ly.tol, Ly.holes);
+    if (Ly.adapt) flipped = adaptInk(id, lumHex(shirt().hex));
+    g.putImageData(id, 0, 0); proc = cropAlpha(c);
+  } else if (Ly.lift > 0) {
+    const c = mk(im.c.width, im.c.height), g = rd(c); g.drawImage(im.c, 0, 0);
+    const id = g.getImageData(0, 0, c.width, c.height), d = id.data, L = Ly.lift * 0.45;
+    for (let o = 0; o < d.length; o += 4) {
+      const Y = lum(d[o], d[o + 1], d[o + 2]); if (Y > 0.98) continue;
+      const Y2 = Y + L * (1 - Y) ** 3, k = Math.min(2.5, Math.sqrt(Y2 / Math.max(Y, 0.004)));
+      for (let j = 0; j < 3; j++) d[o + j] = (Y2 + (d[o + j] / 255 - Y) * k) * 255;
+    }
+    g.putImageData(id, 0, 0); proc = c;
+  }
+  const n = { key, proc, flipped, dark: measureDark(proc) }; pc.set(Ly.id, n); return n;
+}
+const maxW = Ly => { const p = getProc(Ly); return p ? r1(Math.min(12, 16 * p.proc.width / p.proc.height)) : 12; };
+const dpiOf = Ly => { const p = getProc(Ly); return p ? Math.round(p.proc.width / Ly.w) : 0; };
+
+/* ---------- layers: geometry and drawing ---------- */
+function imgRect(Ly) { const p = getProc(Ly); if (!p) return null; const h = Ly.w * p.proc.height / p.proc.width; return { x: Ly.x - Ly.w / 2, y: Ly.y - h / 2, w: Ly.w, h }; }
+const shapeRect = Ly => ({ x: Ly.x - Ly.w / 2, y: Ly.y - Ly.h / 2, w: Ly.w, h: Ly.h });
+const layerBox = (Ly, raw) => Ly.kind === 'image' ? imgRect(Ly) : Ly.kind === 'text' ? textBox(Ly, raw) : shapeRect(Ly);
+function rr(g, x, y, w, h, r) { if (g.roundRect) { g.roundRect(x, y, w, h, r); return; } g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+function applyEdge(g, W, H, style) {
+  if (style === 'hard') return;
+  const m = Math.min(W, H);
+  g.save(); g.globalCompositeOperation = 'destination-in';
+  if (style === 'rounded') { g.beginPath(); rr(g, 0, 0, W, H, m * 0.09); g.fill(); }
+  else if (style === 'circle') {
+    const r = m / 2, gr = g.createRadialGradient(W / 2, H / 2, r * 0.985, W / 2, H / 2, r);
+    gr.addColorStop(0, '#000'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  } else if (style === 'fade') {
+    const f = m * 0.16;
+    for (const hz of [true, false]) {
+      const L = hz ? W : H, e = f / L, gr = hz ? g.createLinearGradient(0, 0, W, 0) : g.createLinearGradient(0, 0, 0, H);
+      [[0, 0], [0.25, 0.12], [0.5, 0.5], [0.75, 0.88], [1, 1]].forEach(([p, a]) => { gr.addColorStop(e * p, 'rgba(0,0,0,' + a + ')'); gr.addColorStop(1 - e * p, 'rgba(0,0,0,' + a + ')'); });
+      g.fillStyle = gr; g.fillRect(0, 0, W, H);
+    }
+  } else if (style === 'halftone') {
+    const b = m * 0.17, s = Math.max(3, m / 44), mask = mk(W, H), k = mask.getContext('2d');
+    k.fillStyle = '#000'; k.fillRect(b, b, W - 2 * b, H - 2 * b);
+    let row = 0;
+    for (let y = s / 2; y < H; y += s * 0.866, row++) for (let x = row % 2 ? s : s / 2; x < W; x += s) {
+      const dd = Math.min(x, y, W - x, H - y); if (dd >= b) continue;
+      const r = s * 0.62 * Math.sqrt(Math.pow(dd / b, 1.15)); if (r < 0.4) continue;
+      k.beginPath(); k.arc(x, y, r, 0, 6.2832); k.fill();
+    }
+    g.drawImage(mask, 0, 0);
+  }
+  g.restore();
+}
+function applyWear(g, sc, ox, oy, amt) {
+  if (amt <= 0) return;
+  const R = rng(7919), NX = 7, NY = 9, G = Array.from({ length: NX * NY }, R);
+  const noise = (x, y) => { const gx = clamp(x / 12, 0, 1) * (NX - 1), gy = clamp(y / 16, 0, 1) * (NY - 1), ix = Math.min(NX - 2, gx | 0), iy = Math.min(NY - 2, gy | 0), fx = gx - ix, fy = gy - iy, v = (a, b) => G[b * NX + a]; return (v(ix, iy) * (1 - fx) + v(ix + 1, iy) * fx) * (1 - fy) + (v(ix, iy + 1) * (1 - fx) + v(ix + 1, iy + 1) * fx) * fy; };
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'destination-out'; g.fillStyle = '#000'; g.strokeStyle = '#000';
+  for (let i = 0; i < 2600; i++) {
+    const x = R() * 12, y = R() * 16, r = 0.012 + R() ** 3 * 0.07, p = R();
+    if (p > amt * (0.25 + 0.95 * noise(x, y))) continue;
+    g.beginPath(); g.arc((x - ox) * sc, (y - oy) * sc, r * sc, 0, 6.2832); g.fill();
+  }
+  g.lineWidth = Math.max(0.6, 0.012 * sc);
+  for (let i = 0; i < 40; i++) {
+    const x = R() * 12, y = R() * 16, l = 0.3 + R() * 1.2, a = R() * 3.1416, p = R();
+    if (p > amt * 0.8) continue;
+    g.beginPath(); g.moveTo((x - ox) * sc, (y - oy) * sc); g.lineTo((x + Math.cos(a) * l - ox) * sc, (y + Math.sin(a) * l - oy) * sc); g.stroke();
+  }
+  g.restore();
+}
+function toDots(g, W, H, sc, offX, offY) {
+  const id = g.getImageData(0, 0, W, H), d = id.data, P = Math.max(3, sc / 25), k = 2 * Math.PI / P, ca = Math.cos(0.3927), sa = Math.sin(0.3927);
+  let n = 0;
+  for (let y = 0, o = 3; y < H; y++) for (let x = 0; x < W; x++, o += 4) {
+    const a = d[o]; if (a === 0 || a === 255) continue;
+    const X = x + offX, Y = y + offY, u = X * ca + Y * sa, v = Y * ca - X * sa;
+    d[o] = (Math.cos(u * k) + Math.cos(v * k)) / 4 + 0.5 > 1 - a / 255 ? 255 : 0; n++;
+  }
+  if (n) g.putImageData(id, 0, 0);
+  return n;
+}
+
+const wordsOf = Ly => String(Ly.text || '').trim().split(/\s+/).filter(Boolean);
+function lineLayout(g, Ly, sc) {
+  const px = Ly.size * sc, up = Ly.style === 'meme', ws = wordsOf(Ly);
+  const its = ws.map((w, i) => { const o = (Ly.words && Ly.words[i]) || {}, f = o.font || Ly.font, t = up ? w.toUpperCase() : w; g.font = fcss(f, px); return { t, f, c: o.color || Ly.color, hi: !!o.hi, w: g.measureText(t).width }; });
+  g.font = fcss(Ly.font, px);
+  const sp = g.measureText(' ').width || px * 0.25, max = (AW - 0.2) * sc - px * 0.32, lines = [];
+  let cur = [], cw = 0;
+  for (const it of its) { const add = cur.length ? sp + it.w : it.w; if (cur.length && cw + add > max) { lines.push({ its: cur, w: cw }); cur = [it]; cw = it.w; } else { cur.push(it); cw += add; } }
+  if (cur.length) lines.push({ its: cur, w: cw });
+  if (!lines.length) return null;
+  const lh = px * lineF(Ly.font), w = lines.reduce((m, l) => Math.max(m, l.w), 0), h = lines.length * lh, p = px * 0.16;
+  return { kind: 'line', px, sp, lines, lh, w, h, x0: -w / 2 - p, y0: -h / 2 - p / 2, x1: w / 2 + p, y1: h / 2 + p / 2 };
+}
+function pathLayout(g, Ly, sc) {
+  const px = Ly.size * sc, up = Ly.style === 'meme', ws = wordsOf(Ly);
+  g.font = fcss(Ly.font, px);
+  const sp = g.measureText(' ').width || px * 0.25, cap = g.measureText('H').actualBoundingBoxAscent || px * 0.72, tr = px * 0.03, ch = [];
+  ws.forEach((w, i) => {
+    const o = (Ly.words && Ly.words[i]) || {}, f = o.font || Ly.font, c = o.color || Ly.color, hi = !!o.hi;
+    g.font = fcss(f, px);
+    for (const k of (up ? w.toUpperCase() : w)) ch.push({ k, f, c, hi, w: g.measureText(k).width });
+    if (i < ws.length - 1) ch.push({ k: ' ', f: Ly.font, c, hi: false, w: sp });
+  });
+  if (!ch.length) return null;
+  let tot = -tr; for (const c of ch) tot += c.w + tr;
+  const shp = Ly.shape, R = Math.max(0.5, Ly.rad || 4) * sc, rb = shp === 'down' ? R + cap : R;
+  const k = shp === 'circle' ? Math.max(0.5, (2 * Math.PI * R - sp * 1.5) / tot) : 1;
+  const A = (Ly.wave || 0.8) * sc / 2, lam = px * 6;
+  let s = 0;
+  for (const c of ch) {
+    const m = (s + c.w / 2) * k; s += c.w + tr;
+    if (shp === 'up' || shp === 'circle') { const ph = (m - tot * k / 2) / R; c.x = R * Math.sin(ph); c.y = -R * Math.cos(ph); c.r = ph; }
+    else if (shp === 'down') { const ph = (m - tot / 2) / rb; c.x = rb * Math.sin(ph); c.y = rb * Math.cos(ph); c.r = -ph; }
+    else { const xx = m - tot / 2, q = 2 * Math.PI * xx / lam; c.x = xx; c.y = A * Math.sin(q) + cap / 2; c.r = Math.atan(A * 2 * Math.PI / lam * Math.cos(q)); }
+  }
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  const pad = px * 0.12;
+  for (const c of ch) {
+    if (c.k === ' ') continue;
+    const cs = Math.cos(c.r), sn = Math.sin(c.r);
+    for (const [lx, ly] of [[-c.w / 2 - pad, -cap * 1.3], [c.w / 2 + pad, -cap * 1.3], [-c.w / 2 - pad, cap * 0.3 + px * 0.05], [c.w / 2 + pad, cap * 0.3 + px * 0.05]]) {
+      const X = c.x + lx * cs - ly * sn, Y = c.y + lx * sn + ly * cs;
+      if (X < x0) x0 = X; if (X > x1) x1 = X; if (Y < y0) y0 = Y; if (Y > y1) y1 = Y;
+    }
+  }
+  if (x1 < x0) return null;
+  return { kind: 'path', px, cap, ch, R, rb, A, lam, x0, y0, x1, y1 };
+}
+const tLayout = (g, Ly, sc) => Ly.shape && Ly.shape !== 'line' ? pathLayout(g, Ly, sc) : lineLayout(g, Ly, sc);
+function anchorOf(Ly, T, sc) {
+  const x0 = T.x0 / sc, x1 = T.x1 / sc, y0 = T.y0 / sc, y1 = T.y1 / sc;
+  return {
+    ax: x1 - x0 >= AW ? AW / 2 - (x0 + x1) / 2 : clamp(Ly.x, -x0, AW - x1),
+    ay: y1 - y0 >= AH ? AH / 2 - (y0 + y1) / 2 : clamp(Ly.y, -y0, AH - y1), x0, y0, x1, y1
+  };
+}
+function textBox(Ly, raw) {
+  if (!Ly || !String(Ly.text || '').trim()) return null;
+  const T = tLayout(meas, Ly, 60); if (!T) return null;
+  const A = anchorOf(Ly, T, 60), ax = raw ? Ly.x : A.ax, ay = raw ? Ly.y : A.ay;
+  return { x: ax + A.x0, y: ay + A.y0, w: A.x1 - A.x0, h: A.y1 - A.y0 };
+}
+function drawText(g, Ly, sc, ox, oy) {
+  const T = tLayout(g, Ly, sc); if (!T) return;
+  const A = anchorOf(Ly, T, sc), ax = (A.ax - ox) * sc, ay = (A.ay - oy) * sc;
+  g.save(); g.textBaseline = 'alphabetic'; g.lineJoin = 'round'; g.miterLimit = 2;
+  if (T.kind === 'line') drawLine(g, Ly, T, ax, ay); else drawPath(g, Ly, T, ax, ay);
+  g.restore();
+}
+const SUN = (g, y0, y1) => { const gr = g.createLinearGradient(0, y0, 0, y1); gr.addColorStop(0, '#ffd23f'); gr.addColorStop(0.5, '#ff6a2b'); gr.addColorStop(1, '#ff2e88'); return gr; };
+function drawLine(g, Ly, T, cx, cy) {
+  const top = cy - T.h / 2, pad = T.px * 0.14, pos = [];
+  g.textAlign = 'left';
+  T.lines.forEach((ln, li) => { let x = cx - ln.w / 2; const y0 = top + li * T.lh; for (const it of ln.its) { pos.push({ it, x, y0 }); x += it.w + T.sp; } });
+  if (Ly.style === 'label') { g.fillStyle = Ly.box || '#111'; T.lines.forEach((ln, li) => g.fillRect(cx - ln.w / 2 - pad, top + li * T.lh + T.lh * 0.02, ln.w + 2 * pad, T.lh * 0.96)); }
+  for (const p of pos) if (p.it.hi) { g.fillStyle = '#111'; g.fillRect(p.x - pad, p.y0 + T.lh * 0.02, p.it.w + 2 * pad, T.lh * 0.96); }
+  const base = p => { g.font = fcss(p.it.f, T.px); return p.y0 + (T.lh + (g.measureText('H').actualBoundingBoxAscent || T.px * 0.72)) / 2; };
+  if (Ly.style === 'meme') for (const p of pos) { if (p.it.hi) continue; const b = base(p); g.lineWidth = T.px * 0.16; g.strokeStyle = '#000'; g.strokeText(p.it.t, p.x, b); }
+  for (const p of pos) {
+    const b = base(p), cap = g.measureText('H').actualBoundingBoxAscent || T.px * 0.72;
+    if (Ly.style === 'sunset' && !p.it.hi) { g.fillStyle = '#1b1020'; g.fillText(p.it.t, p.x + T.px * 0.06, b + T.px * 0.06); g.fillStyle = SUN(g, b - cap, b); }
+    else g.fillStyle = p.it.c;
+    g.fillText(p.it.t, p.x, b);
+  }
+}
+function drawPath(g, Ly, T, ax, ay) {
+  const px = T.px, cap = T.cap, ch = T.ch.filter(c => c.k !== ' ');
+  if (!ch.length) return;
+  if (Ly.style === 'label') {
+    const f = ch[0], l = ch[ch.length - 1], e = px * 0.3;
+    g.save(); g.strokeStyle = Ly.box || '#111'; g.lineWidth = cap * 1.7; g.lineCap = 'butt'; g.beginPath();
+    if (Ly.shape === 'circle') g.arc(ax, ay, T.R + cap / 2, 0, 2 * Math.PI);
+    else if (Ly.shape === 'up') g.arc(ax, ay, T.R + cap / 2, f.r - (f.w / 2 + e) / T.R - Math.PI / 2, l.r + (l.w / 2 + e) / T.R - Math.PI / 2);
+    else if (Ly.shape === 'down') g.arc(ax, ay, T.rb - cap / 2, Math.PI / 2 + l.r - (l.w / 2 + e) / T.rb, Math.PI / 2 + f.r + (f.w / 2 + e) / T.rb);
+    else { const xs = f.x - f.w / 2 - e, xe = l.x + l.w / 2 + e, st = Math.max(1, px * 0.15); for (let x = xs; x <= xe; x += st) { const y = T.A * Math.sin(2 * Math.PI * x / T.lam); if (x === xs) g.moveTo(ax + x, ay + y); else g.lineTo(ax + x, ay + y); } }
+    g.stroke(); g.restore();
+  }
+  const each = fn => { for (const c of ch) { g.save(); g.translate(ax + c.x, ay + c.y); g.rotate(c.r); g.font = fcss(c.f, px); g.textAlign = 'center'; fn(c); g.restore(); } };
+  each(c => { if (c.hi) { g.fillStyle = '#111'; g.fillRect(-c.w / 2 - px * 0.07, -cap * 1.3, c.w + px * 0.14, cap * 1.6); } });
+  if (Ly.style === 'meme') each(c => { if (!c.hi) { g.lineWidth = px * 0.16; g.lineJoin = 'round'; g.strokeStyle = '#000'; g.strokeText(c.k, 0, 0); } });
+  each(c => {
+    if (Ly.style === 'sunset' && !c.hi) { g.fillStyle = '#1b1020'; g.fillText(c.k, px * 0.06, px * 0.06); g.fillStyle = SUN(g, -cap, 0); }
+    else g.fillStyle = c.c;
+    g.fillText(c.k, 0, 0);
+  });
+}
+function drawShape(g, Ly, sc, ox, oy) {
+  const cx = (Ly.x - ox) * sc, cy = (Ly.y - oy) * sc, w = Ly.w * sc, h = Ly.h * sc;
+  g.save(); g.fillStyle = okHex(Ly.fill); g.strokeStyle = okHex(Ly.fill); g.beginPath();
+  if (Ly.shape === 'circle') { g.ellipse(cx, cy, w / 2, h / 2, 0, 0, 6.2832); g.fill(); }
+  else if (Ly.shape === 'ring') { const t = Math.min(Ly.thick * sc, Math.min(w, h) / 2); g.lineWidth = t; g.ellipse(cx, cy, Math.max(0.5, w / 2 - t / 2), Math.max(0.5, h / 2 - t / 2), 0, 0, 6.2832); g.stroke(); }
+  else if (Ly.shape === 'rect') { rr(g, cx - w / 2, cy - h / 2, w, h, Math.min(w, h) * 0.14); g.fill(); }
+  else if (Ly.shape === 'star') { for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? 0.45 : 1; g.lineTo(cx + Math.cos(a) * w / 2 * q, cy + Math.sin(a) * h / 2 * q + h * 0.05); } g.closePath(); g.fill(); }
+  else if (Ly.shape === 'banner') { const n = Math.min(h * 0.45, w * 0.12); g.moveTo(cx - w / 2, cy - h / 2); g.lineTo(cx + w / 2, cy - h / 2); g.lineTo(cx + w / 2 - n, cy); g.lineTo(cx + w / 2, cy + h / 2); g.lineTo(cx - w / 2, cy + h / 2); g.lineTo(cx - w / 2 + n, cy); g.closePath(); g.fill(); }
+  else if (Ly.shape === 'rays') { const N = 18; for (let i = 0; i < N; i++) { const a0 = i * 2 * Math.PI / N, a1 = a0 + Math.PI / N; g.moveTo(cx, cy); g.lineTo(cx + Math.cos(a0) * w / 2, cy + Math.sin(a0) * h / 2); g.lineTo(cx + Math.cos(a1) * w / 2, cy + Math.sin(a1) * h / 2); g.closePath(); } g.fill(); }
+  g.restore();
+}
+function edgeImage(Ly, p, W, H, cache) {
+  const key = Ly.id + '|' + p.key + '|' + Ly.edge + '|' + W + 'x' + H;
+  if (cache && ec.has(key)) { const c = ec.get(key); ec.delete(key); ec.set(key, c); return c; }
+  const ic = mk(W, H), ig = ic.getContext('2d');
+  ig.imageSmoothingEnabled = true; ig.imageSmoothingQuality = 'high'; ig.drawImage(p.proc, 0, 0, W, H);
+  applyEdge(ig, W, H, Ly.edge);
+  if (cache) { ec.set(key, ic); ecPx += W * H; while (ecPx > 3e7 && ec.size > 1) { const [k0, c0] = ec.entries().next().value; ec.delete(k0); ecPx -= c0.width * c0.height; } }
+  return ic;
+}
+function drawImageLayer(g, Ly, sc, ox, oy, cache) {
+  const p = getProc(Ly), r = imgRect(Ly); if (!p || !r) return;
+  const W = Math.max(1, Math.round(r.w * sc)), H = Math.max(1, Math.round(r.h * sc));
+  g.drawImage(edgeImage(Ly, p, W, H, cache), Math.round((r.x - ox) * sc), Math.round((r.y - oy) * sc));
+}
+function renderDesign(sc, b, st, o) {
+  const c = mk(b.w * sc, b.h * sc), g = c.getContext('2d');
+  for (const Ly of st) {
+    if (Ly.hide) continue;
+    const bx = layerBox(Ly); if (!bx) continue;
+    const x0 = Math.max(bx.x, b.x) - 0.05, y0 = Math.max(bx.y, b.y) - 0.05, x1 = Math.min(bx.x + bx.w, b.x + b.w) + 0.05, y1 = Math.min(bx.y + bx.h, b.y + b.h) + 0.05;
+    if (x1 <= x0 || y1 <= y0) continue;
+    const px0 = Math.floor((x0 - b.x) * sc), py0 = Math.floor((y0 - b.y) * sc), lc = mk(Math.ceil((x1 - b.x) * sc) - px0, Math.ceil((y1 - b.y) * sc) - py0), lg = lc.getContext('2d');
+    const ox = b.x + px0 / sc, oy = b.y + py0 / sc;
+    if (Ly.kind === 'image') drawImageLayer(lg, Ly, sc, ox, oy, o.cache); else if (Ly.kind === 'text') drawText(lg, Ly, sc, ox, oy); else drawShape(lg, Ly, sc, ox, oy);
+    g.save(); g.globalAlpha = opOf(Ly); g.globalCompositeOperation = GCO[Ly.blend] || 'source-over'; g.drawImage(lc, px0, py0); g.restore();
+  }
+  if (o.wear) applyWear(g, sc, b.x, b.y, S.wear / 100);
+  if (o.dots) toDots(g, c.width, c.height, sc, b.x * sc, b.y * sc);
+  return c;
+}
+function contentBox(st) {
+  const bs = st.filter(l => !l.hide).map(l => layerBox(l)).filter(Boolean);
+  if (!bs.length) return null;
+  let x0 = Math.min(...bs.map(b => b.x)), y0 = Math.min(...bs.map(b => b.y)), x1 = Math.max(...bs.map(b => b.x + b.w)), y1 = Math.max(...bs.map(b => b.y + b.h));
+  const out = x0 < -0.02 || y0 < -0.02 || x1 > AW + 0.02 || y1 > AH + 0.02;
+  x0 = Math.max(0, x0); y0 = Math.max(0, y0); x1 = Math.min(AW, x1); y1 = Math.min(AH, y1);
+  if (x1 - x0 < 0.05 || y1 - y0 < 0.05) return null;
+  return { x: x0, y: y0, w: x1 - x0, h: y1 - y0, out };
+}
+
+/* ---------- the shirt ---------- */
+function bodyPath(g, X, Y, back) {
+  g.beginPath(); g.moveTo(X(-3.8), Y(0));
+  g.quadraticCurveTo(X(-6.6), Y(0.35), X(-9.4), Y(1.3)); g.lineTo(X(-15.6), Y(7.3)); g.lineTo(X(-12.7), Y(11.5));
+  g.quadraticCurveTo(X(-11.5), Y(10.4), X(-10.9), Y(9.8)); g.quadraticCurveTo(X(-11.2), Y(19), X(-11.3), Y(28.6));
+  g.quadraticCurveTo(X(0), Y(29.3), X(11.3), Y(28.6)); g.quadraticCurveTo(X(11.2), Y(19), X(10.9), Y(9.8));
+  g.quadraticCurveTo(X(11.5), Y(10.4), X(12.7), Y(11.5)); g.lineTo(X(15.6), Y(7.3)); g.lineTo(X(9.4), Y(1.3));
+  g.quadraticCurveTo(X(6.6), Y(0.35), X(3.8), Y(0));
+  if (back) g.bezierCurveTo(X(2.2), Y(0.9), X(-2.2), Y(0.9), X(-3.8), Y(0)); else g.bezierCurveTo(X(2.6), Y(3.4), X(-2.6), Y(3.4), X(-3.8), Y(0));
+  g.closePath();
+}
+function neckPath(g, X, Y, back) {
+  g.beginPath(); g.moveTo(X(-3.8), Y(0)); g.bezierCurveTo(X(-2.2), Y(-0.75), X(2.2), Y(-0.75), X(3.8), Y(0));
+  if (back) g.bezierCurveTo(X(2.2), Y(0.9), X(-2.2), Y(0.9), X(-3.8), Y(0)); else g.bezierCurveTo(X(2.6), Y(3.4), X(-2.6), Y(3.4), X(-3.8), Y(0));
+  g.closePath();
+}
+let htile = null;
+function heather() { if (htile) return htile; htile = mk(96, 96); const g = htile.getContext('2d'), R = rng(3); for (let i = 0; i < 900; i++) { g.fillStyle = R() < 0.5 ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.25)'; g.fillRect(R() * 96, R() * 96, 1 + R() * 3, 1); } return htile; }
+function folds(g, X, Y, s, dark) {
+  const ls = [[-10.6, 10.4, -9, 11.2, -7.6, 13], [10.6, 10.4, 9, 11.2, 7.6, 13], [-11.1, 21.5, -9.6, 22.4, -8.2, 24], [11.1, 21.5, 9.6, 22.4, 8.2, 24], [-4.2, 22, -4.8, 25, -5.4, 28.6], [5, 23.5, 5.4, 26, 6, 28.7]];
+  g.save(); g.lineCap = 'round';
+  for (const [w, a] of [[1.2, dark ? 0.06 : 0.025], [0.7, dark ? 0.07 : 0.03], [0.3, dark ? 0.09 : 0.04]]) {
+    g.lineWidth = w * s; g.strokeStyle = 'rgba(0,0,0,' + a + ')';
+    for (const l of ls) { g.beginPath(); g.moveTo(X(l[0]), Y(l[1])); g.quadraticCurveTo(X(l[2]), Y(l[3]), X(l[4]), Y(l[5])); g.stroke(); }
+  }
+  g.lineWidth = 0.3 * s; g.strokeStyle = dark ? 'rgba(255,255,255,0.05)' : 'rgba(255,255,255,0.2)';
+  for (const l of ls) { g.beginPath(); g.moveTo(X(l[0] + 0.35), Y(l[1] - 0.25)); g.quadraticCurveTo(X(l[2] + 0.35), Y(l[3] - 0.25), X(l[4] + 0.35), Y(l[5] - 0.25)); g.stroke(); }
+  g.restore();
+}
+function scene(c, opt) {
+  const pl = opt.place || place, back = pl === 'back', A = AREAS[pl], V = opt.view || VIEW, dpr = opt.dpr || 1;
+  const g = c.getContext('2d'), W = c.width, H = c.height, s = W / V.w, X = x => (x - V.x0) * s, Y = y => (y - V.y0) * s;
+  const sh = shirt(), dark = lumHex(sh.hex) < 0.45;
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, W, H);
+  if (opt.bg) { g.fillStyle = opt.bg; g.fillRect(0, 0, W, H); }
+  g.save(); g.translate(0.45 * s, 0.6 * s); bodyPath(g, X, Y, back); g.fillStyle = 'rgba(0,0,0,0.18)'; g.fill(); g.restore();
+  neckPath(g, X, Y, back); g.fillStyle = shade(sh.hex, dark ? -0.35 : -0.22); g.fill();
+  g.save(); neckPath(g, X, Y, back); g.clip(); g.beginPath(); g.moveTo(X(-3.8), Y(0)); g.bezierCurveTo(X(-2.2), Y(-0.75), X(2.2), Y(-0.75), X(3.8), Y(0));
+  g.lineWidth = 0.9 * s; g.strokeStyle = shade(sh.hex, dark ? 0.06 : -0.06); g.stroke(); g.restore();
+  bodyPath(g, X, Y, back); g.fillStyle = sh.hex; g.fill();
+  g.save(); bodyPath(g, X, Y, back); g.clip();
+  if (sh.heather) { g.globalAlpha = 0.55; g.fillStyle = g.createPattern(heather(), 'repeat'); g.fillRect(0, 0, W, H); g.globalAlpha = 1; }
+  const st = S.layers[pl];
+  if (st.some(l => !l.hide)) {
+    const vx0 = Math.max(0, V.x0 - A.x), vy0 = Math.max(0, V.y0 - A.y), vx1 = Math.min(AW, V.x0 + V.w - A.x), vy1 = Math.min(AH, V.y0 + V.h - A.y);
+    if (vx1 > vx0 && vy1 > vy0) g.drawImage(renderDesign(s, { x: vx0, y: vy0, w: vx1 - vx0, h: vy1 - vy0 }, st, { wear: true, cache: !opt.clean }), X(A.x + vx0), Y(A.y + vy0));
+  }
+  const lg = g.createLinearGradient(X(-14), Y(0), X(12), Y(30));
+  lg.addColorStop(0, 'rgba(255,255,255,0.12)'); lg.addColorStop(0.45, 'rgba(255,255,255,0)'); lg.addColorStop(1, 'rgba(0,0,0,0.18)');
+  g.fillStyle = lg; g.fillRect(0, 0, W, H);
+  folds(g, X, Y, s, dark);
+  g.beginPath(); g.moveTo(X(3.8), Y(0));
+  if (back) g.bezierCurveTo(X(2.2), Y(0.9), X(-2.2), Y(0.9), X(-3.8), Y(0)); else g.bezierCurveTo(X(2.6), Y(3.4), X(-2.6), Y(3.4), X(-3.8), Y(0));
+  g.lineWidth = s; g.strokeStyle = shade(sh.hex, dark ? 0.07 : -0.05); g.stroke();
+  g.setLineDash([0.14 * s, 0.11 * s]); g.lineWidth = Math.max(1, 0.05 * s); g.strokeStyle = dark ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.22)';
+  g.beginPath(); g.moveTo(X(4), Y(0.55));
+  if (back) g.bezierCurveTo(X(2.3), Y(1.45), X(-2.3), Y(1.45), X(-4), Y(0.55)); else g.bezierCurveTo(X(2.7), Y(4), X(-2.7), Y(4), X(-4), Y(0.55));
+  g.stroke();
+  g.beginPath(); g.moveTo(X(-11.3), Y(27.9)); g.quadraticCurveTo(X(0), Y(28.6), X(11.3), Y(27.9)); g.stroke();
+  for (const k of [-1, 1]) { g.beginPath(); g.moveTo(X(k * 15.05), Y(6.8)); g.lineTo(X(k * 12.15), Y(11)); g.stroke(); }
+  g.setLineDash([]); g.restore();
+  bodyPath(g, X, Y, back); g.lineWidth = Math.max(1, 0.06 * s); g.strokeStyle = dark ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.32)'; g.stroke();
+  if (opt.clean) return;
+  if (!st.length) {
+    g.save(); g.fillStyle = dark ? 'rgba(255,255,255,0.6)' : 'rgba(0,0,0,0.5)'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.font = '600 ' + Math.max(12 * dpr, 0.55 * s) + 'px "Instrument Sans", sans-serif';
+    g.fillText('Add a picture, text', X(A.x + 6), Y(A.y + 7.3)); g.fillText('or a shape to start', X(A.x + 6), Y(A.y + 8.3)); g.restore();
+  }
+  if (S.guide) {
+    g.save(); g.setLineDash([0.25 * s, 0.18 * s]); g.lineWidth = Math.max(1, 0.05 * s); g.strokeStyle = 'rgba(255,74,28,0.85)';
+    g.strokeRect(X(A.x), Y(A.y), AW * s, AH * s); g.setLineDash([]);
+    g.fillStyle = '#ff4a1c'; g.font = '600 ' + Math.max(11 * dpr, 0.5 * s) + 'px "Instrument Sans", sans-serif'; g.textBaseline = 'alphabetic';
+    g.fillText((back ? 'Back' : 'Front') + ' print area 12 × 16 in', X(A.x) + 0.2 * s, Y(A.y) - 0.25 * s); g.restore();
+  }
+  if (opt.live && snapLine) { g.save(); g.strokeStyle = '#ff4a1c'; g.lineWidth = 1.5 * dpr; g.setLineDash([4 * dpr, 4 * dpr]); g.beginPath(); g.moveTo(X(A.x + 6), Y(A.y)); g.lineTo(X(A.x + 6), Y(A.y + AH)); g.stroke(); g.restore(); }
+  const Ly = pl === place ? cur() : null, b = Ly && !Ly.hide ? layerBox(Ly) : null;
+  if (opt.live) handle = null;
+  if (b) {
+    const x = X(A.x + b.x), y = Y(A.y + b.y), w = b.w * s, h = b.h * s;
+    g.save(); g.setLineDash([6 * dpr, 5 * dpr]); g.lineWidth = 2 * dpr; g.strokeStyle = '#ff4a1c'; g.strokeRect(x, y, w, h); g.setLineDash([]);
+    g.fillStyle = '#ffffff'; g.lineWidth = 2.5 * dpr; g.beginPath(); g.arc(x + w, y + h, 11 * dpr, 0, 6.2832); g.fill(); g.stroke();
+    g.strokeStyle = '#141110'; g.lineWidth = 1.8 * dpr; g.beginPath(); g.moveTo(x + w - 4 * dpr, y + h - 4 * dpr); g.lineTo(x + w + 4 * dpr, y + h + 4 * dpr); g.moveTo(x + w + 4 * dpr, y + h); g.lineTo(x + w + 4 * dpr, y + h + 4 * dpr); g.lineTo(x + w, y + h + 4 * dpr); g.stroke();
+    g.restore();
+    if (opt.live) handle = { x: (x + w) / dpr, y: (y + h) / dpr };
+  }
+}
+
+/* ---------- view: pinned preview with smart zoom ---------- */
+function targetView() {
+  const A = AREAS[place], Ly = cur(), mode = zoom === 'auto' ? (tab === 'edit' ? 'auto-edit' : 'shirt') : zoom;
+  if (mode === 'shirt') return Object.assign({}, VIEW);
+  let b = { x: A.x - 1.2, y: A.y - 1.4, w: AW + 2.4, h: AH + 2.4 };
+  const lb = Ly && !Ly.hide ? layerBox(Ly) : null;
+  if (lb && (mode === 'layer' || (mode === 'auto-edit' && lb.w < AW * 0.45 && lb.h < AH * 0.45))) { const pad = Math.max(lb.w, lb.h) * 0.25 + 0.6; b = { x: A.x + lb.x - pad, y: A.y + lb.y - pad, w: lb.w + 2 * pad, h: lb.h + 2 * pad }; }
+  const w = Math.max(b.w, b.h * ASP, 4), h = w / ASP;
+  return { x0: b.x + b.w / 2 - w / 2, y0: b.y + b.h / 2 - h / 2, w, h };
+}
+function stepView(tv) {
+  if (RM) { view = tv; return false; }
+  let moving = false; const nv = {};
+  for (const p of ['x0', 'y0', 'w', 'h']) { const d = tv[p] - view[p]; if (Math.abs(d) > 0.01) { nv[p] = view[p] + d * 0.3; moving = true; } else nv[p] = tv[p]; }
+  view = nv; return moving;
+}
+function sizeCanvas() {
+  const st = $('#stage'), cs = getComputedStyle(st), wide = window.innerWidth >= 900;
+  const aw = st.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const ah = wide ? st.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - $('#bars').offsetHeight - 12 : clamp(window.innerHeight * 0.4, 170, 460);
+  const w = Math.max(140, Math.floor(Math.min(aw, ah * ASP))), h = Math.floor(w / ASP);
+  if (cv.style.width !== w + 'px' || cv.style.height !== h + 'px') { cv.style.width = w + 'px'; cv.style.height = h + 'px'; }
+}
+
+/* ---------- making layers ---------- */
+function mkImage(imgId, name, over) {
+  const det = getImg(imgId).det;
+  const Ly = Object.assign({ id: S.nextId++, kind: 'image', name, imgId, type: det.type, bg: !det.cut, tol: 60, holes: true, adapt: true, edge: det.type === 'photo' ? 'fade' : 'hard', lift: 0, w: 10, x: 6, y: 6, op: 1, blend: 'normal', hide: false }, over || {});
+  const p = getProc(Ly), a = p.proc.height / p.proc.width;
+  let w = Ly.type === 'logo' ? 10 : 11; if (w * a > 14) w = 14 / a;
+  Ly.w = r1(w); Ly.y = r2(0.6 + Ly.w * a / 2);
+  return Ly;
+}
+const mkText = (text, over) => Object.assign({ id: S.nextId++, kind: 'text', text, font: 'Anton', style: 'meme', color: '#ffffff', box: '#111111', size: 1.3, x: 6, y: 8, words: {}, shape: 'line', rad: 4, wave: 0.8, op: 1, blend: 'normal', hide: false }, over || {});
+const mkShape = (shape, over) => Object.assign({ id: S.nextId++, kind: 'shape', shape, x: 6, y: 6, w: shape === 'banner' ? 8 : 4, h: shape === 'banner' ? 1.6 : 4, fill: '#ff4a1c', thick: 0.3, op: 1, blend: 'normal', hide: false }, over || {});
+function loadDemo(name) {
+  const st = []; S.layers[place] = st; sel = null; wsel = null;
+  if (name === 'badge') {
+    st.push(mkShape('rays', { x: 6, y: 6.2, w: 11, h: 11, op: 0.45 }));
+    const im = mkImage('sample:sunset', 'Sunset sample', { edge: 'circle' }); im.w = 8.73; im.x = 6; im.y = 6.2; st.push(im);
+    st.push(mkShape('ring', { x: 6, y: 6.2, w: 7, h: 7, fill: '#ffffff', thick: 0.3 }));
+    st.push(mkText('SUNSET CLUB', { y: 6.2, size: 1.05, style: 'plain', shape: 'up', rad: 3.7 }));
+    st.push(mkText('EST. 2026', { y: 6.2, size: 0.8, style: 'plain', shape: 'down', rad: 3.7 }));
+  } else if (name === 'meme') {
+    const im = mkImage('sample:sunset', 'Sunset sample', { edge: 'halftone' }); st.push(im);
+    const r = imgRect(im); st.push(mkText('TOP TEXT', { y: r1(r.y + 0.95) }), mkText('BOTTOM TEXT', { y: r1(r.y + r.h - 0.95) }));
+  }
+}
+const lname = Ly => Ly.kind === 'image' ? (Ly.name || 'Picture') : Ly.kind === 'text' ? '“' + (String(Ly.text || '').trim().slice(0, 28) || 'Empty text') + '”' : (SHAPES.find(s => s[0] === Ly.shape) || ['', 'Shape'])[1];
+const kindName = Ly => Ly.kind === 'image' ? 'Picture' : Ly.kind === 'text' ? 'Text' : 'Shape';
+
+/* ---------- history, loop, toasts ---------- */
+const cv = $('#cv');
+function queue() { if (!raf) raf = requestAnimationFrame(() => { raf = 0; draw(); }); }
+function draw() {
+  const dpr = Math.min(2, window.devicePixelRatio || 1), W = Math.round(cv.clientWidth * dpr), H = Math.round(cv.clientHeight * dpr);
+  const moving = stepView(frozen || targetView());
+  if (W && H) { if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; } scene(cv, { view, dpr, live: true }); }
+  syncStatus();
+  if (tab === 'print') syncPrint();
+  if (moving) queue();
+}
+function commit() {
+  const snap = JSON.stringify(S);
+  if (hist[hi] !== snap) { hist.splice(hi + 1); hist.push(snap); if (hist.length > 100) hist.shift(); hi = hist.length - 1; }
+  $('#undo').disabled = hi <= 0; $('#redo').disabled = hi >= hist.length - 1;
+  if (tab === 'layers') renderList();
+  queue();
+}
+const later = () => { clearTimeout(lt); lt = setTimeout(commit, 700); };
+function restore(i) {
+  hi = i; S = JSON.parse(hist[i]); wsel = null; if (!cur()) sel = null;
+  $('#undo').disabled = hi <= 0; $('#redo').disabled = hi >= hist.length - 1; renderAll();
+}
+const undo = () => { if (hi > 0) restore(hi - 1); };
+const redo = () => { if (hi < hist.length - 1) restore(hi + 1); };
+function toast(m, canUndo) {
+  const t = $('#toast'); $('#tMsg').textContent = m; $('#tAct').hidden = !canUndo; t.classList.add('on');
+  clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), canUndo ? 5000 : 2800);
+}
+
+/* ---------- interface ---------- */
+function syncStatus() {
+  const st = stack(), vis = st.filter(l => !l.hide), ims = vis.filter(l => l.kind === 'image' && getProc(l));
+  $('#chType').textContent = st.length + (st.length === 1 ? ' layer' : ' layers') + (vis.length < st.length ? ', ' + (st.length - vis.length) + ' hidden' : '');
+  const ch = $('#chDpi');
+  if (!ims.length) { ch.textContent = 'No pictures'; ch.className = 'chip'; }
+  else { const d = Math.min(...ims.map(dpiOf)), q = d >= 150 ? ['good', 'sharp'] : d >= 100 ? ['warn', 'a bit soft'] : ['bad', 'blurry']; ch.textContent = (ims.length > 1 ? 'Lowest ' : '') + d + ' DPI, ' + q[1]; ch.className = 'chip ' + q[0]; }
+  const b = contentBox(st); $('#chSize').textContent = b ? r1(b.w) + ' × ' + r1(b.h) + ' in' : 'Empty side';
+  const Ly = cur(), met = $('#selMet');
+  $('#selbar').hidden = !Ly; $('#chips').hidden = !!Ly;
+  if (Ly) {
+    $('#selName').textContent = lname(Ly);
+    if (Ly.kind === 'image') { const d = dpiOf(Ly); met.textContent = r2(Ly.w) + ' in wide, ' + d + ' DPI' + (d >= 150 ? '' : d >= 100 ? ', a bit soft' : ', blurry'); met.className = d >= 150 ? 'good' : d >= 100 ? 'warn' : 'bad'; }
+    else if (Ly.kind === 'text') { met.textContent = r2(Ly.size) + ' in letters' + (Ly.shape && Ly.shape !== 'line' ? ', ' + (TSHAPES.find(t => t[0] === Ly.shape) || ['', ''])[1].toLowerCase() : ''); met.className = ''; }
+    else { met.textContent = r2(Ly.w) + ' × ' + r2(Ly.h) + ' in, ' + Math.round(opOf(Ly) * 100) + '%'; met.className = ''; }
+    const ed = $('#e-dpi'), ef = $('#e-flip');
+    if (Ly.kind === 'image') {
+      const d = dpiOf(Ly), p = getProc(Ly);
+      if (ed) ed.textContent = d + ' DPI at ' + r2(Ly.w) + ' in wide, ' + (d >= 150 ? 'sharp.' : d >= 100 ? 'a bit soft.' : 'blurry.');
+      if (ef) ef.textContent = Ly.type === 'logo' && Ly.adapt ? (p && p.flipped ? 'Dark ink is flipped to light for this shirt. Colored accents stay as they were.' : 'The ink already contrasts with this shirt, so nothing is flipped.') : '';
+    }
+  }
+  const z = ZOOMS.find(x => x[0] === zoom) || ZOOMS[0]; $('#zl').textContent = z[1]; $('#zoom').setAttribute('aria-label', 'Zoom: ' + z[2] + '. Tap to change.');
+  if (!drag && !rs) fixN = analyze().filter(i => i.fix).length;
+  const fc = $('#chFix'), tb = $('#tbFix');
+  fc.hidden = tb.hidden = !fixN;
+  if (fixN) { fc.textContent = fixN + (fixN === 1 ? ' suggested fix' : ' suggested fixes'); tb.textContent = fixN; }
+  $('#tab-print').setAttribute('aria-label', fixN ? 'Print, ' + fixN + (fixN === 1 ? ' suggested fix' : ' suggested fixes') : 'Print');
+}
+function syncUI() {
+  for (const b of $$('[data-place]')) b.setAttribute('aria-checked', String(b.dataset.place === place));
+  for (const b of $$('#sw button')) b.setAttribute('aria-checked', String(b.dataset.shirt === S.shirt));
+  $('#guide').checked = S.guide; $('#dots').checked = S.dots;
+  $('#wear').value = S.wear; $('#wearV').textContent = S.wear + '%';
+  for (const b of $$('[data-dpi]')) b.setAttribute('aria-checked', String(+b.dataset.dpi === S.dpi));
+}
+function thumbLayer(c, Ly) {
+  const g = c.getContext('2d'), N = c.width; g.fillStyle = shirt().hex; g.fillRect(0, 0, N, N);
+  const b = layerBox(Ly); if (!b || b.w <= 0 || b.h <= 0) return;
+  const sc = Math.min((N - 10) / b.w, (N - 10) / b.h), d = renderDesign(sc, b, [Object.assign({}, Ly, { op: 1, blend: 'normal', hide: false })], { cache: true });
+  g.drawImage(d, Math.round((N - d.width) / 2), Math.round((N - d.height) / 2));
+}
+function renderList() {
+  const st = stack(), box = $('#list'), other = place === 'front' ? 'back' : 'front';
+  $('#lhead').textContent = 'Layers' + (st.length ? ' (' + st.length + ')' : '');
+  $('#clearAll').disabled = !st.length;
+  $('#clearBoth').hidden = !(st.length && S.layers[other].length);
+  $('#layNote').textContent = st.length ? 'The ' + place + ' of the shirt. Higher in the list prints on top.' : 'Nothing on the ' + place + ' yet. Add a picture, text or a shape.';
+  box.innerHTML = st.map((Ly, i) => ({ Ly, i })).reverse().map(({ Ly, i }) => '<li class="li' + (Ly.id === sel ? ' on' : '') + (Ly.hide ? ' off' : '') + '" data-id="' + Ly.id + '"><canvas class="th" width="88" height="88"></canvas>' +
+    '<button type="button" class="lname" data-act="pick"><span>' + esc(lname(Ly)) + '</span><small>' + kindName(Ly) + ', ' + Math.round(opOf(Ly) * 100) + '%' + (Ly.blend && Ly.blend !== 'normal' ? ', ' + (BLENDS.find(b => b[0] === Ly.blend) || ['', ''])[1].toLowerCase() : '') + '</small></button>' +
+    '<button type="button" class="ib" data-act="vis" aria-label="' + (Ly.hide ? 'Show' : 'Hide') + ' ' + esc(lname(Ly)) + '">' + (Ly.hide ? ICON.off : ICON.eye) + '</button>' +
+    '<button type="button" class="ib" data-act="up" aria-label="Move up"' + (i === st.length - 1 ? ' disabled' : '') + '>' + ICON.up + '</button>' +
+    '<button type="button" class="ib" data-act="down" aria-label="Move down"' + (i === 0 ? ' disabled' : '') + '>' + ICON.down + '</button></li>').join('');
+  for (const li of box.querySelectorAll('.li')) { const Ly = st.find(l => l.id === +li.dataset.id); if (Ly) thumbLayer(li.querySelector('canvas'), Ly); }
+  $('#fits').innerHTML = FITS[place].map(([n], i) => '<button type="button" class="btn" data-fit="' + i + '">' + n + '</button>').join('');
+}
+const fmt = (v, unit, mul) => unit === '%' ? Math.round(v * mul) + '%' : unit === 'in' ? r2(v) + ' in' : String(Math.round(v));
+const slider = (k, label, v, min, max, step, unit, mul, big, lazy) => {
+  mul = mul || 1;
+  return '<div class="rng"><label for="e-' + k + '">' + label + '</label><output id="o-' + k + '">' + fmt(v, unit, mul) + '</output><div class="rrow">' +
+    '<button type="button" class="ib sm" data-act="step" data-for="e-' + k + '" data-d="-1" aria-label="Less">−</button>' +
+    '<input type="range" id="e-' + k + '" data-k="' + k + '" data-mul="' + mul + '" data-unit="' + unit + '" data-big="' + big + '"' + (lazy ? ' data-lazy="1"' : '') + ' min="' + min + '" max="' + max + '" step="' + step + '" value="' + v * mul + '">' +
+    '<button type="button" class="ib sm" data-act="step" data-for="e-' + k + '" data-d="1" aria-label="More">+</button></div></div>';
+};
+const seg = (act, opts, v, label) => '<div class="seg" role="radiogroup" aria-label="' + label + '">' + opts.map(([k, n]) => '<button type="button" role="radio" data-act="' + act + '" data-v="' + k + '" aria-checked="' + (k === v) + '">' + n + '</button>').join('') + '</div>';
+const swatches = k => '<div class="qs" role="group" aria-label="Quick colors">' + QCOL.map(([c, n]) => '<button type="button" class="q" data-act="swatch" data-k="' + k + '" data-v="' + c + '" style="background:' + c + '" aria-label="' + n + '"></button>').join('') + '</div>';
+function chips(Ly) {
+  return wordsOf(Ly).map((w, i) => {
+    const o = Ly.words[i] || {}, f = o.font || Ly.font, on = !!(wsel && wsel.id === Ly.id && wsel.i === i);
+    const st = "font-family:'" + f + "',sans-serif;" + (o.color ? 'border-bottom:4px solid ' + okHex(o.color) + ';' : '') + (o.hi ? 'background:#111;color:#fff;' : '');
+    return '<button type="button" class="w" data-act="word" data-i="' + i + '" aria-pressed="' + on + '" style="' + st + '">' + esc(Ly.style === 'meme' ? w.toUpperCase() : w) + '</button>';
+  }).join('');
+}
+function wordEditor(Ly) {
+  if (!wsel || wsel.id !== Ly.id) return '';
+  const o = Ly.words[wsel.i] || {};
+  const fo = '<option value="">Same as the line</option>' + FONTS.map(f => '<option' + (f === o.font ? ' selected' : '') + '>' + f + '</option>').join('');
+  return '<div class="card"><p class="small" style="margin:0">Word ' + (wsel.i + 1) + ' only</p><div class="wedit"><label>Font<select id="e-wfont" data-k="wfont">' + fo + '</select></label><label>Color<input type="color" id="e-wcolor" data-k="wcolor" value="' + okHex(o.color || Ly.color) + '"></label></div>' + swatches('wcolor') + '<div class="row"><label class="tog"><input type="checkbox" id="e-whi" data-k="whi"' + (o.hi ? ' checked' : '') + '> Black box behind it</label><button class="btn" type="button" data-act="wreset">Reset this word</button></div></div>';
+}
+const blendBlock = Ly => '<h2 class="h3">See-through and blending</h2>' + slider('op', 'Opacity', opOf(Ly), 0, 100, 1, '%', 100, 5) + seg('blend', BLENDS, Ly.blend || 'normal', 'Blend') + '<p class="small">Multiply darkens and Screen lightens the layers below it. Cut out erases the layers below, so the shirt shows through.</p>';
+function renderEdit(focusId) {
+  const box = $('#edit'), Ly = cur();
+  if (!Ly) {
+    const st = stack();
+    box.innerHTML = '<h2>Edit</h2>' + (st.length ? '<p class="small">Pick a layer to edit, or tap one on the shirt.</p><div class="pickl">' + st.slice().reverse().map(l => '<button type="button" class="btn" style="text-align:left" data-act="pickl" data-id="' + l.id + '">' + esc(lname(l)) + ' <span class="small">' + kindName(l) + '</span></button>').join('') + '</div>' : '<p class="small">Nothing on the ' + place + ' yet. Add a layer in the Layers tab.</p>');
+    return;
+  }
+  let h = '<div class="ehead"><h2>' + esc(lname(Ly)) + '</h2><button class="btn" type="button" data-act="done">Done</button></div>';
+  if (Ly.kind === 'image') {
+    const im = getImg(Ly.imgId);
+    h += slider('w', 'Width', Ly.w, 1, maxW(Ly), 0.1, 'in', 1, 0.1) + '<p class="small" id="e-dpi"></p><div class="row"><button class="btn" type="button" data-act="fit">Shrink to sharp size</button><button class="btn" type="button" data-act="cx">Center left to right</button></div>';
+    h += '<h2 class="h3">Edge style</h2><div class="tiles" role="radiogroup" aria-label="Edge style">' + EDGES.map(([v, n]) => '<button type="button" class="tile" role="radio" data-act="edge" data-v="' + v + '" aria-checked="' + (v === Ly.edge) + '"><canvas width="168" height="168"></canvas>' + n + '</button>').join('') + '</div>';
+    h += '<div><h2 class="h3">Picture type</h2><p class="small">Detected: ' + (im && im.det.type === 'logo' ? 'logo or flat art' : 'photo') + (im && im.det.cut ? ', already cut out' : '') + '.</p>' + seg('type', [['logo', 'Logo or flat art'], ['photo', 'Photo or meme']], Ly.type, 'Picture type') + '</div>';
+    if (Ly.type === 'logo') h += '<div class="card"><label class="tog"><input type="checkbox" id="e-bg" data-k="bg"' + (Ly.bg ? ' checked' : '') + (im && im.det.cut ? ' disabled' : '') + '> Remove the background</label>' + slider('tol', 'How much counts as background', Ly.tol, 10, 160, 2, '', 1, 4, true) + '<label class="tog"><input type="checkbox" id="e-holes" data-k="holes"' + (Ly.holes ? ' checked' : '') + '> Clear inside letters and rings too</label><label class="tog"><input type="checkbox" id="e-adapt" data-k="adapt"' + (Ly.adapt ? ' checked' : '') + '> Flip dark ink so it shows on dark shirts</label><p class="small" id="e-flip"></p></div>';
+    else h += '<div class="card">' + slider('lift', 'Lift shadows', Ly.lift || 0, 0, 100, 1, '%', 100, 10, true) + '<p class="small" style="margin:0">Brightens the darkest parts so they don’t vanish into a dark shirt. Midtones barely change.</p></div>';
+    if (ai) h += '<div class="card"><h2 class="h3">Check for glitches</h2><p class="small">Claude looks for warped hands, garbled letters, tangled lines and leftover boxes. It only runs when you tap, on your Claude account.</p><div class="row"><button class="btn" type="button" data-act="ai" id="aiGo">Check this picture</button><button class="btn" type="button" data-act="aistop" id="aiStop" hidden>Stop</button></div><p class="small" id="aiOut" aria-live="polite"></p><ul id="aiList"></ul></div>';
+  } else if (Ly.kind === 'text') {
+    const fo = FONTS.map(f => '<option' + (f === Ly.font ? ' selected' : '') + '>' + f + '</option>').join('');
+    const so = TSTYLES.map(([v, n]) => '<option value="' + v + '"' + (v === Ly.style ? ' selected' : '') + '>' + n + '</option>').join('');
+    h += '<label class="sr" for="e-text">Text</label><input type="text" id="e-text" data-k="text" value="' + esc(Ly.text) + '" autocomplete="off">';
+    h += slider('size', 'Letter size', Ly.size, 0.2, 3, 0.05, 'in', 1, 0.05);
+    h += '<div class="l3"><label>Font<select id="e-font" data-k="font">' + fo + '</select></label><label>Style<select id="e-style" data-k="style">' + so + '</select></label><label>Color<input type="color" id="e-color" data-k="color" value="' + okHex(Ly.color) + '"></label></div>' + swatches('color');
+    h += '<h2 class="h3">Layout shape</h2>' + seg('tshape', TSHAPES, Ly.shape || 'line', 'Layout shape');
+    if (Ly.shape === 'up' || Ly.shape === 'down' || Ly.shape === 'circle') h += slider('rad', 'Circle radius', Ly.rad, 0.8, 10, 0.05, 'in', 1, 0.1) + '<p class="small">An arch and a dip with the same radius and position share one circle, like a badge.</p>';
+    if (Ly.shape === 'wave') h += slider('wave', 'Wave height', Ly.wave, 0.1, 2.5, 0.05, 'in', 1, 0.1);
+    h += '<div><h2 class="h3">Words</h2><p class="small">Tap a word to give it its own font, color or box.</p></div><div class="words" id="e-words">' + chips(Ly) + '</div>' + wordEditor(Ly);
+    h += '<div class="row"><button class="btn" type="button" data-act="cx">Center left to right</button></div>';
+  } else {
+    h += seg('sshape', SHAPES.slice(0, 3), Ly.shape, 'Shape') + seg('sshape', SHAPES.slice(3), Ly.shape, 'More shapes');
+    h += '<div class="row"><span class="lbl">Color</span><input type="color" id="e-fill" data-k="fill" value="' + okHex(Ly.fill) + '" aria-label="Custom color"></div>' + swatches('fill');
+    h += slider('w', 'Width', Ly.w, 0.3, 12, 0.1, 'in', 1, 0.1) + slider('h', 'Height', Ly.h, 0.3, 16, 0.1, 'in', 1, 0.1);
+    if (Ly.shape === 'ring') h += slider('thick', 'Ring thickness', Ly.thick, 0.05, 2, 0.05, 'in', 1, 0.05);
+    h += '<div class="row"><button class="btn" type="button" data-act="square">Match height to width</button><button class="btn" type="button" data-act="cx">Center left to right</button></div>';
+  }
+  box.innerHTML = h + blendBlock(Ly);
+  if (Ly.kind === 'image') drawEditThumbs(Ly);
+  syncStatus();
+  if (focusId) { const n = document.getElementById(focusId); if (n) n.focus(); }
+}
+function drawEditThumbs(Ly) {
+  const p = getProc(Ly), sh = shirt();
+  for (const t of $$('#edit .tile')) {
+    const c = t.querySelector('canvas'), g = c.getContext('2d'), N = c.width;
+    g.fillStyle = sh.hex; g.fillRect(0, 0, N, N); if (!p) continue;
+    const a = p.proc.height / p.proc.width, m = N * 0.84; let w = m, h = m * a; if (h > m) { h = m; w = m / a; }
+    const tc = mk(w, h), tg = tc.getContext('2d'); tg.imageSmoothingQuality = 'high'; tg.drawImage(p.proc, 0, 0, tc.width, tc.height);
+    applyEdge(tg, tc.width, tc.height, t.dataset.v);
+    g.drawImage(tc, Math.round((N - tc.width) / 2), Math.round((N - tc.height) / 2));
+  }
+}
+/* ---------- tester kit: things to try, notes, send ---------- */
+const BUILD = 'Test build 1, Dec 13, 2026', TEST_HOST = 'Mitchel', FBK = 'shirtwave-feedback';
+const TASKS = [
+  { k: ['tour'], s: 'tour', t: 'Take the quick tour', h: 'It starts on its own the first time. Help can replay it.' },
+  { k: ['upload'], s: 'own picture', t: 'Add one of your own pictures', h: 'A photo, meme, logo or AI picture: Layers, then Picture.' },
+  { k: ['text', 'word'], s: 'restyled a word', t: 'Add text and restyle one word', h: 'In Edit, tap a word to give it its own font or color.' },
+  { k: ['shape'], s: 'text shape', t: 'Bend text into an arch, dip, circle or wave', h: 'Edit, then Layout shape.' },
+  { k: ['shirt', 'back'], s: 'shirt color and back', t: 'Change the shirt color and add something to the back', h: 'Shirt tab for the color. Front and Back are under the shirt.' },
+  { k: ['fixes'], s: 'print fixes', t: 'Open Print and apply the suggested fixes', h: 'If the check finds nothing, try a small or very dark picture.' },
+  { k: ['save'], s: 'saved a file', t: 'Save a print file or a mockup', h: 'In Print. Tick the ownership box first.' },
+  { k: ['help'], s: 'help', t: 'Look something up in Help', h: 'The ? button at the top.' },
+  { k: ['pkg'], s: 'shop package', t: 'Optional: make a shop package', h: 'Bottom of Print. Nothing gets ordered.' }
+];
+let act = ui.act && typeof ui.act === 'object' ? ui.act : {};
+let fbd = { rate: 0, buy: '', made: '', hard: '', bug: '', idea: '', name: '', diag: true };
+try { Object.assign(fbd, JSON.parse(localStorage.getItem(FBK) || '{}')); } catch (e) {}
+const taskDone = i => !!act['m' + i] || TASKS[i].k.every(k => act[k]);
+function track(k) { if (act[k]) return; act[k] = 1; saveUI(); if (!$('#fb').hidden) renderTasks(); }
+function devInfo() {
+  const ua = navigator.userAgent || '';
+  const os = /iPhone|iPad|iPod/.test(ua) ? 'iOS' : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows' : /CrOS/.test(ua) ? 'ChromeOS' : /Mac OS X/.test(ua) ? 'Mac' : /Linux/.test(ua) ? 'Linux' : 'other system';
+  const br = /Edg\//.test(ua) ? 'Edge' : /SamsungBrowser/.test(ua) ? 'Samsung Internet' : /Firefox\/|FxiOS/.test(ua) ? 'Firefox' : /CriOS|Chrome\//.test(ua) ? 'Chrome' : /Safari\//.test(ua) ? 'Safari' : 'other browser';
+  const touch = window.matchMedia && matchMedia('(pointer: coarse)').matches, kind = touch ? (Math.min(screen.width, screen.height) >= 700 ? 'tablet' : 'phone') : 'computer';
+  return kind + ', ' + os + ', ' + br + ', ' + innerWidth + '×' + innerHeight + ' at ' + (Math.round((window.devicePixelRatio || 1) * 10) / 10) + 'x';
+}
+function fbCompose() {
+  const d = fbd, L = ['Shirtwave test notes (' + BUILD + ')'];
+  if (d.name.trim()) L.push('From: ' + d.name.trim());
+  L.push('Overall: ' + (d.rate ? '★'.repeat(d.rate) + '☆'.repeat(5 - d.rate) + ' (' + d.rate + ' of 5)' : 'not rated'));
+  if (d.buy) L.push('Would order a shirt made with it: ' + d.buy);
+  for (const [k, v] of [['What I made', d.made], ['Confusing or slow', d.hard], ['Broke or looked wrong', d.bug], ['Would add or change', d.idea]]) if (v.trim()) L.push(k + ': ' + v.trim());
+  const done = TASKS.map((t, i) => taskDone(i)), left = TASKS.filter((t, i) => !done[i]).map(t => t.s);
+  L.push('Tried ' + done.filter(Boolean).length + ' of ' + TASKS.length + (left.length ? '. Not yet: ' + left.join(', ') : ', all of them'));
+  if (d.diag) L.push('Tech: ' + devInfo() + '. Front ' + S.layers.front.length + ' layers, back ' + S.layers.back.length + ', ' + shirt().name.toLowerCase() + ' shirt. ' + (ERRS.length ? ERRS.length + (ERRS.length === 1 ? ' error: ' : ' errors: ') + ERRS.join(' | ') : 'No errors.'));
+  return L.join('\n');
+}
+function fbSave() { try { localStorage.setItem(FBK, JSON.stringify(fbd)); } catch (e) {} }
+function fbRefresh() { $('#fbText').value = fbCompose(); }
+function renderTasks() {
+  const n = TASKS.filter((t, i) => taskDone(i)).length;
+  $('#fbProg').textContent = n + ' of ' + TASKS.length;
+  $('#fbTasks').innerHTML = TASKS.map((t, i) => '<li><label class="tk"><input type="checkbox" data-task="' + i + '"' + (taskDone(i) ? ' checked' : '') + '><span><b>' + esc(t.t) + '</b><small>' + esc(t.h) + '</small></span></label></li>').join('');
+  fbRefresh();
+}
+function renderFb() {
+  $('#qRate').innerHTML = [1, 2, 3, 4, 5].map(v => '<button type="button" role="radio" data-rate="' + v + '" aria-checked="' + (fbd.rate === v) + '" aria-label="' + v + (v === 1 ? ' star' : ' stars') + '" class="' + (v <= fbd.rate ? 'on' : '') + '">★</button>').join('');
+  for (const b of $$('[data-buy]')) b.setAttribute('aria-checked', String(b.dataset.buy === fbd.buy));
+  for (const t of $$('#fb [data-q]')) if (document.activeElement !== t) t.value = fbd[t.dataset.q] || '';
+  $('#qDiag').checked = !!fbd.diag;
+  renderTasks();
+}
+let fbPrev = null;
+function openFb() {
+  if (tourI >= 0 || splashOn) return;
+  fbPrev = document.activeElement; $('#fb').hidden = false; setInert(true);
+  $('#fbOut').textContent = ''; renderFb(); $('#fbBody').scrollTop = 0; $('#fbClose').focus();
+}
+function closeFb() { if ($('#fb').hidden) return; $('#fb').hidden = true; setInert(false); $('#fbBtn').focus({ preventScroll: true }); }
+async function fbCopy() {
+  const text = fbCompose(); let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {}
+  if (!ok) { const ta = $('#fbText'); ta.value = text; ta.focus(); ta.select(); try { ok = document.execCommand('copy'); } catch (e) {} }
+  $('#fbOut').textContent = ok ? 'Copied. Paste it into a message to ' + TEST_HOST + '.' : 'Copying is blocked here. Press and hold the text above, choose Select All, then Copy.';
+}
+async function fbShare() {
+  const text = fbCompose();
+  if (navigator.share) {
+    try { await navigator.share({ title: 'Shirtwave test notes', text }); $('#fbOut').textContent = 'Sent. Thank you!'; return; }
+    catch (e) { if (e && e.name === 'AbortError') { $('#fbOut').textContent = 'Not sent. Tap Send again when you’re ready.'; return; } }
+  }
+  await fbCopy();
+}
+function fitHeader() {
+  const h = $('.top'); if (!h) return;
+  h.classList.remove('tight', 'tighter');
+  if (h.scrollWidth > h.clientWidth + 1) h.classList.add('tight');
+  if (h.scrollWidth > h.clientWidth + 1) h.classList.add('tighter');
+}
+function bindTester() {
+  for (const n of $$('.fbHost')) n.textContent = TEST_HOST;
+  $('#fbBuild').textContent = BUILD + '.';
+  $('#fbBtn').onclick = openFb; $('#fbClose').onclick = closeFb;
+  $('#fbTasks').onchange = e => { const c = e.target.closest('[data-task]'); if (!c) return; act['m' + c.dataset.task] = c.checked ? 1 : 0; saveUI(); renderTasks(); };
+  $('#qRate').onclick = e => { const b = e.target.closest('[data-rate]'); if (!b) return; fbd.rate = +b.dataset.rate; fbSave(); renderFb(); const n = $('#qRate [data-rate="' + fbd.rate + '"]'); if (n) n.focus(); };
+  $('#qBuy').onclick = e => { const b = e.target.closest('[data-buy]'); if (!b) return; fbd.buy = fbd.buy === b.dataset.buy ? '' : b.dataset.buy; fbSave(); renderFb(); };
+  $('#fb').addEventListener('input', e => { const q = e.target.dataset && e.target.dataset.q; if (!q) return; fbd[q] = e.target.value.slice(0, 1500); fbSave(); fbRefresh(); });
+  $('#qDiag').onchange = e => { fbd.diag = e.target.checked; fbSave(); fbRefresh(); };
+  $('#fbShare').onclick = fbShare; $('#fbCopy').onclick = fbCopy;
+  window.addEventListener('resize', fitHeader);
+  const h = $('.top'); if (h && window.MutationObserver) new MutationObserver(() => fitHeader()).observe(h, { childList: true, subtree: true });
+  fitHeader(); setTimeout(fitHeader, 800); setTimeout(fitHeader, 2500);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeader, () => {});
+}
+
+/* ---------- splash, tour and help ---------- */
+let tourDone = !!ui.tour, tourI = -1, splashOn = !!document.getElementById('splash');
+function setInert(on) { for (const n of [$('.top'), $('.app')]) if (n) n.inert = on; }
+function runSplash(skip) {
+  const sp = $('#splash');
+  if (!sp) { splashOn = false; return Promise.resolve(); }
+  if (skip) { sp.remove(); splashOn = false; return Promise.resolve(); }
+  setInert(true);
+  return new Promise(res => {
+    let done = false;
+    const end = () => {
+      if (done) return; done = true; sp.classList.add('out');
+      setTimeout(() => { sp.remove(); splashOn = false; setInert(false); res(); }, RM ? 0 : 360);
+    };
+    const fonts = document.fonts && document.fonts.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2500))]) : Promise.resolve();
+    Promise.all([fonts, new Promise(r => setTimeout(r, RM ? 450 : 1500))]).then(end);
+    sp.addEventListener('pointerdown', end);
+    document.addEventListener('keydown', function k() { document.removeEventListener('keydown', k, true); end(); }, true);
+  });
+}
+const TOUR = [
+  { t: 'Welcome to Shirtwave', x: 'Any picture, a shirt that looks right. This quick tour shows the main parts in about 30 seconds.' },
+  { sel: '#cv', tab: 'layers', t: 'Your shirt', x: 'Tap a layer to select it, drag to move it, and pull the round corner handle to resize it. Double-tap a layer to edit it.' },
+  { sel: '#bars .tb', t: 'Sides, zoom and undo', x: 'Switch between front and back here. Zoom follows what you’re doing: the whole shirt while you browse, a close-up while you edit. Undo and redo sit beside it.' },
+  { sel: '.addg', tab: 'layers', t: 'Add to the design', x: 'Add a picture from your phone, a line of text or a shape. Everything stacks up as layers below, which you can reorder, hide or clear.' },
+  { sel: '.tabs', t: 'Edit and Shirt', x: 'Edit shows the controls for the selected layer: size, fonts, text shapes, photo edges, opacity and blending. Shirt picks the shirt color.' },
+  { sel: '#tab-print', tab: 'print', t: 'Print check', x: 'Before printing, Print checks sharpness, dark spots, edges, colors and see-through areas, and fixes them in one tap. The orange badge counts what’s left to fix.' },
+  { sel: '#shopSeg', tab: 'print', t: 'Send to a shop', x: 'When it looks right, make a package for Printful, Printify or Gelato: print files, mockups, and a draft order with the steps.' },
+  { sel: '#fbBtn', t: 'Testing? Start here', x: 'Feedback has a 10-minute list of things to try. When you’re done, send your notes to ' + TEST_HOST + ' from there.' },
+  { sel: '#helpBtn', t: 'Help is always here', x: 'Open the guide for how-tos, print tips and shortcuts. You can replay this tour from there.' }
+];
+function tourShow(i) {
+  tourI = i;
+  const st = TOUR[i], last = i === TOUR.length - 1;
+  if (st.tab && tab !== st.tab) showTab(st.tab);
+  const el = st.sel ? $(st.sel) : null;
+  if (el && el.closest('#ctl')) el.scrollIntoView({ block: 'center' });
+  $('#tour').classList.toggle('mid', !el);
+  $('#tLogo').hidden = i !== 0;
+  $('#tStep').textContent = i ? 'Step ' + i + ' of ' + (TOUR.length - 1) : 'Quick tour';
+  $('#tTitle').textContent = st.t; $('#tText').textContent = st.x;
+  $('#tBack').hidden = i === 0; $('#tSkip').hidden = last;
+  $('#tNext').textContent = i === 0 ? 'Start the tour' : last ? 'Done' : 'Next';
+  requestAnimationFrame(() => requestAnimationFrame(tourPlace));
+  $('#tNext').focus({ preventScroll: true });
+}
+function tourPlace() {
+  if (tourI < 0) return;
+  const st = TOUR[tourI], el = st.sel ? $(st.sel) : null, spot = $('#tSpot'), card = $('#tCard'), vw = innerWidth, vh = innerHeight, cw = card.offsetWidth, ch = card.offsetHeight;
+  if (!el) {
+    Object.assign(spot.style, { left: vw / 2 + 'px', top: vh / 2 + 'px', width: '0px', height: '0px' });
+    Object.assign(card.style, { left: Math.max(12, (vw - cw) / 2) + 'px', top: Math.max(12, (vh - ch) / 2) + 'px' });
+    return;
+  }
+  const r = el.getBoundingClientRect(), p = 6, x = Math.max(4, r.left - p), y = Math.max(4, r.top - p), w = Math.min(vw - 4, r.right + p) - x, h = Math.min(vh - 4, r.bottom + p) - y;
+  Object.assign(spot.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' });
+  const top = vh - (y + h) >= ch + 24 ? y + h + 12 : y >= ch + 24 ? y - ch - 12 : vh - ch - 12;
+  Object.assign(card.style, { left: clamp(x + w / 2 - cw / 2, 12, Math.max(12, vw - cw - 12)) + 'px', top: Math.max(12, top) + 'px' });
+}
+function startTour() {
+  if (!$('#help').hidden) { $('#help').hidden = true; }
+  if (!$('#fb').hidden) $('#fb').hidden = true;
+  if (sel != null) select(null);
+  $('#tour').hidden = false; setInert(true); tourShow(0);
+}
+function tourGo(d) { const n = tourI + d; if (n < 0) return; if (n >= TOUR.length) { track('tour'); endTour(); } else tourShow(n); }
+function endTour() {
+  if (tourI < 0) return;
+  tourI = -1; $('#tour').hidden = true; setInert(false);
+  tourDone = true; saveUI(); showTab('layers'); $('#ctl').scrollTop = 0;
+  $('#helpBtn').focus({ preventScroll: true });
+}
+function openHelp() {
+  if (tourI >= 0 || splashOn) return;
+  $('#help').hidden = false; setInert(true); track('help');
+  $('#helpQ').value = ''; filterHelp(''); $('#helpBody').scrollTop = 0; $('#helpClose').focus();
+}
+function closeHelp() { if ($('#help').hidden) return; $('#help').hidden = true; setInert(false); $('#helpBtn').focus({ preventScroll: true }); }
+function filterHelp(q) {
+  q = q.trim().toLowerCase(); let n = 0;
+  for (const s of $$('#helpBody .hs')) { const m = !q || s.textContent.toLowerCase().includes(q); s.hidden = !m; if (m) n++; }
+  $('#helpToc').hidden = !!q; $('#helpNone').hidden = n > 0;
+}
+function bindBrand() {
+  $('#helpBtn').onclick = openHelp;
+  $('#helpClose').onclick = closeHelp;
+  $('#helpQ').oninput = e => filterHelp(e.target.value);
+  $('#helpToc').innerHTML = $$('#helpBody .hs').map(s => '<button type="button" class="tc" data-goto="' + s.id + '">' + esc(s.dataset.t) + '</button>').join('');
+  $('#helpToc').onclick = e => { const b = e.target.closest('[data-goto]'), s = b && document.getElementById(b.dataset.goto); if (s) s.scrollIntoView({ block: 'start', behavior: RM ? 'auto' : 'smooth' }); };
+  $('#replayTour').onclick = () => { $('#help').hidden = true; startTour(); };
+  $('#tNext').onclick = () => tourGo(1);
+  $('#tBack').onclick = () => tourGo(-1);
+  $('#tSkip').onclick = endTour;
+  window.addEventListener('resize', () => { if (tourI >= 0) tourPlace(); });
+}
+
+/* ---------- shops: the printers that make and mail the shirt ---------- */
+const SHOPS = { printful: 'Printful', printify: 'Printify', gelato: 'Gelato' };
+const SIZES = ['S', 'M', 'L', 'XL', '2XL'];
+const COLOR_NAMES = { white: 'White', black: 'Black', heather: 'Athletic Heather', navy: 'Navy', red: 'Red', forest: 'Forest', sand: 'Tan' };
+// Printful catalog product 71 (Bella + Canvas 3001), checked December 2026. Other colors and sizes are looked up as the README says.
+const PF_VARIANTS = {
+  white: { S: 4011, M: 4012, L: 4013, XL: 4014, '2XL': 4015 }, black: { S: 4016, M: 4017, L: 4018, XL: 4019 },
+  navy: { S: 4111, M: 4112, L: 4113, XL: 4114 }, red: { S: 4141, M: 4142, L: 4143, XL: 4144 },
+  forest: { L: 8453 }, heather: { L: 6950 }, sand: { L: 14676 }
+};
+let shop = SHOPS[ui.shop] ? ui.shop : 'printful', shopSize = SIZES.includes(ui.size) ? ui.size : 'L', shopUrl = typeof ui.url === 'string' ? ui.url.slice(0, 300) : '';
+let pkgBusy = false, pfBusy = false, fixN = 0;
+const pfVariant = () => (PF_VARIANTS[S.shirt] || {})[shopSize] || 0;
+const colorName = () => COLOR_NAMES[S.shirt] || S.shirt;
+const sidesWithDesign = () => ['front', 'back'].filter(p => contentBox(S.layers[p]));
+function shopCardHTML() {
+  const p = t => '<p class="small" style="margin:0">' + t + '</p>';
+  if (shop === 'printful') {
+    const v = pfVariant();
+    return '<b>Ready for a test order</b>' + p('Prints the Bella + Canvas 3001 tee. Orders start as drafts, and nothing is charged until you confirm one. Printful downloads the print file from a web address.') +
+      p('Test shirt: ' + esc(colorName()) + ', size ' + shopSize + (v ? ' (Printful variant ' + v + ').' : '. That color and size aren’t in the prototype’s list yet, so the package explains the one-line lookup.'));
+  }
+  if (shop === 'printify') return '<b>Template: needs product numbers</b>' + p('A network of print providers with different prices, print areas and shipping times.') +
+    p('<b>Careful:</b> a new order can go to production by itself within 24 hours unless your shop’s order approval is set to Manual. The package says how to set that first and how to look up the numbers.');
+  return '<b>Template: needs a product ID</b>' + p('Sends each order to a printer near the buyer, in many countries. A draft order is never printed or charged.') + p('The package says how to look up the product ID for your color and size.');
+}
+function renderShop() {
+  for (const b of $$('[data-shop]')) b.setAttribute('aria-checked', String(b.dataset.shop === shop));
+  for (const b of $$('[data-size]')) b.setAttribute('aria-checked', String(b.dataset.size === shopSize));
+  $('#shopCard').innerHTML = shopCardHTML();
+  $('#savePkg').textContent = (dl ? 'Save ' : 'Make ') + SHOPS[shop] + ' package';
+}
+function normBase() {
+  let base = shopUrl.trim();
+  if (base && !/^https?:\/\//i.test(base)) base = 'https://' + base;
+  if (base && !base.endsWith('/')) base += '/';
+  return base;
+}
+function fileUrls(sides) {
+  const base = normBase(), o = {};
+  for (const p of sides) o[p] = (base || 'https://YOUR-WEB-FOLDER/') + 'print-' + p + '.png';
+  return o;
+}
+function draft(sides) {
+  const u = fileUrls(sides);
+  if (shop === 'printful') return {
+    recipient: { name: 'YOUR NAME', address1: 'STREET ADDRESS', city: 'CITY', state_code: 'STATE CODE', country_code: 'US', zip: 'ZIP CODE' },
+    items: [{ variant_id: pfVariant(), quantity: 1, files: sides.map(p => ({ type: p, url: u[p] })) }]
+  };
+  if (shop === 'printify') return {
+    label: 'Shirt app test',
+    line_items: [{ blueprint_id: 0, print_provider_id: 0, variant_id: 0, quantity: 1, print_areas: Object.fromEntries(sides.map(p => [p, u[p]])) }],
+    send_shipping_notification: false,
+    address_to: { first_name: 'FIRST NAME', last_name: 'LAST NAME', email: 'EMAIL', phone: 'PHONE', country: 'US', region: 'STATE CODE', address1: 'STREET ADDRESS', address2: '', city: 'CITY', zip: 'ZIP CODE' }
+  };
+  return {
+    orderType: 'draft', orderReferenceId: 'shirt-test-' + Date.now().toString(36), customerReferenceId: 'shirt-app-test', currency: 'USD',
+    items: [{ itemReferenceId: 'shirt-1', productUid: 'LOOK_UP_PRODUCT_UID', quantity: 1, files: sides.map(p => ({ type: p === 'front' ? 'default' : 'back', url: u[p] })) }],
+    shippingAddress: { firstName: 'FIRST NAME', lastName: 'LAST NAME', addressLine1: 'STREET ADDRESS', addressLine2: '', city: 'CITY', state: 'STATE CODE', postCode: 'ZIP CODE', country: 'US', email: 'EMAIL', phone: 'PHONE' }
+  };
+}
+function readme(sides, d) {
+  const name = SHOPS[shop], col = colorName(), v = pfVariant(), base = normBase(), files = sides.map(p => 'print-' + p + '.png').join(' and '), many = sides.length > 1;
+  const L = ['SHIRT PACKAGE FOR ' + name.toUpperCase(), 'Made ' + new Date().toISOString().slice(0, 10) + ' with the Shirt-ready prototype.', '', 'WHAT IS INSIDE'];
+  for (const p of sides) L.push('  print-' + p + '.png   The whole 12 x 16 in ' + p + ' print area at ' + d + ' DPI (' + AW * d + ' x ' + AH * d + ' px), design in place, transparent background.');
+  for (const p of sides) L.push('  mockup-' + p + '.png  Preview of the ' + p + '.');
+  L.push('  order-' + shop + '.json  A draft order for ' + name + "'s API.", '  README.txt  These steps.', '',
+    'Why the whole print area: the shop maps the file onto its print area, so a full-area file keeps the design at the size and spot you saw in the app, with no position settings.', '',
+    'THE SHIRT: ' + col + ', size ' + shopSize + ', Bella + Canvas 3001 style tee.', '',
+    'KEEP KEYS SECRET: never put an API token or key in a web page or a shared file. Keep it on your own computer for this test. In the real app it lives on the server.', '');
+  const up = '1. Put the print file' + (many ? 's' : '') + ' online. The shop downloads ' + (many ? 'them' : 'it') + ' from a web address. Upload ' + files + ' to ' +
+    (base ? base : 'a public web folder (your own site works, and static hosts like Neocities take PNG files)') + ', then open the address in a browser to check that it loads.' +
+    (base ? '' : ' Replace https://YOUR-WEB-FOLDER/ in order-' + shop + '.json with that folder.');
+  if (shop === 'printful') {
+    L.push('CHEAP TEST, ABOUT 15 MINUTES, NOTHING CHARGED', up,
+      '2. In order-printful.json, fill in the recipient with your own name and address (state_code like TX).',
+      v ? '3. The variant id is filled in: ' + v + ' (' + col + ', ' + shopSize + ').' : '3. Fill in variant_id. This lookup needs no token:\n     curl https://api.printful.com/products/71\n   Find ' + col + ' in size ' + shopSize + ' under "variants" and copy its "id".',
+      "4. Make a private token in Printful's developer portal (developers.printful.com) for your store, with access to orders.",
+      '5. Price check. This creates nothing:\n     curl -X POST https://api.printful.com/orders/estimate-costs -H "Authorization: Bearer YOUR_TOKEN" -H "Content-Type: application/json" -d @order-printful.json',
+      '6. Make a draft order. It shows up in your Printful dashboard and nothing is charged:\n     curl -X POST https://api.printful.com/orders -H "Authorization: Bearer YOUR_TOKEN" -H "Content-Type: application/json" -d @order-printful.json\n   Open the draft in the dashboard and check the preview: the size and spot on the shirt.',
+      '7. Only if you want it printed and charged:\n     curl -X POST https://api.printful.com/orders/ORDER_ID/confirm -H "Authorization: Bearer YOUR_TOKEN"\n   Otherwise delete the draft in the dashboard.', '',
+      'NOTES',
+      '- Print area name: this draft uses "front", the 12 x 16 in area, the same size as the app. Since May 2025 Printful also has a bigger 15 x 18 in area called "front_large" on selected DTG shirts, and new products use that name. If Printful refuses "front", change the type to "front_large" and check the preview: the file is 12 x 16 in, so Printful may scale it up.',
+      "- The variant ids in the prototype were checked against Printful's catalog in December 2026.");
+  } else if (shop === 'printify') {
+    L.push('CHEAP TEST, NOTHING PRINTED IF YOU DO STEP 2 FIRST', up,
+      "2. In Printify, set your shop's order approval to Manual. Otherwise a new order can go to production by itself within 24 hours, and you pay for it.",
+      '3. Make a personal access token in Printify (My Profile, then Connections). Every call also needs a User-Agent header. Tokens last one year.',
+      '4. Find your shop id:\n     curl https://api.printify.com/v1/shops.json -H "Authorization: Bearer YOUR_TOKEN" -H "User-Agent: shirt-test"',
+      "5. Look up three numbers and put them in order-printify.json (same two headers on each call):\n     blueprint_id       the blank shirt: GET https://api.printify.com/v1/catalog/blueprints.json, look for Bella+Canvas 3001\n     print_provider_id  who prints it: GET https://api.printify.com/v1/catalog/blueprints/BLUEPRINT_ID/print_providers.json\n     variant_id         color and size: GET https://api.printify.com/v1/catalog/blueprints/BLUEPRINT_ID/print_providers/PROVIDER_ID/variants.json\n   The variants answer also gives each print area's size. If it isn't 12 x 16 in, check the size on the order preview before it goes to production.",
+      '6. Submit the order. With approval set to Manual, it waits on hold:\n     curl -X POST https://api.printify.com/v1/shops/SHOP_ID/orders.json -H "Authorization: Bearer YOUR_TOKEN" -H "User-Agent: shirt-test" -H "Content-Type: application/json" -d @order-printify.json',
+      '7. Look at it in your Printify dashboard. To cancel it:\n     curl -X POST https://api.printify.com/v1/shops/SHOP_ID/orders/ORDER_ID/cancel.json -H "Authorization: Bearer YOUR_TOKEN" -H "User-Agent: shirt-test"\n   To print it instead, call .../orders/ORDER_ID/send_to_production.json the same way.', '', 'NOTES');
+  } else {
+    L.push('CHEAP TEST, NOTHING PRINTED OR CHARGED', up,
+      '2. Make an API key in your Gelato dashboard. It goes in an X-API-KEY header.',
+      "3. Look up the product ID (productUid) for a classic unisex crew-neck tee in your color and size with Gelato's product API (product.gelatoapis.com). The IDs look like this one from Gelato's docs, for a white size S tee:\n     apparel_product_gca_t-shirt_gsc_crewneck_gcu_unisex_gqa_classic_gsi_s_gco_white_gpr_4-4\n   Put yours in order-gelato.json in place of LOOK_UP_PRODUCT_UID.",
+      '4. Create the draft. Gelato never prints or charges a draft:\n     curl -X POST https://order.gelatoapis.com/v4/orders -H "X-API-KEY: YOUR_KEY" -H "Content-Type: application/json" -d @order-gelato.json',
+      '5. Look it over in your Gelato dashboard, then delete it there.', '',
+      'NOTES', '- Gelato takes one PNG per print area: type "default" is the front and "back" is the back.');
+  }
+  L.push('- Windows: run the curl lines in Git Bash, or use curl.exe in PowerShell.', '- Fill in every CAPITALIZED placeholder before sending anything.');
+  return L.join('\n') + '\n';
+}
+const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function crc32(u) { let c = 0xFFFFFFFF; for (let i = 0; i < u.length; i++) c = CRC[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+function makeZip(files) {
+  // Plain "stored" zip (no compression): PNGs are already compressed, and this keeps the writer tiny.
+  const enc = new TextEncoder(), now = new Date(), parts = [], cen = [];
+  const tm = now.getHours() << 11 | now.getMinutes() << 5 | now.getSeconds() >> 1, dt = (now.getFullYear() - 1980) << 9 | (now.getMonth() + 1) << 5 | now.getDate();
+  let off = 0, csize = 0;
+  for (const [name, data] of files) {
+    const nb = enc.encode(name), crc = crc32(data), h = new DataView(new ArrayBuffer(30)), c = new DataView(new ArrayBuffer(46));
+    h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(6, 0x0800, true); h.setUint16(10, tm, true); h.setUint16(12, dt, true);
+    h.setUint32(14, crc, true); h.setUint32(18, data.length, true); h.setUint32(22, data.length, true); h.setUint16(26, nb.length, true);
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x0800, true); c.setUint16(12, tm, true); c.setUint16(14, dt, true);
+    c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true); c.setUint16(28, nb.length, true); c.setUint32(42, off, true);
+    parts.push(h, nb, data); cen.push(c, nb);
+    off += 30 + nb.length + data.length; csize += 46 + nb.length;
+  }
+  const e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, csize, true); e.setUint32(16, off, true);
+  return new Blob([...parts, ...cen, e], { type: 'application/zip' });
+}
+const canvasBytes = c => new Promise((res, rej) => c.toBlob(b => b ? b.arrayBuffer().then(x => res(new Uint8Array(x)), rej) : rej(new Error('no blob')), 'image/png'));
+async function savePackage() {
+  const sides = sidesWithDesign(); if (!sides.length || !$('#own').checked || pkgBusy) return;
+  const btn = $('#savePkg'), out = $('#pkgOut'), a = $('#pkgLink'), name = SHOPS[shop];
+  pkgBusy = btn.disabled = true; a.hidden = true; out.textContent = 'Building the ' + name + ' package…';
+  await new Promise(r => setTimeout(r, 40));
+  try {
+    let d = S.dpi; while (AW * AH * d * d > 16e6 && d > 75) d -= 25;
+    const files = [];
+    for (const p of sides) files.push(['print-' + p + '.png', await canvasBytes(renderDesign(d, { x: 0, y: 0, w: AW, h: AH }, S.layers[p], { wear: true, dots: S.dots }))]);
+    for (const p of sides) { const m = mk(1200, 1200 * VIEW.h / VIEW.w); scene(m, { place: p, bg: '#e9e4dd', clean: true }); files.push(['mockup-' + p + '.png', await canvasBytes(m)]); }
+    const enc = new TextEncoder();
+    files.push(['order-' + shop + '.json', enc.encode(JSON.stringify(draft(sides), null, 2) + '\n')], ['README.txt', enc.encode(readme(sides, d))]);
+    track('pkg'); track('save'); const zip = makeZip(files), fn = 'shirt-' + shop + '-package.zip', info = name + ' package: ' + files.length + ' files, ' + (zip.size / 1048576).toFixed(1) + ' MB, print files at ' + d + ' DPI.';
+    if (dl) { try { await dl.save({ filename: fn, data: zip }); out.textContent = info + ' Saved. Start with README.txt.'; } catch (e) { out.textContent = info + ' ' + saveErr(e); } }
+    else { if (a.dataset.u) URL.revokeObjectURL(a.dataset.u); a.href = a.dataset.u = URL.createObjectURL(zip); a.download = fn; a.hidden = false; out.textContent = info + ' Start with README.txt.'; }
+  } catch (e) { out.textContent = 'This browser couldn’t build the package.'; }
+  pkgBusy = false; btn.disabled = !$('#own').checked;
+}
+
+/* ---------- print check and suggested fixes ---------- */
+let lastFix = null, chkHTML = '';
+const ucf = s => s.charAt(0).toUpperCase() + s.slice(1);
+const bestInk = bg => contrast('#ffffff', bg) >= contrast('#141110', bg) ? '#ffffff' : '#141110';
+const SEV = { bad: 0, warn: 1, good: 2 };
+function scaleLayer(Ly, k) {
+  if (Ly.kind === 'image') Ly.w = Math.max(0.3, r2(Ly.w * k));
+  else if (Ly.kind === 'shape') { Ly.w = Math.max(0.2, r2(Ly.w * k)); Ly.h = Math.max(0.2, r2(Ly.h * k)); Ly.thick = Math.max(0.03, r2(Ly.thick * k)); }
+  else { Ly.size = Math.max(0.15, r2(Ly.size * k)); Ly.rad = Math.max(0.3, r2(Ly.rad * k)); Ly.wave = Math.max(0.05, r2(Ly.wave * k)); }
+}
+function shrinkFix(Ly, sw) {
+  // Layers stacked above the picture whose position sits on it (meme captions, a ring or arched text around it) shrink with it.
+  // Layers underneath it are a separate design and stay put. The picture keeps its top edge, so it stays the same distance from the collar.
+  const st = stack(), r = imgRect(Ly), k = sw / Ly.w, nm = lname(Ly), cx = Ly.x, cy = r.y;
+  const on = st.slice(st.indexOf(Ly) + 1).filter(l => !l.hide && l.x >= r.x && l.x <= r.x + r.w && l.y >= r.y && l.y <= r.y + r.h);
+  for (const L of [Ly, ...on]) { L.x = r2(cx + (L.x - cx) * k); L.y = r2(cy + (L.y - cy) * k); scaleLayer(L, k); }
+  Ly.w = sw;
+  return 'shrank ' + nm + ' to ' + sw + ' in' + (on.length ? ', along with the ' + on.length + (on.length === 1 ? ' layer' : ' layers') + ' on top of it' : '');
+}
+function pullIn(Ly) {
+  const out = q => q.x < -0.02 || q.y < -0.02 || q.x + q.w > AW + 0.02 || q.y + q.h > AH + 0.02;
+  let b = layerBox(Ly); if (!b || !out(b)) return false;
+  const k = Math.min(1, (AW - 0.2) / b.w, (AH - 0.2) / b.h);
+  if (k < 1) { scaleLayer(Ly, k); b = layerBox(Ly); if (!b) return true; }
+  if (Ly.kind === 'text') { const rb = layerBox(Ly, true); Ly.x = r2(Ly.x + b.x - rb.x); Ly.y = r2(Ly.y + b.y - rb.y); return true; }
+  const dx = b.x < 0 ? 0.02 - b.x : b.x + b.w > AW ? AW - 0.02 - b.x - b.w : 0;
+  const dy = b.y < 0 ? 0.02 - b.y : b.y + b.h > AH ? AH - 0.02 - b.y - b.h : 0;
+  Ly.x = r2(Ly.x + dx); Ly.y = r2(Ly.y + dy);
+  return true;
+}
+function analyze() {
+  const st = stack(), vis = st.filter(l => !l.hide), it = [], b = contentBox(st), sh = shirt().hex;
+  const add = (c, t, x, key, fix) => it.push({ c, t, x, key: key || '', fix: fix || null });
+  if (!vis.length) add('warn', 'Nothing on the ' + place, 'Add a layer, or switch sides under the shirt.');
+  if (b && b.out) add('bad', 'Hangs outside the print area', 'Part of the design is outside the 12 × 16 in area and would be cut off.', 'out', { label: 'Pull it inside', f: () => { let n = 0; for (const L of vis) if (pullIn(L)) n++; return 'fitted ' + n + (n === 1 ? ' layer' : ' layers') + ' inside the print area'; } });
+  let soft = 0;
+  for (const Ly of vis) if (Ly.kind === 'image') {
+    const p = getProc(Ly); if (!p) continue;
+    const d = dpiOf(Ly), nm = lname(Ly), sw = Math.floor(p.proc.width / 150 * 10) / 10;
+    if (d < 150) {
+      soft++;
+      add(d >= 100 ? 'warn' : 'bad', nm + ': ' + (d >= 100 ? 'a bit soft' : 'too blurry'),
+        d + ' DPI at ' + r2(Ly.w) + ' in wide. ' + (sw >= 1 ? 'It prints sharp at ' + sw + ' in wide or smaller, or you can use a bigger file.' : 'The file is too small to print sharp at a useful size, so try a bigger one.') + ' The full app’s AI upscaler would plug in here.',
+        'dpi:' + Ly.id, sw >= 1 ? { label: 'Shrink to ' + sw + ' in', f: () => shrinkFix(Ly, sw) } : null);
+    }
+    if (Ly.type === 'photo' && isDark() && p.dark > 0.15) add('warn', nm + ': dark areas blend in', 'About ' + Math.round(p.dark * 100) + '% of it is near-black and will disappear into a dark shirt.', 'dark:' + Ly.id, { label: 'Lift the shadows', f: () => { Ly.lift = 0.5; return 'lifted the shadows on ' + nm; } });
+    if (Ly.type === 'photo' && Ly.edge === 'hard') add('warn', nm + ': hard rectangle', 'It prints as a stiff box. Soft fade or halftone looks more like a real tee.', 'edge:' + Ly.id, { label: 'Soften the edges', f: () => { Ly.edge = 'fade'; return 'gave ' + nm + ' soft edges'; } });
+  }
+  if (vis.some(l => l.kind === 'image') && !soft) add('good', 'Pictures are sharp enough', 'Every picture is at 150 DPI or more at its printed size.');
+  for (const Ly of vis) {
+    if (Ly.kind === 'image' || Ly.blend === 'cut' || (Ly.kind === 'text' && Ly.style === 'sunset')) continue;
+    const bx = layerBox(Ly); if (!bx) continue;
+    const onBox = Ly.kind === 'text' && Ly.style === 'label', bg = onBox ? okHex(Ly.box) : sh;
+    if (!onBox && vis.some(o => o !== Ly && over(layerBox(o), bx))) continue;
+    const eff = c => Ly.kind === 'text' && Ly.style === 'meme' ? Math.max(contrast(c, bg), contrast('#000000', bg)) : contrast(c, bg);
+    const W = Ly.words || {}, cols = Ly.kind === 'shape' ? [okHex(Ly.fill)] : wordsOf(Ly).map((w, i) => W[i] || {}).filter(o => !o.hi).map(o => okHex(o.color || Ly.color));
+    if (!cols.some(c => eff(c) < 2)) continue;
+    const ink = bestInk(bg), word = ink === '#ffffff' ? 'white' : 'black', nm = lname(Ly);
+    add('warn', nm + (onBox ? ': hard to read on its box' : ': hard to see on this shirt'), onBox ? 'The letters are too close to the box color.' : 'Its color is too close to the shirt color, so it may barely show.', 'ink:' + Ly.id, {
+      label: 'Make it ' + word, f: () => {
+        if (Ly.kind === 'shape') Ly.fill = ink;
+        else { if (eff(okHex(Ly.color)) < 2) Ly.color = ink; for (const o of Object.values(Ly.words || {})) if (o && o.color && eff(okHex(o.color)) < 2) o.color = ink; }
+        return 'made ' + nm + ' ' + word;
+      }
+    });
+  }
+  const see = vis.some(l => opOf(l) < 0.995 || (l.kind === 'image' && (l.edge === 'fade' || l.edge === 'halftone' || l.edge === 'circle')));
+  if (see) {
+    if (S.dots) add('good', 'See-through areas become dots', 'Opacity, fades and soft edges print as solid dots, about 25 per inch, so the shirt doesn’t get a chalky white haze.');
+    else if (S.shirt === 'white') add('good', 'See-through areas print smoothly', 'White shirts print without a white underlayer, so fades and low opacity come out the way they look. Dots are optional here.');
+    else add('warn', 'See-through areas may print chalky', 'DTG printers put white ink under any pixel that isn’t fully clear, so fades and low opacity can leave a chalky haze on colored shirts.', 'dots', { label: 'Turn on dots', f: () => { S.dots = true; return 'turned see-through areas into dots'; } });
+  }
+  if (vis.some(l => l.kind === 'text' && textBox(l))) add('good', 'Text stays sharp', 'Words are drawn from the font at print size, never upscaled.');
+  return it.sort((a, c) => SEV[a.c] - SEV[c.c]);
+}
+function syncPrint() {
+  const b = contentBox(stack()), other = place === 'front' ? 'back' : 'front';
+  $('#sideNote').textContent = 'This makes the ' + place + ' print file. Each side of the shirt is its own file' + (S.layers[other].length ? '; switch to ' + other + ' under the shirt to make that one.' : '.');
+  const it = analyze(), nf = it.filter(i => i.fix).length;
+  const html = it.map(i => '<li class="' + i.c + '"><b>' + esc(i.t) + '</b>' + esc(i.x) + (i.fix ? '<div><button class="btn" type="button" data-fix="' + esc(i.key) + '">' + esc(i.fix.label) + '</button></div>' : '') + '</li>').join('');
+  if (html !== chkHTML) { chkHTML = html; $('#checks').innerHTML = html; }
+  $('#fixbar').hidden = !nf; $('#fixTitle').textContent = nf + (nf === 1 ? ' suggested fix' : ' suggested fixes');
+  const fn = $('#fixNote'), show = !!(lastFix && lastFix.hi === hi && lastFix.place === place);
+  fn.hidden = !show; if (show) fn.textContent = 'Just applied: ' + lastFix.text + '.';
+  const own = $('#own').checked;
+  $('#savePf').disabled = pfBusy || !own || !b; $('#pfHint').hidden = own || !b;
+  const any = sidesWithDesign().length > 0;
+  $('#savePkg').disabled = pkgBusy || !own || !any; $('#pkgHint').hidden = own || !any;
+}
+function showTab(id) {
+  tab = id; saveUI();
+  for (const t of TABS) { const b = $('#tab-' + t); b.setAttribute('aria-selected', String(t === id)); b.tabIndex = t === id ? 0 : -1; $('#pane-' + t).hidden = t !== id; }
+  if (id === 'layers') renderList();
+  if (id === 'edit') renderEdit();
+  if (id === 'print') { renderShop(); syncPrint(); }
+  queue();
+}
+function renderAll() { syncUI(); if (tab === 'layers') renderList(); if (tab === 'edit') renderEdit(); if (tab === 'print') { renderShop(); syncPrint(); } queue(); }
+function select(id) { if (sel === id) return; sel = id; wsel = null; if (tab === 'layers') renderList(); if (tab === 'edit') renderEdit(); queue(); }
+function openEditor() { showTab('edit'); const Ly = cur(); if (Ly && Ly.kind === 'text') { const i = $('#e-text'); if (i) { i.focus(); i.select(); } } }
+function addLayer(Ly) { if (place === 'back') track('back'); stack().push(Ly); sel = Ly.id; wsel = null; commit(); showTab('edit'); }
+function dupLayer(Ly) { const st = stack(), c = JSON.parse(JSON.stringify(Ly)); c.id = S.nextId++; c.x = r2(c.x + 0.4); c.y = r2(c.y + 0.4); st.splice(st.indexOf(Ly) + 1, 0, c); sel = c.id; wsel = null; commit(); if (tab === 'edit') renderEdit(); toast('Duplicated. The copy sits just above the original.', true); }
+function delLayer(Ly) { const st = stack(), n = lname(Ly); st.splice(st.indexOf(Ly), 1); sel = null; wsel = null; commit(); if (tab === 'edit') renderEdit(); toast('Deleted ' + n + '.', true); }
+function clearSide(both) {
+  const sides = both ? ['front', 'back'] : [place], n = sides.reduce((a, p) => a + S.layers[p].length, 0); if (!n) return;
+  for (const p of sides) S.layers[p] = [];
+  sel = null; wsel = null; commit(); renderAll(); toast('Cleared ' + n + ' layer' + (n > 1 ? 's' : '') + (both ? ' from both sides.' : ' from the ' + place + '.'), true);
+}
+function fitTo(i) {
+  const f = FITS[place][i], st = stack(), bs = st.filter(l => !l.hide).map(l => layerBox(l, true)).filter(Boolean);
+  if (!bs.length) return;
+  const bx0 = Math.min(...bs.map(b => b.x)), by0 = Math.min(...bs.map(b => b.y)), bx1 = Math.max(...bs.map(b => b.x + b.w)), by1 = Math.max(...bs.map(b => b.y + b.h));
+  const k = Math.min(f[3] / (bx1 - bx0), f[4] / (by1 - by0)), cx = (bx0 + bx1) / 2, cy = (by0 + by1) / 2, tx = f[1] + f[3] / 2, ty = f[2] + f[4] / 2;
+  for (const Ly of st) {
+    Ly.x = r2(tx + (Ly.x - cx) * k); Ly.y = r2(ty + (Ly.y - cy) * k);
+    scaleLayer(Ly, k);
+  }
+  commit(); toast('Fitted to ' + f[0].toLowerCase() + ', ' + r1(f[3]) + ' × ' + r1(f[4]) + ' in at most.', true);
+}
+function saveErr(e) {
+  return ({ declined: 'You cancelled the save.', rate_limited: 'Another save is waiting. Try again in a moment.', host_unavailable: 'This app can’t save files. Open the page in a browser to save it.', too_large: 'The file is too big for this view. Try the 150 DPI file.' })[e && e.code] || 'Saving isn’t available here. Press and hold the picture below to save it.';
+}
+function showImg(blob) { const img = $('#pfImg'); if (img.dataset.u) URL.revokeObjectURL(img.dataset.u); const u = URL.createObjectURL(blob); img.dataset.u = u; img.src = u; img.hidden = false; }
+async function offer(blob, name, info) {
+  const out = $('#pfOut'); showImg(blob); track('save');
+  if (!dl) { const a = $('#pfLink'); a.href = $('#pfImg').dataset.u; a.download = name; a.hidden = false; out.textContent = info + ' Tap Download file to save it, or press and hold the picture.'; return; }
+  try { await dl.save({ filename: name, data: blob }); out.textContent = info + ' Saved.'; } catch (e) { out.textContent = info + ' ' + saveErr(e); }
+}
+const AIQ = 'This picture is going to be printed on a t-shirt. Look only for visible defects the customer would want fixed before printing: warped, extra or missing fingers, hands or limbs; malformed faces or eyes; garbled, misspelled or melted lettering; tangled, broken or merged lines, chains or straps; smudges, compression blocks or halos; a leftover box or background around the subject; anything cut off at the edges. Do not name or identify any person and do not comment on the subject. Reply with only JSON in this shape: {"verdict":"clean","issues":[]} or {"verdict":"needs-fix","issues":[{"what":"extra finger on the raised hand","where":"upper left"}]}. verdict is clean, minor or needs-fix. At most 6 issues, each field under 80 characters.';
+async function aiRun(Ly) {
+  const im = getImg(Ly.imgId); if (!ai || !im) return;
+  const set = (id, f) => { const n = document.getElementById(id); if (n) f(n); };
+  set('aiGo', n => n.disabled = true); set('aiStop', n => n.hidden = false); set('aiList', n => n.textContent = ''); set('aiOut', n => n.textContent = 'Thinking…');
+  aiCtl = new AbortController();
+  try {
+    const k = Math.min(1, 1400 / Math.max(im.c.width, im.c.height)), t = mk(im.c.width * k, im.c.height * k), g = t.getContext('2d');
+    g.fillStyle = '#808080'; g.fillRect(0, 0, t.width, t.height); g.drawImage(im.c, 0, 0, t.width, t.height);
+    const blob = await new Promise(r => t.toBlob(r, 'image/jpeg', 0.9));
+    const res = await ai.json(AIQ, { images: [blob], signal: aiCtl.signal });
+    const issues = res && Array.isArray(res.issues) ? res.issues.slice(0, 6) : [];
+    set('aiOut', n => n.textContent = issues.length ? issues.length + (issues.length > 1 ? ' things' : ' thing') + ' to fix. In the full app, a repair model would fix these and show a before and after.' : 'No glitches found.');
+    set('aiList', n => { for (const x of issues) { const li = document.createElement('li'); li.textContent = String((x && x.what) || '').slice(0, 120) + (x && x.where ? ' (' + String(x.where).slice(0, 60) + ')' : ''); n.append(li); } });
+  } catch (e) {
+    const c = e && e.code;
+    if (['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed', 'images_unavailable'].includes(c)) { ai = null; toast('Claude isn’t available for this page.'); renderEdit(); }
+    else set('aiOut', n => n.textContent = ({ cancelled: 'Stopped.', rate_limited: 'Too many checks right now. Try again in a bit.', session_expired: 'Sign in to Claude again, then try again.', image_rejected: 'That picture couldn’t be sent. Try a JPEG or PNG.', refused: 'Claude declined to check this picture.' })[c] || 'The check didn’t come back cleanly. Try again.');
+  } finally { set('aiGo', n => n.disabled = false); set('aiStop', n => n.hidden = true); aiCtl = null; }
+}
+function loadFile(f) {
+  if (!f || !/^image\//.test(f.type)) { toast('That file isn’t a picture.'); return; }
+  const url = URL.createObjectURL(f), im = new Image();
+  im.onload = () => { URL.revokeObjectURL(url); const id = putUpload(im), n = stack().filter(l => l.kind === 'image').length + 1; addLayer(mkImage(id, 'Picture ' + n)); track('upload'); toast('Picture added as a new layer.', true); };
+  im.onerror = () => { URL.revokeObjectURL(url); toast('That picture couldn’t be read. Try a JPEG or PNG.'); };
+  im.src = url;
+}
+const loadFont = f => { if (document.fonts) document.fonts.load(fcss(f, 40)).then(() => { queue(); if (tab === 'layers') renderList(); }, () => {}); };
+
+function bind() {
+  bindBrand();
+  bindTester();
+  $('#shapes').innerHTML = SHAPES.map(([v, n]) => '<button type="button" class="btn" data-shape="' + v + '">' + n + '</button>').join('');
+  $('#sw').innerHTML = SHIRTS.map(s => '<button type="button" role="radio" data-shirt="' + s.id + '"><i style="background:' + s.hex + '"></i>' + s.name + '</button>').join('');
+  $('.tabs').addEventListener('click', e => { const b = e.target.closest('[role=tab]'); if (b) showTab(b.id.slice(4)); });
+  $('.tabs').addEventListener('keydown', e => { if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return; e.stopPropagation(); const n = TABS[(TABS.indexOf(tab) + (e.key === 'ArrowRight' ? 1 : TABS.length - 1)) % TABS.length]; showTab(n); $('#tab-' + n).focus(); });
+  $('#undo').onclick = undo; $('#redo').onclick = redo;
+  $('#tAct').onclick = () => { undo(); $('#toast').classList.remove('on'); };
+  $('#zoom').onclick = () => { const i = ZOOMS.findIndex(z => z[0] === zoom); zoom = ZOOMS[(i + 1) % ZOOMS.length][0]; saveUI(); toast('Zoom: ' + ZOOMS.find(z => z[0] === zoom)[2] + '.'); queue(); };
+  document.addEventListener('keydown', e => {
+    if (splashOn) return;
+    if (tourI >= 0) { if (e.key === 'Escape') endTour(); else if (e.key === 'ArrowRight') tourGo(1); else if (e.key === 'ArrowLeft') tourGo(-1); return; }
+    if (!$('#help').hidden) { if (e.key === 'Escape') closeHelp(); return; }
+    if (!$('#fb').hidden) { if (e.key === 'Escape') closeFb(); return; }
+    const a = document.activeElement, typing = a && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName) && a.type !== 'range' && a.type !== 'checkbox';
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { if (typing) return; e.preventDefault(); if (e.shiftKey) redo(); else undo(); return; }
+    if (typing) return;
+    const Ly = cur(); if (!Ly) return;
+    if (e.key === 'Escape') { select(null); return; }
+    if (e.key === 'Delete' || e.key === 'Backspace') { e.preventDefault(); delLayer(Ly); return; }
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'd') { e.preventDefault(); dupLayer(Ly); return; }
+    if (a && a.type === 'range') return;
+    const st = e.shiftKey ? 1 : 0.1, dx = e.key === 'ArrowLeft' ? -st : e.key === 'ArrowRight' ? st : 0, dy = e.key === 'ArrowUp' ? -st : e.key === 'ArrowDown' ? st : 0;
+    if (dx || dy) { e.preventDefault(); Ly.x = r2(Ly.x + dx); Ly.y = r2(Ly.y + dy); queue(); later(); }
+  });
+  for (const b of $$('[data-place]')) b.onclick = () => { place = b.dataset.place; sel = null; wsel = null; renderAll(); };
+  $('#selbar').onclick = e => { const b = e.target.closest('[data-q]'), Ly = cur(); if (!b || !Ly) return; const q = b.dataset.q; if (q === 'edit') openEditor(); else if (q === 'dup') dupLayer(Ly); else if (q === 'del') delLayer(Ly); else select(null); };
+  $('#pick').onclick = () => $('#file').click();
+  $('#file').onchange = e => { const f = e.target.files && e.target.files[0]; if (f) loadFile(f); e.target.value = ''; };
+  $('#addText').onclick = () => { track('text'); const b = contentBox(stack()); addLayer(mkText('YOUR TEXT', { style: 'plain', color: isDark() ? '#ffffff' : '#141110', y: r1(clamp(b ? b.y + b.h + 1 : 8, 1, 15)) })); const i = $('#e-text'); if (i) { i.focus(); i.select(); } };
+  $('#shapeBtn').onclick = () => { const s = $('#shapes'), open = s.hidden; s.hidden = !open; $('#shapeBtn').setAttribute('aria-expanded', String(open)); };
+  $('#shapes').onclick = e => { const b = e.target.closest('[data-shape]'); if (!b) return; $('#shapes').hidden = true; $('#shapeBtn').setAttribute('aria-expanded', 'false'); addLayer(mkShape(b.dataset.shape)); };
+  for (const b of $$('[data-sample]')) b.onclick = () => addLayer(mkImage('sample:' + b.dataset.sample, b.dataset.sample === 'badge' ? 'Badge sample' : 'Sunset sample'));
+  for (const b of $$('[data-demo]')) b.onclick = () => { loadDemo(b.dataset.demo); commit(); queue(); toast('Started from the ' + (b.dataset.demo === 'badge' ? 'retro badge' : 'meme') + ' template.', true); };
+  $('#clearAll').onclick = () => clearSide(false);
+  $('#clearBoth').onclick = () => clearSide(true);
+  $('#fits').onclick = e => { const b = e.target.closest('[data-fit]'); if (b) fitTo(+b.dataset.fit); };
+  $('#list').onclick = e => {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    const st = stack(), li = b.closest('.li'), i = st.findIndex(l => l.id === +li.dataset.id); if (i < 0) return;
+    const Ly = st[i], act = b.dataset.act;
+    if (act === 'pick') { sel = Ly.id; wsel = null; showTab('edit'); return; }
+    if (act === 'vis') Ly.hide = !Ly.hide;
+    else if (act === 'up' && i < st.length - 1) [st[i], st[i + 1]] = [st[i + 1], st[i]];
+    else if (act === 'down' && i > 0) [st[i], st[i - 1]] = [st[i - 1], st[i]];
+    commit();
+  };
+  const stg = $('#stage');
+  stg.addEventListener('dragover', e => e.preventDefault());
+  stg.addEventListener('drop', e => { e.preventDefault(); const f = e.dataTransfer && e.dataTransfer.files[0]; if (f) loadFile(f); });
+  $('#sw').onclick = e => { const b = e.target.closest('[data-shirt]'); if (!b) return; S.shirt = b.dataset.shirt; track('shirt'); syncUI(); commit(); };
+  $('#guide').onchange = e => { S.guide = e.target.checked; commit(); };
+  $('#dots').onchange = e => { S.dots = e.target.checked; commit(); };
+  $('#wear').oninput = e => { S.wear = +e.target.value; $('#wearV').textContent = S.wear + '%'; queue(); };
+  $('#wear').onchange = commit;
+  for (const b of $$('[data-dpi]')) b.onclick = () => { S.dpi = +b.dataset.dpi; syncUI(); commit(); };
+  $('#own').onchange = syncPrint;
+  $('#sizeSeg').innerHTML = SIZES.map(z => '<button type="button" role="radio" data-size="' + z + '">' + z + '</button>').join('');
+  $('#shopUrl').value = shopUrl;
+  $('#chFix').onclick = () => { showTab('print'); $('#ctl').scrollTop = 0; };
+  $('#shopSeg').onclick = e => { const b = e.target.closest('[data-shop]'); if (!b) return; shop = b.dataset.shop; saveUI(); renderShop(); $('#pkgOut').textContent = ''; $('#pkgLink').hidden = true; };
+  $('#sizeSeg').onclick = e => { const b = e.target.closest('[data-size]'); if (!b) return; shopSize = b.dataset.size; saveUI(); renderShop(); };
+  $('#shopUrl').oninput = e => { shopUrl = e.target.value.slice(0, 300); saveUI(); };
+  $('#savePkg').onclick = savePackage;
+  const afterFix = (m, n) => {
+    commit(); lastFix = { hi, place, text: m }; track('fixes'); renderAll();
+    const left = n ? analyze().filter(i => i.c !== 'good').length : 0;
+    toast(n ? 'Applied ' + n + (n === 1 ? ' fix. ' : ' fixes. ') + (left ? left + (left === 1 ? ' check still needs' : ' checks still need') + ' a look.' : 'Every check passes now.') : ucf(m) + '.', true);
+    const nb = $('#checks [data-fix]'); (nb || $('#pcTitle')).focus({ preventScroll: true });
+  };
+  $('#checks').onclick = e => { const b = e.target.closest('[data-fix]'); if (!b) return; const it = analyze().find(i => i.fix && i.key === b.dataset.fix); if (it) afterFix(it.fix.f(), 0); };
+  $('#fixAll').onclick = () => {
+    const done = [], tried = new Set();
+    for (let n = 0; n < 12; n++) { const it = analyze().find(i => i.fix && !tried.has(i.key)); if (!it) break; tried.add(it.key); done.push(it.fix.f()); }
+    if (done.length) afterFix(done.join('; '), done.length);
+  };
+
+  const ed = $('#edit');
+  ed.addEventListener('input', e => {
+    const t = e.target, Ly = cur(), k = t.dataset.k; if (!Ly || !k) return;
+    if (t.type === 'range') { const mul = +t.dataset.mul || 1, v = +t.value / mul, o = document.getElementById('o-' + k); if (o) o.textContent = fmt(v, t.dataset.unit, mul); if (t.dataset.lazy) return; Ly[k] = v; }
+    else if (k === 'text') { Ly.text = t.value; const w = $('#e-words'); if (w) w.innerHTML = chips(Ly); }
+    else if (k === 'color' || k === 'fill') Ly[k] = t.value;
+    else if (k === 'wcolor' && wsel) (Ly.words[wsel.i] = Ly.words[wsel.i] || {}).color = t.value;
+    else return;
+    queue(); later();
+  });
+  ed.addEventListener('change', e => {
+    const t = e.target, Ly = cur(), k = t.dataset.k; if (!Ly || !k) return;
+    if (k === 'wfont' || k === 'whi' || k === 'wcolor') track('word');
+    if (t.dataset.lazy) Ly[k] = +t.value / (+t.dataset.mul || 1);
+    else if (t.type === 'checkbox' && ['bg', 'holes', 'adapt'].includes(k)) Ly[k] = t.checked;
+    else if (k === 'font') { Ly.font = t.value; loadFont(t.value); }
+    else if (k === 'style') Ly.style = t.value;
+    else if (k === 'wfont' && wsel) { const o = (Ly.words[wsel.i] = Ly.words[wsel.i] || {}); if (t.value) { o.font = t.value; loadFont(t.value); } else delete o.font; }
+    else if (k === 'whi' && wsel) (Ly.words[wsel.i] = Ly.words[wsel.i] || {}).hi = t.checked;
+    if (['font', 'style', 'wfont', 'whi', 'wcolor', 'bg', 'holes', 'adapt', 'tol', 'lift'].includes(k)) renderEdit(t.id);
+    commit();
+  });
+  ed.addEventListener('click', e => {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    const act = b.dataset.act;
+    if (act === 'pickl') { select(+b.dataset.id); return; }
+    const Ly = cur(); if (!Ly) return;
+    const v = b.dataset.v;
+    if (act === 'step') { const inp = document.getElementById(b.dataset.for); if (!inp) return; inp.value = clamp(+inp.value + (+b.dataset.d) * (+inp.dataset.big || +inp.step), +inp.min, +inp.max); inp.dispatchEvent(new Event('input', { bubbles: true })); inp.dispatchEvent(new Event('change', { bubbles: true })); return; }
+    if (act === 'word') { const i = +b.dataset.i; wsel = wsel && wsel.id === Ly.id && wsel.i === i ? null : { id: Ly.id, i }; renderEdit(); const n = $('#e-words [data-i="' + i + '"]'); if (n) n.focus(); return; }
+    if (act === 'done') { select(null); showTab('layers'); return; }
+    if (act === 'ai') { aiRun(Ly); return; }
+    if (act === 'aistop') { if (aiCtl) aiCtl.abort(); return; }
+    if (act === 'swatch') { const k = b.dataset.k; if (k === 'wcolor') { if (!wsel) return; track('word'); (Ly.words[wsel.i] = Ly.words[wsel.i] || {}).color = v; renderEdit(); } else { Ly[k] = v; const inp = $('#e-' + k); if (inp) inp.value = v; } commit(); return; }
+    if (act === 'type') { Ly.type = v; renderEdit(); }
+    else if (act === 'edge') { Ly.edge = v; for (const x of $$('#edit [data-act=edge]')) x.setAttribute('aria-checked', String(x.dataset.v === v)); }
+    else if (act === 'tshape') { Ly.shape = v; if (v !== 'line') track('shape'); renderEdit(); }
+    else if (act === 'sshape') { Ly.shape = v; if (v === 'banner' && Ly.h > Ly.w * 0.5) Ly.h = r2(Ly.w * 0.22); renderEdit(); }
+    else if (act === 'blend') { Ly.blend = v; for (const x of $$('#edit [data-act=blend]')) x.setAttribute('aria-checked', String(x.dataset.v === v)); }
+    else if (act === 'fit') { const p = getProc(Ly); if (!p) return; Ly.w = r1(clamp(Math.floor(p.proc.width / 150 * 10) / 10, 1, maxW(Ly))); renderEdit(); toast('Shrunk to ' + Ly.w + ' in, the widest it stays sharp.', true); }
+    else if (act === 'square') { Ly.h = Ly.w; renderEdit(); }
+    else if (act === 'cx') { Ly.x = 6; }
+    else if (act === 'wreset' && wsel) { delete Ly.words[wsel.i]; renderEdit(); }
+    else return;
+    commit();
+  });
+
+  const toArea = e => { const r = cv.getBoundingClientRect(), A = AREAS[place]; return { x: (e.clientX - r.left) / r.width * view.w + view.x0 - A.x, y: (e.clientY - r.top) / r.height * view.h + view.y0 - A.y }; };
+  const hit = p => {
+    const st = stack();
+    for (let i = st.length - 1; i >= 0; i--) {
+      const Ly = st[i]; if (Ly.hide) continue;
+      const b = layerBox(Ly); if (!b) continue;
+      const m = Ly.kind === 'text' ? 0.15 : 0;
+      if (p.x < b.x - m || p.x > b.x + b.w + m || p.y < b.y - m || p.y > b.y + b.h + m) continue;
+      if (Ly.kind === 'shape' && ['ring', 'circle', 'rays'].includes(Ly.shape)) {
+        const d = Math.hypot((p.x - Ly.x) / (Ly.w / 2), (p.y - Ly.y) / (Ly.h / 2));
+        if (d > 1.04 || (Ly.shape === 'ring' && d < 1 - 2 * Ly.thick / Math.min(Ly.w, Ly.h) - 0.06)) continue;
+      }
+      return Ly.id;
+    }
+    return null;
+  };
+  cv.addEventListener('pointerdown', e => {
+    const r = cv.getBoundingClientRect(), cx = e.clientX - r.left, cy = e.clientY - r.top, Ly0 = cur();
+    frozen = Object.assign({}, view);
+    if (Ly0 && handle && Math.hypot(cx - handle.x, cy - handle.y) <= 24) {
+      const b = layerBox(Ly0), p = toArea(e), ccx = b.x + b.w / 2, ccy = b.y + b.h / 2;
+      rs = { Ly: Ly0, cx: ccx, cy: ccy, d0: Math.max(0.05, Math.hypot(p.x - ccx, p.y - ccy)), w: Ly0.w, h: Ly0.h, size: Ly0.size, rad: Ly0.rad, wave: Ly0.wave, thick: Ly0.thick, moved: false };
+      cv.setPointerCapture(e.pointerId); return;
+    }
+    const id = hit(toArea(e));
+    if (id !== sel) select(id);
+    if (id == null) { frozen = null; queue(); return; }
+    const Ly = cur(); drag = { Ly, p: toArea(e), x: Ly.x, y: Ly.y, moved: false };
+    cv.setPointerCapture(e.pointerId); cv.classList.add('drag');
+  });
+  cv.addEventListener('pointermove', e => {
+    const p = toArea(e);
+    if (rs) {
+      const L = rs.Ly, k = clamp(Math.hypot(p.x - rs.cx, p.y - rs.cy) / rs.d0, 0.05, 20);
+      if (L.kind === 'image') L.w = r2(clamp(rs.w * k, 0.3, maxW(L)));
+      else if (L.kind === 'shape') { L.w = r2(clamp(rs.w * k, 0.2, 14)); L.h = r2(clamp(rs.h * k, 0.2, 18)); L.thick = r2(clamp(rs.thick * k, 0.03, 4)); }
+      else { L.size = r2(clamp(rs.size * k, 0.15, 6)); L.rad = r2(clamp(rs.rad * k, 0.3, 14)); L.wave = r2(clamp(rs.wave * k, 0.05, 4)); }
+      rs.moved = true; queue(); return;
+    }
+    if (!drag) return;
+    const dx = p.x - drag.p.x, dy = p.y - drag.p.y, Ly = drag.Ly;
+    if (Math.abs(dx) + Math.abs(dy) > 0.05) drag.moved = true;
+    let nx = clamp(drag.x + dx, -3, 15), ny = clamp(drag.y + dy, -3, 19);
+    if (Ly.kind === 'text') { Ly.x = nx; Ly.y = ny; const T = tLayout(meas, Ly, 60); if (T) { const A = anchorOf(Ly, T, 60); nx = A.ax; ny = A.ay; } }
+    snapLine = Math.abs(nx - 6) < 0.2; if (snapLine) nx = 6;
+    Ly.x = r2(nx); Ly.y = r2(ny); queue();
+  });
+  const end = () => {
+    const now = performance.now();
+    if (rs) { const m = rs.moved; rs = null; frozen = null; if (m) { commit(); if (tab === 'edit') renderEdit(); } queue(); return; }
+    frozen = null; snapLine = false;
+    if (!drag) { queue(); return; }
+    const m = drag.moved, id = drag.Ly.id; drag = null; cv.classList.remove('drag');
+    if (m) { commit(); if (tab === 'edit') renderEdit(); }
+    else { if (lastTap.id === id && now - lastTap.t < 380) openEditor(); lastTap = { id, t: now }; }
+    queue();
+  };
+  cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+
+  $('#savePf').onclick = async () => {
+    const b = contentBox(stack()); if (!b) return;
+    const btn = $('#savePf'); pfBusy = btn.disabled = true; $('#pfOut').textContent = 'Building the ' + place + ' print file…';
+    await new Promise(r => setTimeout(r, 40));
+    try {
+      let d = S.dpi; while (b.w * b.h * d * d > 16e6 && d > 75) d -= 25;
+      const c = renderDesign(d, b, stack(), { wear: true, dots: S.dots }), blob = await new Promise(r => c.toBlob(r, 'image/png'));
+      if (!blob) throw new Error('no blob');
+      await offer(blob, 'print-' + place + '-' + d + 'dpi.png', 'Transparent PNG for the ' + place + ', ' + c.width + ' × ' + c.height + ' px: ' + r1(b.w) + ' × ' + r1(b.h) + ' in at ' + d + ' DPI' + (d < S.dpi ? ' (lowered to fit this device)' : '') + (S.dots ? ', see-through areas as dots' : '') + '.');
+    } catch (e) { $('#pfOut').textContent = 'This browser couldn’t build the file.'; }
+    pfBusy = false; btn.disabled = !$('#own').checked;
+  };
+  $('#saveMk').onclick = async () => {
+    const c = mk(1600, 1600 * VIEW.h / VIEW.w); scene(c, { bg: getComputedStyle($('#stage')).backgroundColor, clean: true });
+    const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+    if (blob) await offer(blob, 'shirt-mockup-' + place + '.png', 'Mockup image of the ' + place + ', ' + c.width + ' × ' + c.height + ' px.');
+  };
+  const ro = new ResizeObserver(() => { sizeCanvas(); queue(); }); ro.observe($('#stage'));
+  window.addEventListener('resize', () => { sizeCanvas(); queue(); });
+}
+
+function start(data) {
+  const saved = data && data.S && typeof data.S === 'object' && data.S.layers ? data.S : null;
+  zoom = ZOOMS.some(z => z[0] === ui.zoom) ? ui.zoom : 'auto';
+  const t0 = TABS.includes(ui.tab) ? ui.tab : 'layers';
+  bind();
+  if (saved) {
+    S = Object.assign(defaults(), saved);
+    for (const p of ['front', 'back']) S.layers[p] = (S.layers[p] || []).filter(l => l.kind !== 'image' || getImg(l.imgId));
+  } else loadDemo('badge');
+  hist = []; hi = -1; commit(); syncUI(); sizeCanvas(); showTab(t0);
+  runSplash(!!saved).then(() => { if (!tourDone && !saved) startTour(); });
+  if (document.fonts) Promise.all(FONTS.map(f => document.fonts.load(fcss(f, 40)).catch(() => {}))).then(() => { if (imgs.has('sample:badge')) { imgs.delete('sample:badge'); pc.clear(); ec.clear(); ecPx = 0; } queue(); if (tab === 'layers') renderList(); if (tab === 'edit') renderEdit(); });
+  const C = window.claude;
+  if (C && C.use) {
+    C.use('downloads').then(x => { dl = x || null; $('#savePf').textContent = dl ? 'Save print file' : 'Make print file'; $('#saveMk').textContent = dl ? 'Save mockup' : 'Make mockup image'; renderShop(); }).catch(() => {});
+    C.use('sample').then(async s => { if (!s) return; const lim = await s.limits().catch(() => null); if (lim && lim.images) { ai = s; if (tab === 'edit') renderEdit(); } }).catch(() => {});
+  }
+}
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => ({ S }));
+if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+}
+</script>
+</body>
+</html>
