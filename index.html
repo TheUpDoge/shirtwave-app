@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shirtwave</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Any picture. A shirt that looks right. Shirtwave test build 1.">
+<meta name="description" content="Any picture. A shirt that looks right. Shirtwave test build 2.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Shirtwave">
-<meta property="og:description" content="Any picture. A shirt that looks right. Help test build 1.">
+<meta property="og:description" content="Any picture. A shirt that looks right. Help test build 2.">
 <meta property="og:image" content="https://theupdoge.github.io/shirtwave-app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -124,6 +124,8 @@ kbd{font:600 13px/1 ui-monospace,Menlo,Consolas,monospace;padding:3px 6px;border
 </style>
 <claude-header class="top">
   <h1 class="brand"><svg class="b-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><use href="#lg-mark"/></svg><svg class="b-word" viewBox="0 0 486.7 178.9" aria-hidden="true" focusable="false"><use href="#lg-word"/></svg><span class="sr">Shirtwave</span></h1>
+  <span id="saveState" role="status">Local draft</span>
+  <button type="button" class="hbtn" id="projects"><svg class="i" viewBox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></svg><span>Projects</span></button>
   <button type="button" class="hbtn" id="fbBtn" aria-label="Feedback: things to try and send your notes"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span>Feedback</span></button>
   <button type="button" class="ib" id="helpBtn" aria-label="Help and guide"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.4 9.3a2.7 2.7 0 0 1 5.2 1c0 1.9-2.6 2.3-2.6 4"/><path d="M12 17.6h.01"/></svg></button>
 </claude-header>
@@ -230,6 +232,7 @@ details.more[open]{padding-bottom:12px}
 .lname small{display:block;font-weight:400;color:var(--mute);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 <div class="pane" id="pane-layers" role="tabpanel" aria-labelledby="tab-layers">
+  <h2>Add a layer</h2>
   <div class="addg">
     <button class="big pri" id="pick" type="button"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-8 8"/></svg>Picture</button>
     <button class="big" id="addText" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M5 6V4h14v2"/><path d="M12 4v16"/><path d="M9 20h6"/></svg>Text</button>
@@ -237,14 +240,17 @@ details.more[open]{padding-bottom:12px}
   </div>
   <input type="file" id="file" accept="image/*" class="sr" tabindex="-1" aria-hidden="true">
   <div class="row" id="shapes" hidden></div>
-  <div class="row"><span class="lbl">Samples, made up for this demo:</span><button class="btn" type="button" data-sample="sunset">Sunset</button><button class="btn" type="button" data-sample="badge">Badge</button></div>
+  <div id="quick" role="group" aria-label="Shirt color"><strong>Shirt color</strong></div>
   <div class="lhead"><h2 id="lhead">Layers</h2><button class="btn danger" id="clearAll" type="button">Clear all</button></div>
   <p class="small" id="layNote"></p>
   <ul class="list" id="list"></ul>
+  <button class="btn" id="copySide" type="button">Copy to back</button>
   <button class="btn danger" id="clearBoth" type="button" hidden>Clear both sides</button>
   <p class="small">Tap a layer on the shirt to select it, drag to move it, drag the round handle to resize, double-tap to edit.</p>
   <details class="more"><summary>Fit the design to a spot</summary><p class="small">Moves and scales every layer on this side together. The print area itself stays put: the printer sets it for each spot on the shirt.</p><div class="row" id="fits"></div></details>
-  <details class="more"><summary>Start over from a template</summary><p class="small">Replaces this side’s layers. Undo brings them back.</p><div class="row"><button class="btn" type="button" data-demo="badge">Retro badge</button><button class="btn" type="button" data-demo="meme">Meme</button></div></details>
+  <h2>Templates</h2><div id="presets"><button type="button" data-demo="coast"><canvas width="270" height="200"></canvas>Gulf Coast</button><button type="button" data-demo="night"><canvas width="270" height="200"></canvas>Afterglow</button><button type="button" data-demo="badge"><canvas width="270" height="200"></canvas>Retro badge</button><button type="button" data-demo="meme"><canvas width="270" height="200"></canvas>Meme</button></div>
+  <p class="small">Templates replace this side. Undo restores your layers.</p>
+  <div class="row"><span class="lbl">Sample art</span><button class="btn" type="button" data-sample="sunset">Sunset</button><button class="btn" type="button" data-sample="badge">Badge</button></div>
 </div>
 
 <style>
@@ -350,6 +356,8 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:var(--in
       <section class="hs" id="h-shirt" data-t="The shirt">
         <h3>The shirt preview</h3>
         <ul>
+          <li><b>Projects</b> keeps a local draft and named copies of both sides, including uploads. Wait for the save to finish before leaving. Clearing browser data removes them. Open a copy to edit it, then save a new copy to keep that version.</li>
+          <li><b>Copy design</b> duplicates all layers onto the other side. Edit either side independently.</li>
           <li><b>Select and move:</b> tap a layer on the shirt, then drag it. It snaps to the center line when it gets close.</li>
           <li><b>Resize:</b> drag the round handle at the selected layer’s corner.</li>
           <li><b>Edit:</b> double-tap a layer, or use the bar under the shirt: Edit, Duplicate, Delete and Deselect. The bar also shows the layer’s size and sharpness.</li>
@@ -471,7 +479,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:var(--in
       <section class="hs" id="h-about" data-t="About">
         <h3>About</h3>
         <p><b>Shirtwave</b> prototype: any picture, a shirt that looks right. Built with Claude.</p>
-        <p class="small">Test build 1, December 13, 2026. Testing? The Feedback button at the top has things to try and sends your notes.</p>
+        <p class="small">Test build 2, December 20, 2026. Testing? The Feedback button at the top has things to try and sends your notes.</p>
         <p class="small">Your pictures stay on this page.<span class="claude-only"> They’re only sent to Claude if you tap “Check for glitches”.</span> Fonts are free under the SIL Open Font License, and the sample pictures are drawn in code.</p>
         <div class="row"><button class="btn pri" id="replayTour" type="button">Replay the tour</button></div>
       </section>
@@ -488,7 +496,7 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:var(--in
     <div class="sh-wrap">
       <div>
         <p style="margin:0 0 6px">Thanks for testing! Try the list below (about 10 minutes), then send your notes to <span class="fbHost"></span>. The ticks fill in as you go.</p>
-        <p class="small" style="margin:0">Heads-up: nothing gets ordered or charged, and designs aren’t kept when you close the app yet. Your pictures stay on your device<span class="claude-only"> unless you tap “Check for glitches”, which sends that picture to Claude</span>. <span id="fbBuild"></span></p>
+        <p class="small" style="margin:0">Heads-up: nothing gets ordered or charged, and drafts save only in this browser when storage is available. Your pictures stay on your device<span class="claude-only"> unless you tap “Check for glitches”, which sends that picture to Claude</span>. <span id="fbBuild"></span></p>
       </div>
 
       <section class="hs" aria-labelledby="fbTryT">
@@ -523,6 +531,64 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none;color:var(--in
 </div>
 <div id="tour" class="tour" hidden><div class="t-spot" id="tSpot"></div><div class="t-card" id="tCard" role="dialog" aria-modal="true" aria-labelledby="tTitle" aria-describedby="tText"><div class="t-logo" id="tLogo"><svg viewBox="0 0 512 512" width="64" height="64" aria-hidden="true" focusable="false"><use href="#lg-mark"/></svg></div><span class="t-step" id="tStep"></span><h2 id="tTitle"></h2><p id="tText"></p><div class="t-row"><button class="btn" id="tSkip" type="button">Skip tour</button><span class="grow"></span><button class="btn" id="tBack" type="button">Back</button><button class="btn pri" id="tNext" type="button">Next</button></div></div></div>
 
+<style>
+:root{--acc:light-dark(#623bd8,#7951ed);--ink:light-dark(#201e31,#f8f7ff);--panel:light-dark(#f5f5fa,#242333);--bg:light-dark(#fff,#191824);--line:light-dark(#dedeea,#413e56);--mute:light-dark(#66647b,#bfbed1);--stage:light-dark(#efeff7,#302d42);--violet:light-dark(#6039ce,#c3adff)}
+body{font-size:15px}
+.top{padding:10px 2%;gap:10px}
+#fbBtn,.top .ib{background:transparent;color:var(--mute);border:0}
+#projects{background:var(--panel);color:var(--ink)}
+#saveState{font-size:13px;color:var(--mute);margin-right:10px}
+#saveState.error{color:var(--bad)}
+.stage{background-image:radial-gradient(light-dark(#d0cfdf,#474459) .9px,transparent 1px);background-size:18px 18px}
+#cv{filter:drop-shadow(0 14px 12px #19173821)}
+#bars{gap:10px}
+.tb{background:var(--bg);border-radius:16px;box-shadow:0 4px 20px #22194712;padding:5px;width:fit-content;margin:auto;gap:4px}
+.tb .ib,.tb .zb,.tb .seg,.li .ib{border:0;background:transparent}
+.tb .seg{background:var(--panel);border-radius:11px}
+.tb .seg button{border-radius:10px}
+.tb button[aria-checked=true]{background:var(--ink);color:var(--bg)}
+.chip{border:0;font-size:13px;padding:4px 9px}
+.selbar{background:var(--bg);border-radius:12px;padding:3px 6px}
+.tabs{gap:0}
+.tabs button{font-size:15px;min-height:58px;padding:0 6px}
+.tabs button[aria-selected=true]{color:var(--violet)}
+.pane{gap:14px;padding-top:20px}
+.pane h2,#projectsBox h2{font:700 18px/1.25 "Instrument Sans",system-ui,sans-serif;letter-spacing:-.5px}
+.big{min-height:75px;background:var(--panel);border:1px solid transparent;gap:4px}
+.big:not(.pri) svg{color:var(--violet)}
+.li{background:var(--bg);border:1px solid var(--line);gap:2px;padding:7px}
+.li .ib{color:var(--mute)}
+.li .ib svg{width:19px}
+.lname{margin-left:5px}
+.list{gap:7px}
+#clearAll{border:0;font-size:14px;padding:0 4px;min-height:38px}
+#layNote{margin:-12px 0 0;font-size:13px}
+#quick{display:flex;align-items:center;flex-wrap:wrap;gap:2px}
+#quick strong{margin-right:auto;font-size:14px}
+#quick button{padding:0;width:37px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+#quick i{display:block;width:26px;height:26px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}
+#quick button[aria-pressed=true] i{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--violet)}
+#presets{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#presets button{padding:0;border:0;background:none;cursor:pointer;font-size:13px;font-weight:600}
+#presets canvas{width:100%;aspect-ratio:1.35;border-radius:10px;display:block;margin-bottom:5px}
+#projectsBox{color:var(--ink);background:var(--bg);width:min(94vw,480px);border:0;padding:22px;border-radius:18px}
+#projectsBox::backdrop{background:#13102780}
+#projectsBox .row{margin:14px 0}
+#projectsBox input{flex:1}
+#savedList>div{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+#savedList b{flex:1;overflow-wrap:anywhere}
+@media(hover:hover){button:enabled:hover{box-shadow:inset 0 0 0 2px var(--violet)}}
+@media(min-width:900px){.app{grid-template-columns:1fr clamp(400px,36vw,540px)}.ctl{padding:0 26px 50px}.stage{padding:24px}.b-word{height:40px}}
+@media(max-width:899px){.top{padding:4px 10px;gap:4px}#saveState,#fbBtn span{display:none}#fbBtn{padding:0 9px}.stage{padding:6px 8px;gap:0}.ctl{padding:0 14px 52px}.tabs button{min-height:45px}.pane{padding-top:12px;gap:10px}.big{min-height:58px;gap:1px}#bars{gap:3px}.tb{padding:2px;gap:0}.tb .seg button{min-width:54px}.chip{font-size:12px;padding:3px 6px}.chips{gap:4px}.rowb{min-height:37px}#quick strong{font-size:13px}#quick button{width:33px}#quick i{width:23px;height:23px}#layNote{margin-top:-7px}}
+@media(max-width:375px){.b-word,#projects svg{display:none}#quick button{width:30px}.li{grid-template-columns:40px minmax(0,1fr) repeat(3,39px)}.chip{font-size:11px}.tb .zb{padding:0 6px}}
+@media(max-height:570px) and (max-width:899px){body{overflow:auto}.ctl{flex:none;overflow:visible}.app{flex:none}}
+</style>
+<dialog id="projectsBox" aria-labelledby="projectHeading">
+<div class="lhead"><h2 id="projectHeading">My projects</h2><form method="dialog"><button class="ib" aria-label="Close projects">✕</button></form></div>
+<p class="small">Your latest draft autosaves in this browser. Save a copy to keep a version of both sides, including pictures. Clearing site data erases these files.</p>
+<form class="row" id="copyForm"><input type="text" id="projectTitle" placeholder="Project name" aria-label="Project name" required maxlength="54"><button class="btn pri" id="saveCopy">Save copy</button></form>
+<p id="projectStatus" class="small" role="status"></p>
+<div id="savedList"></div><button id="newDesign" type="button" class="btn">Start blank shirt</button></dialog>
 <script>
 {
 if (window.claude) document.documentElement.classList.add('has-claude');
@@ -578,7 +644,7 @@ const ICON = {
 const fcss = (f, px) => (f === 'Oswald' ? '700 ' : '400 ') + px + 'px "' + f + '", Impact, "Arial Black", sans-serif';
 const lineF = f => f === 'Monoton' || f === 'Press Start 2P' ? 1.3 : f === 'Pacifico' ? 1.4 : 1.08;
 
-const defaults = () => ({ layers: { front: [], back: [] }, shirt: 'black', guide: true, wear: 0, dots: true, dpi: 300, nextId: 1 });
+const defaults = () => ({ layers: { front: [], back: [] }, shirt: 'black', guide: false, wear: 0, dots: true, dpi: 300, nextId: 1 });
 let S = defaults();
 const imgs = new Map(), pc = new Map(), ec = new Map();
 let ecPx = 0, place = 'front', upSeq = 0, sel = null, drag = null, rs = null, wsel = null, tab = 'layers', raf = 0, lt = 0, tt = 0;
@@ -594,6 +660,60 @@ let ui = {}; try { ui = JSON.parse(localStorage.getItem(LSK) || '{}') || {}; } c
 const saveUI = () => { try { localStorage.setItem(LSK, JSON.stringify({ zoom, tab, shop, size: shopSize, url: shopUrl, tour: tourDone, act })); } catch (e) {} };
 
 /* ---------- sample pictures, drawn in code ---------- */
+// Transparent screen-print illustration. Work in a 1000-unit coordinate space.
+function coastArt(night) {
+  const c = mk(2400, 1920), g = c.getContext('2d'), random = rng(21);
+  g.scale(2.4, 2.4);
+  const ink = '#171329', colors = night
+    ? ['#99fbff','#5bbcff','#9471ff','#bf51fa','#ff53b2','#ff8bd6']
+    : ['#ffe593','#ffbf57','#ff9149','#ff6255','#ff4377','#fa3c99'];
+  g.save();
+  g.beginPath(); g.arc(500,424,372,0,Math.PI*2); g.clip();
+  colors.forEach((col,i) => {
+    g.fillStyle = col;
+    g.fillRect(120,52+i*78,760,76-i*1.8);
+  });
+  // Reflected light on the water
+  for(let y=520; y<800; y+=16) {
+    g.fillStyle = night ? '#ae74ff' : '#38d6da';
+    g.fillRect(120,y,760,12);
+    for(let i=0;i<9;i++) {
+      g.fillStyle = i<4 ? colors[1] : ink;
+      g.fillRect(475+(random()-.5)*(i<4?170:740), y+random()*6, 12+random()*72,5);
+    }
+  }
+  g.restore();
+  const fill = (d,col=ink) => { g.fillStyle=col; g.fill(new Path2D(d)); };
+  fill('M86 601 Q240 509 407 556 Q180 561 97 631Z');
+  fill('M543 551 Q760 469 949 562 Q700 518 543 551Z');
+  function palm(x,y,k,flip) {
+    g.save(); g.translate(x,y); g.scale(k*flip,k);
+    fill('M-24 12 Q55 -237 128 -379 L145 -375 Q59 -185 24 9Z');
+    g.translate(136,-373);
+    for(const angle of [-3.5,-2.92,-2.42,-1.8,-.98,-.36,.15,.72,1.23,2.25]) {
+      g.save(); g.rotate(angle); const scale=.69+random()*.48; g.scale(scale,scale);
+      fill('M-6 4 Q99 -96 231 44 Q174 8 140 10 L121 -11 L127 11 L87 7 L75 -13 L77 9 L45 10 L36 -5 L36 12Z');
+      g.restore();
+    }
+    g.restore();
+  }
+  palm(118,600,1.13,1); palm(863,553,.75,-1); palm(919,563,.49,-1);
+  for(const [x,y,s] of [[504,228,1],[574,177,.62],[614,251,.5]]) {
+    g.save(); g.translate(x,y); g.scale(s,s);
+    fill('M-61 -21 Q-24 -25 0 -3 Q24 -30 61 -27 Q23 -15 0 16 Q-25 -10 -61 -21'); g.restore();
+  }
+  for(const [x,y,s] of [[125,123,35],[880,180,45],[825,94,18],[68,438,24],[944,296,16]]) {
+    g.save(); g.translate(x,y); g.scale(s,s);
+    fill('M0 -1 Q.1 -.1 .8 0 Q.1 .1 0 1 Q-.1 .1 -.8 0 Q-.1 -.1 0 -1','#fff4cf'); g.restore();
+  }
+  // A narrow keyline keeps dark palm tips visible against black cotton.
+  const outline=mk(c.width,c.height), og=outline.getContext('2d');
+  for(let i=0;i<12;i++) og.drawImage(c,Math.cos(i*Math.PI/6)*8,Math.sin(i*Math.PI/6)*8);
+  og.globalCompositeOperation='source-in';
+  og.fillStyle=night?'#a5eaff':'#ffe5af'; og.fillRect(0,0,c.width,c.height);
+  og.globalCompositeOperation='source-over'; og.drawImage(c,0,0);
+  return outline;
+}
 function makeSunset() {
   const W = 1500, H = 1100, c = mk(W, H), g = c.getContext('2d'), hz = H * 0.6;
   let gr = g.createLinearGradient(0, 0, 0, hz);
@@ -718,6 +838,9 @@ function measureDark(c) {
 }
 function getImg(id) {
   let im = imgs.get(id);
+  if (!im && (id==='sample:coast' || id==='sample:night')) {
+    const c=coastArt(id==='sample:night'); im={c,det:detect(c)}; imgs.set(id,im);
+  }
   if (!im && (id === 'sample:sunset' || id === 'sample:badge')) { const c = id === 'sample:badge' ? makeBadge() : makeSunset(); im = { c, det: detect(c) }; imgs.set(id, im); }
   return im || null;
 }
@@ -725,7 +848,9 @@ function putUpload(img) {
   const w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, 2400 / Math.max(w, h)), c = mk(w * k, h * k), g = rd(c);
   g.imageSmoothingQuality = 'high'; g.drawImage(img, 0, 0, c.width, c.height);
   const id = 'u' + (++upSeq); imgs.set(id, { c, det: detect(c) });
-  const used = new Set(); for (const p of ['front', 'back']) for (const l of S.layers[p]) if (l.imgId) used.add(l.imgId);
+  const used = new Set();
+  for(const snap of hist) for(const layers of Object.values(JSON.parse(snap).layers))
+    for(const l of layers) if(l.imgId) used.add(l.imgId); for (const p of ['front', 'back']) for (const l of S.layers[p]) if (l.imgId) used.add(l.imgId);
   const ups = [...imgs.keys()].filter(x => x[0] === 'u');
   while (ups.length > 10) { const x = ups.shift(); if (!used.has(x) && x !== id) imgs.delete(x); }
   return id;
@@ -1082,7 +1207,7 @@ function stepView(tv) {
 function sizeCanvas() {
   const st = $('#stage'), cs = getComputedStyle(st), wide = window.innerWidth >= 900;
   const aw = st.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-  const ah = wide ? st.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - $('#bars').offsetHeight - 12 : clamp(window.innerHeight * 0.4, 170, 460);
+  const ah = wide ? st.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - $('#bars').offsetHeight - 12 : clamp(window.innerHeight * 0.36, 154, 460);
   const w = Math.max(140, Math.floor(Math.min(aw, ah * ASP))), h = Math.floor(w / ASP);
   if (cv.style.width !== w + 'px' || cv.style.height !== h + 'px') { cv.style.width = w + 'px'; cv.style.height = h + 'px'; }
 }
@@ -1100,7 +1225,14 @@ const mkText = (text, over) => Object.assign({ id: S.nextId++, kind: 'text', tex
 const mkShape = (shape, over) => Object.assign({ id: S.nextId++, kind: 'shape', shape, x: 6, y: 6, w: shape === 'banner' ? 8 : 4, h: shape === 'banner' ? 1.6 : 4, fill: '#ff4a1c', thick: 0.3, op: 1, blend: 'normal', hide: false }, over || {});
 function loadDemo(name) {
   const st = []; S.layers[place] = st; sel = null; wsel = null;
-  if (name === 'badge') {
+  if (name === 'coast' || name === 'night') {
+    const night=name==='night';
+    const palms=mkImage('sample:'+name,'Sunset palms',{type:'logo',bg:false,adapt:false,edge:'hard'});
+    palms.w=11.4; palms.y=6;
+    st.push(palms,
+      mkText(night?'Afterglow':'GULF COAST',{y:11.4,size:night?1.85:1.65,font:night?'Pacifico':'Anton',style:'plain',color:isDark()?'#fff4d3':'#171329'}),
+      mkText(night?'MIDNIGHT RADIO':'T E X A S',{y:13.2,size:.88,font:'Oswald',style:'plain',color:night?'#e365ed':'#ff8357'}));
+  } else if (name === 'badge') {
     st.push(mkShape('rays', { x: 6, y: 6.2, w: 11, h: 11, op: 0.45 }));
     const im = mkImage('sample:sunset', 'Sunset sample', { edge: 'circle' }); im.w = 8.73; im.x = 6; im.y = 6.2; st.push(im);
     st.push(mkShape('ring', { x: 6, y: 6.2, w: 7, h: 7, fill: '#ffffff', thick: 0.3 }));
@@ -1126,18 +1258,19 @@ function draw() {
   if (moving) queue();
 }
 function commit() {
+  clearTimeout(lt);
   const snap = JSON.stringify(S);
-  if (hist[hi] !== snap) { hist.splice(hi + 1); hist.push(snap); if (hist.length > 100) hist.shift(); hi = hist.length - 1; }
+  if (hist[hi] !== snap) { hist.splice(hi + 1); hist.push(snap); if (hist.length > 100) hist.shift(); hi = hist.length - 1; if(hi>0) autoSave(); }
   $('#undo').disabled = hi <= 0; $('#redo').disabled = hi >= hist.length - 1;
   if (tab === 'layers') renderList();
   queue();
 }
 const later = () => { clearTimeout(lt); lt = setTimeout(commit, 700); };
 function restore(i) {
-  hi = i; S = JSON.parse(hist[i]); wsel = null; if (!cur()) sel = null;
+  hi = i; S = JSON.parse(hist[i]); autoSave(); wsel = null; if (!cur()) sel = null;
   $('#undo').disabled = hi <= 0; $('#redo').disabled = hi >= hist.length - 1; renderAll();
 }
-const undo = () => { if (hi > 0) restore(hi - 1); };
+const undo = () => { if(hist[hi]!==JSON.stringify(S)) commit(); if (hi > 0) restore(hi - 1); };
 const redo = () => { if (hi < hist.length - 1) restore(hi + 1); };
 function toast(m, canUndo) {
   const t = $('#toast'); $('#tMsg').textContent = m; $('#tAct').hidden = !canUndo; t.classList.add('on');
@@ -1175,6 +1308,7 @@ function syncStatus() {
 }
 function syncUI() {
   for (const b of $$('[data-place]')) b.setAttribute('aria-checked', String(b.dataset.place === place));
+  for(const b of $$('#quick button')) b.setAttribute('aria-pressed', String(b.dataset.color===S.shirt));
   for (const b of $$('#sw button')) b.setAttribute('aria-checked', String(b.dataset.shirt === S.shirt));
   $('#guide').checked = S.guide; $('#dots').checked = S.dots;
   $('#wear').value = S.wear; $('#wearV').textContent = S.wear + '%';
@@ -1190,6 +1324,8 @@ function renderList() {
   const st = stack(), box = $('#list'), other = place === 'front' ? 'back' : 'front';
   $('#lhead').textContent = 'Layers' + (st.length ? ' (' + st.length + ')' : '');
   $('#clearAll').disabled = !st.length;
+  $('#copySide').textContent='Copy design to '+other;
+  $('#copySide').hidden=!st.length;
   $('#clearBoth').hidden = !(st.length && S.layers[other].length);
   $('#layNote').textContent = st.length ? 'The ' + place + ' of the shirt. Higher in the list prints on top.' : 'Nothing on the ' + place + ' yet. Add a picture, text or a shape.';
   box.innerHTML = st.map((Ly, i) => ({ Ly, i })).reverse().map(({ Ly, i }) => '<li class="li' + (Ly.id === sel ? ' on' : '') + (Ly.hide ? ' off' : '') + '" data-id="' + Ly.id + '"><canvas class="th" width="88" height="88"></canvas>' +
@@ -1275,7 +1411,7 @@ function drawEditThumbs(Ly) {
   }
 }
 /* ---------- tester kit: things to try, notes, send ---------- */
-const BUILD = 'Test build 1, Dec 13, 2026', TEST_HOST = 'Mitchel', FBK = 'shirtwave-feedback';
+const BUILD = 'Test build 2, Dec 20, 2026', TEST_HOST = 'Mitchel', FBK = 'shirtwave-feedback';
 const TASKS = [
   { k: ['tour'], s: 'tour', t: 'Take the quick tour', h: 'It starts on its own the first time. Help can replay it.' },
   { k: ['upload'], s: 'own picture', t: 'Add one of your own pictures', h: 'A photo, meme, logo or AI picture: Layers, then Picture.' },
@@ -1697,6 +1833,7 @@ function syncPrint() {
   $('#savePkg').disabled = pkgBusy || !own || !any; $('#pkgHint').hidden = own || !any;
 }
 function showTab(id) {
+  if (id!==tab) $('#ctl').scrollTop=0;
   tab = id; saveUI();
   for (const t of TABS) { const b = $('#tab-' + t); b.setAttribute('aria-selected', String(t === id)); b.tabIndex = t === id ? 0 : -1; $('#pane-' + t).hidden = t !== id; }
   if (id === 'layers') renderList();
@@ -1768,6 +1905,12 @@ function bind() {
   bindBrand();
   bindTester();
   $('#shapes').innerHTML = SHAPES.map(([v, n]) => '<button type="button" class="btn" data-shape="' + v + '">' + n + '</button>').join('');
+  for(const color of SHIRTS) {
+    const b=document.createElement('button');
+    b.dataset.color=color.id; b.title=color.name; b.setAttribute('aria-label',color.name);
+    b.innerHTML='<i style="background:'+color.hex+'"></i>';
+    b.onclick=()=>$('#sw [data-shirt="'+color.id+'"]').click(); $('#quick').append(b);
+  }
   $('#sw').innerHTML = SHIRTS.map(s => '<button type="button" role="radio" data-shirt="' + s.id + '"><i style="background:' + s.hex + '"></i>' + s.name + '</button>').join('');
   $('.tabs').addEventListener('click', e => { const b = e.target.closest('[role=tab]'); if (b) showTab(b.id.slice(4)); });
   $('.tabs').addEventListener('keydown', e => { if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return; e.stopPropagation(); const n = TABS[(TABS.indexOf(tab) + (e.key === 'ArrowRight' ? 1 : TABS.length - 1)) % TABS.length]; showTab(n); $('#tab-' + n).focus(); });
@@ -1775,7 +1918,7 @@ function bind() {
   $('#tAct').onclick = () => { undo(); $('#toast').classList.remove('on'); };
   $('#zoom').onclick = () => { const i = ZOOMS.findIndex(z => z[0] === zoom); zoom = ZOOMS[(i + 1) % ZOOMS.length][0]; saveUI(); toast('Zoom: ' + ZOOMS.find(z => z[0] === zoom)[2] + '.'); queue(); };
   document.addEventListener('keydown', e => {
-    if (splashOn) return;
+    if (splashOn || $('#projectsBox').open) return;
     if (tourI >= 0) { if (e.key === 'Escape') endTour(); else if (e.key === 'ArrowRight') tourGo(1); else if (e.key === 'ArrowLeft') tourGo(-1); return; }
     if (!$('#help').hidden) { if (e.key === 'Escape') closeHelp(); return; }
     if (!$('#fb').hidden) { if (e.key === 'Escape') closeFb(); return; }
@@ -1798,8 +1941,14 @@ function bind() {
   $('#shapeBtn').onclick = () => { const s = $('#shapes'), open = s.hidden; s.hidden = !open; $('#shapeBtn').setAttribute('aria-expanded', String(open)); };
   $('#shapes').onclick = e => { const b = e.target.closest('[data-shape]'); if (!b) return; $('#shapes').hidden = true; $('#shapeBtn').setAttribute('aria-expanded', 'false'); addLayer(mkShape(b.dataset.shape)); };
   for (const b of $$('[data-sample]')) b.onclick = () => addLayer(mkImage('sample:' + b.dataset.sample, b.dataset.sample === 'badge' ? 'Badge sample' : 'Sunset sample'));
-  for (const b of $$('[data-demo]')) b.onclick = () => { loadDemo(b.dataset.demo); commit(); queue(); toast('Started from the ' + (b.dataset.demo === 'badge' ? 'retro badge' : 'meme') + ' template.', true); };
+  for (const b of $$('[data-demo]')) b.onclick = () => { loadDemo(b.dataset.demo); commit(); queue(); toast('Started from the ' + b.textContent + ' template.', true); };
   $('#clearAll').onclick = () => clearSide(false);
+  $('#copySide').onclick=()=>{
+    const other=place==='front'?'back':'front';
+    if(S.layers[other].length && !confirm('Replace the design on the '+other+'?')) return;
+    S.layers[other]=JSON.parse(JSON.stringify(stack())).map(l=>({...l,id:S.nextId++}));
+    place=other; sel=wsel=null; commit();renderAll();toast('Copied to the '+other+'.',true);
+  };
   $('#clearBoth').onclick = () => clearSide(true);
   $('#fits').onclick = e => { const b = e.target.closest('[data-fit]'); if (b) fitTo(+b.dataset.fit); };
   $('#list').onclick = e => {
@@ -1969,18 +2118,166 @@ function bind() {
   window.addEventListener('resize', () => { sizeCanvas(); queue(); });
 }
 
-function start(data) {
+// Store the editable state and just the uploaded pictures it references together.
+let database, revision = 0, pendingSave = Promise.resolve();
+const encoded = new WeakMap();
+function saveStatus(label, failed=false) {
+  $('#saveState').textContent = label;
+  $('#saveState').classList.toggle('error',failed);
+  $('#projectStatus').textContent = label;
+  $('#projects span').textContent = failed ? 'Unsaved' : 'Projects';
+}
+function openDatabase() {
+  return new Promise((resolve,reject)=>{
+    const req = indexedDB.open('shirtwave-studio-v1',1);
+    req.onupgradeneeded = () => req.result.createObjectStore('projects');
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = req.onblocked = reject;
+  });
+}
+function projectRequest(mode,action) {
+  return new Promise((resolve,reject)=>{
+    const tx=database.transaction('projects',mode);
+    const req=action(tx.objectStore('projects'));
+    tx.oncomplete=()=>resolve(req.result);
+    tx.onabort=tx.onerror=reject;
+  });
+}
+const readProject = key => projectRequest('readonly', store=>store.get(key));
+function imageBlob(c) {
+  if(!encoded.has(c)) encoded.set(c,new Promise((resolve,reject)=>
+    c.toBlob(b=>b ? resolve(b) : reject(new Error('Image conversion failed')),'image/png')));
+  return encoded.get(c);
+}
+async function captureProject() {
+  const state=JSON.parse(JSON.stringify(S)), side=place;
+  const ids=new Set([...state.layers.front,...state.layers.back].map(l=>l.imgId).filter(id=>id && id.startsWith('u')));
+  const pictures=await Promise.all([...ids].map(async id=>[id,await imageBlob(imgs.get(id).c)]));
+  return {state,side,pictures};
+}
+function autoSave() {
+  if(!database) return;
+  const ticket=++revision;
+  saveStatus('Saving…');
+  const snapshot=captureProject().catch(()=>null);
+  pendingSave=pendingSave.then(async()=>{
+    const record=await snapshot;
+    if(ticket!==revision) return;
+    if(!record) throw new Error('Missing picture');
+    await projectRequest('readwrite',store=>store.put(record,'draft'));
+    if(ticket===revision) saveStatus('Saved on this device');
+  }).catch(()=>{saveStatus('Draft could not be saved',true);toast('Storage unavailable. Export your work before leaving.');});
+}
+async function restoreProject(record) {
+  const {state,side,pictures}=record;
+  const references=new Map();
+  for(const [id,blob] of pictures) {
+    const bitmap=await createImageBitmap(blob);
+    const c=mk(bitmap.width,bitmap.height);
+    c.getContext('2d').drawImage(bitmap,0,0); bitmap.close();
+    encoded.set(c,Promise.resolve(blob));
+    const fresh='u'+(++upSeq);
+    imgs.set(fresh,{c,det:detect(c)}); references.set(id,fresh);
+  }
+  for(const layer of [...state.layers.front,...state.layers.back]) {
+    if(references.has(layer.imgId)) layer.imgId=references.get(layer.imgId);
+    if(layer.kind==='image' && !getImg(layer.imgId)) throw new Error('Missing upload');
+  }
+  S=state; place=side; sel=wsel=null; pc.clear(); ec.clear(); ecPx=0;
+}
+async function refreshProjects() {
+  const list=$('#savedList'); list.replaceChildren();
+  if(!database) return;
+  const keys=await projectRequest('readonly',store=>store.getAllKeys());
+  for(const key of keys.reverse().filter(k=>k!=='draft')) {
+    const row=document.createElement('div'), name=document.createElement('b');
+    name.textContent=key.slice(key.indexOf('/')+1);
+    row.append(name);
+    for(const action of ['Open','Delete']) {
+      const b=document.createElement('button'); b.className=action==='Delete'?'btn danger':'btn';
+      b.textContent=action;
+      b.onclick=async()=>{
+        if(action==='Delete' && !confirm('Delete “'+name.textContent+'” from this browser?')) return;
+        try {
+          if(action==='Open') {
+            commit();
+            await restoreProject(await readProject(key));
+            commit(); syncUI(); showTab('layers'); $('#projectsBox').close();
+            toast('Opened '+name.textContent,true);
+          } else {
+            await projectRequest('readwrite',store=>store.delete(key)); await refreshProjects();
+          }
+        } catch { $('#projectStatus').textContent='Could not '+action.toLowerCase()+' this copy.'; }
+      };
+      row.append(b);
+    }
+    list.append(row);
+  }
+}
+function bindProjects() {
+  $('#projects').onclick=()=>{
+    $('#projectsBox').showModal();
+    refreshProjects().catch(()=>$('#projectStatus').textContent='Could not read local copies.');
+  };
+  $('#saveCopy').disabled=!database;
+  $('#newDesign').onclick=()=>{
+    if((S.layers.front.length || S.layers.back.length) && !confirm('Start a blank shirt? This replaces the current draft. Named copies stay saved.')) return;
+    commit(); S=defaults(); sel=wsel=null; place='front'; zoom='auto';
+    commit(); syncUI(); showTab('layers'); $('#projectsBox').close(); toast('Started a blank shirt.',true);
+  };
+  $('#copyForm').onsubmit=async e=>{
+    e.preventDefault();
+    const input=$('#projectTitle'), name=input.value.trim();
+    if(!name) return input.focus();
+    $('#saveCopy').disabled=true;
+    try {
+      const record=await captureProject();
+      await projectRequest('readwrite',store=>store.add(record,Date.now()+'/'+name));
+      input.value=''; await refreshProjects(); $('#projectStatus').textContent='Copy saved on this device.';
+    } catch { $('#projectStatus').textContent='Could not save a copy. Check available storage.'; }
+    finally { $('#saveCopy').disabled=false; }
+  };
+  document.addEventListener('visibilitychange',()=>{if(document.hidden && hist[hi]!==JSON.stringify(S)) commit();});
+  document.addEventListener('paste',e=>{
+    if($('#projectsBox').open || !$('#help').hidden || !$('#fb').hidden || tourI>=0 || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    const f=e.clipboardData?.files[0];
+    if(f?.type.startsWith('image/')) {e.preventDefault();loadFile(f);}
+  });
+}
+function paintPresets() {
+  const original=S, selected=sel, word=wsel;
+  try {
+    S=defaults();
+    for(const canvas of $$('#presets canvas')) {
+      loadDemo(canvas.parentElement.dataset.demo);
+      const box=contentBox(stack()), g=canvas.getContext('2d');
+      g.fillStyle='#201d31'; g.fillRect(0,0,canvas.width,canvas.height);
+      const sc=Math.min(224/box.w,172/box.h);
+      const art=renderDesign(sc,box,stack(),{});
+      g.drawImage(art,(canvas.width-art.width)/2,(canvas.height-art.height)/2);
+    }
+  } finally {S=original;sel=selected;wsel=word;}
+}
+async function start(data) {
   const saved = data && data.S && typeof data.S === 'object' && data.S.layers ? data.S : null;
   zoom = ZOOMS.some(z => z[0] === ui.zoom) ? ui.zoom : 'auto';
-  const t0 = TABS.includes(ui.tab) ? ui.tab : 'layers';
-  bind();
+  const t0 = ui.tab==='edit' || !TABS.includes(ui.tab) ? 'layers' : ui.tab;
+  let recovered=false;
+  try {
+    database=await openDatabase();
+    const record=!saved && await readProject('draft');
+    if(record) {await restoreProject(record); recovered=true;}
+    saveStatus(recovered?'Draft restored':'Autosave on');
+  } catch { database=null; saveStatus('Local saves unavailable',true); }
+  bind(); bindProjects();
   if (saved) {
     S = Object.assign(defaults(), saved);
     for (const p of ['front', 'back']) S.layers[p] = (S.layers[p] || []).filter(l => l.kind !== 'image' || getImg(l.imgId));
-  } else loadDemo('badge');
+  } else if(!recovered) loadDemo('coast');
   hist = []; hi = -1; commit(); syncUI(); sizeCanvas(); showTab(t0);
-  runSplash(!!saved).then(() => { if (!tourDone && !saved) startTour(); });
-  if (document.fonts) Promise.all(FONTS.map(f => document.fonts.load(fcss(f, 40)).catch(() => {}))).then(() => { if (imgs.has('sample:badge')) { imgs.delete('sample:badge'); pc.clear(); ec.clear(); ecPx = 0; } queue(); if (tab === 'layers') renderList(); if (tab === 'edit') renderEdit(); });
+  runSplash(true);
+  requestAnimationFrame(paintPresets);
+  if (document.fonts) Promise.all(FONTS.map(f => document.fonts.load(fcss(f, 40)).catch(() => {}))).then(() => { paintPresets(); if (imgs.has('sample:badge')) { imgs.delete('sample:badge'); pc.clear(); ec.clear(); ecPx = 0; } queue(); if (tab === 'layers') renderList(); if (tab === 'edit') renderEdit(); });
   const C = window.claude;
   if (C && C.use) {
     C.use('downloads').then(x => { dl = x || null; $('#savePf').textContent = dl ? 'Save print file' : 'Make print file'; $('#saveMk').textContent = dl ? 'Save mockup' : 'Make mockup image'; renderShop(); }).catch(() => {});
